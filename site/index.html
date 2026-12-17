@@ -64,6 +64,16 @@
           <button id="btn-reset-filter">Tout afficher</button>
         </div>
 
+        <div id="block-progress" class="block-progress">
+          <div class="block-progress-top">
+            <span id="block-label" class="block-label">Bloc : 0 / 10</span>
+            <span id="block-score" class="block-score">✓ 0 · ✗ 0</span>
+          </div>
+          <div class="block-bar-track" role="progressbar" id="block-progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+            <div class="block-bar-fill" id="block-bar-fill" style="width:0%"></div>
+          </div>
+        </div>
+
         <div id="quiz-card-slot"></div>
       </section>
 
@@ -112,12 +122,19 @@
         <div class="section-title">Choisir un thème à réviser</div>
         <div id="theme-filter-list" class="theme-filter-list"></div>
 
-        <div class="section-title">Apparence</div>
+        <div class="section-title">Apparence &amp; Taille de bloc</div>
         <div class="card">
+          <div class="pref-label">Thème d'affichage</div>
           <div class="theme-segmented" role="group" aria-label="Choix du thème">
             <button type="button" class="seg-btn" data-theme-pref="system">Système</button>
             <button type="button" class="seg-btn" data-theme-pref="light">Clair</button>
             <button type="button" class="seg-btn" data-theme-pref="dark">Sombre</button>
+          </div>
+          <div class="pref-label" style="margin-top:12px">Questions par bloc</div>
+          <div class="theme-segmented" role="group" aria-label="Questions par bloc">
+            <button type="button" class="seg-btn block-size-btn" data-block-size="10">10</button>
+            <button type="button" class="seg-btn block-size-btn" data-block-size="15">15</button>
+            <button type="button" class="seg-btn block-size-btn" data-block-size="20">20</button>
           </div>
         </div>
 

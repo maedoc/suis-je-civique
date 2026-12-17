@@ -5,6 +5,7 @@
   const STORAGE_KEY = "civic_cr_anki_v1";
   const THEME_STORAGE_KEY = "civic_cr_theme_v1";
   const VALID_THEME_PREFS = ["system", "light", "dark"];
+  const VALID_BLOCK_SIZES = [10, 15, 20];
   const DAY_MS = 86400000;
   const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
   const VALID_STATUSES = new Set(["new", "learning", "review", "mastered"]);
@@ -77,6 +78,7 @@
       cards: {}, // id -> { status, reps, interval, ease, due, correct, wrong, lastReviewed }
       daily: {}, // YYYY-MM-DD -> { reviewed, correct, wrong, remaining }
       filterTheme: "all", // 'all' | 'hard' | 1..5
+      blockSize: 10,
     };
   }
 
@@ -130,6 +132,8 @@
     // Clamp startDate to at most 2 years ago so malformed backups cannot stall chart loops
     const minStart = addDaysStr(today, -730);
     const safeStart = startDate < minStart ? minStart : startDate;
+    const rawBlock = Number(raw.blockSize);
+    const blockSize = VALID_BLOCK_SIZES.includes(rawBlock) ? rawBlock : 10;
 
     return {
       version: 1,
@@ -138,6 +142,7 @@
       cards,
       daily,
       filterTheme,
+      blockSize,
     };
   }
 
@@ -155,10 +160,17 @@
   // Session-only UI state (intentionally not persisted across reloads/days)
   let practiceAhead = false;
   let sessionRequeue = []; // [{ id, wait }]
+  let blockResults = []; // [{ id, question, correctAnswer, explanation, ok }]
+  let blockComplete = false;
   let currentCard = null;
   let currentChoices = [];
   let answered = false;
   let wasCorrect = false;
+
+  function resetBlock() {
+    blockResults = [];
+    blockComplete = false;
+  }
 
   function saveState() {
     try {
@@ -405,6 +417,16 @@
   }
 
   function loadNextCard() {
+    if (blockResults.length >= state.blockSize) {
+      blockComplete = true;
+      currentCard = null;
+      answered = false;
+      wasCorrect = false;
+      currentChoices = [];
+      renderQuiz();
+      return;
+    }
+    blockComplete = false;
     currentCard = pickNextCard();
     answered = false;
     wasCorrect = false;
@@ -460,8 +482,16 @@
         `Thème : ${THEME_LABELS[themePref]} (toucher pour changer)`
       );
     }
-    document.querySelectorAll(".seg-btn").forEach((b) => {
+    document.querySelectorAll(".seg-btn[data-theme-pref]").forEach((b) => {
       const active = b.dataset.themePref === themePref;
+      b.classList.toggle("active", active);
+      b.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function renderBlockSizeButtons() {
+    document.querySelectorAll(".block-size-btn").forEach((b) => {
+      const active = Number(b.dataset.blockSize) === state.blockSize;
       b.classList.toggle("active", active);
       b.setAttribute("aria-pressed", active ? "true" : "false");
     });
@@ -481,6 +511,140 @@
     } else {
       pill.textContent = "Définir date";
     }
+  }
+
+  function computePaceInfo() {
+    const allStats = countStats(CARDS);
+    const remaining = CARDS.length - allStats.mastered;
+    const dLeft = getDaysLeft();
+    if (remaining === 0) {
+      return {
+        cls: "good",
+        text: "🎉 Toutes les 209 questions sont maîtrisées ! Vous êtes prêt pour l'examen.",
+      };
+    }
+    if (!isValidIsoDate(state.examDate) || dLeft <= 0) {
+      return {
+        cls: "warn",
+        text: `Il reste ${remaining} questions à maîtriser. Choisissez une future date d'examen pour ajuster le rythme.`,
+      };
+    }
+    const perDay = Math.ceil(remaining / dLeft);
+    const start = isValidIsoDate(state.startDate) ? state.startDate : todayStr();
+    const startSpan = Math.max(1, daysBetween(start, state.examDate));
+    const elapsed = Math.max(0, daysBetween(start, todayStr()));
+    const idealRem = Math.max(0, Math.round(CARDS.length * (1 - elapsed / startSpan)));
+    if (remaining <= idealRem) {
+      return {
+        cls: "good",
+        text: `✓ Dans les temps ! Il reste ${remaining} questions sur ${dLeft} jours (~${perDay} maîtrise(s)/jour).`,
+      };
+    }
+    return {
+      cls: "warn",
+      text: `⚡ Rythme conseillé : viser ${perDay} nouvelles questions maîtrisées/jour (${remaining} restantes sur ${dLeft} j).`,
+    };
+  }
+
+  function renderBlockProgress() {
+    const wrap = document.getElementById("block-progress");
+    const done = blockResults.length;
+    const target = state.blockSize;
+    const okCount = blockResults.filter((r) => r.ok).length;
+    const koCount = done - okCount;
+    const pct = Math.min(100, Math.round((done / target) * 100));
+
+    wrap.style.display = currentCard || blockComplete ? "block" : "none";
+    document.getElementById("block-label").textContent = blockComplete
+      ? `Bloc terminé : ${done} / ${target}`
+      : `Bloc : ${done + 1} / ${target}`;
+    document.getElementById("block-score").textContent = `✓ ${okCount} · ✗ ${koCount}`;
+    const bar = document.getElementById("block-progressbar");
+    bar.setAttribute("aria-valuemax", String(target));
+    bar.setAttribute("aria-valuenow", String(done));
+    document.getElementById("block-bar-fill").style.width = `${pct}%`;
+  }
+
+  function renderBlockSummaryCard(container, isSessionExhausted) {
+    const done = blockResults.length;
+    const okCount = blockResults.filter((r) => r.ok).length;
+    const koCount = done - okCount;
+    const pct = done > 0 ? Math.round((okCount / done) * 100) : 0;
+    const pace = computePaceInfo();
+
+    // Show missed questions first so the user can review them quickly
+    const ordered = [...blockResults].sort((a, b) => Number(a.ok) - Number(b.ok));
+    const listHtml = ordered
+      .map(
+        (r) => `
+        <details class="summary-item ${r.ok ? "ok" : "ko"}">
+          <summary>
+            <span class="summary-badge">${r.ok ? "✓" : "✗"}</span>
+            <span>Q${String(r.id).padStart(3, "0")} · ${escHtml(r.question)}</span>
+          </summary>
+          <div class="browse-body">
+            <strong>Réponse :</strong> ${escHtml(r.correctAnswer)}<br/><br/>
+            ${escHtml(r.explanation)}
+          </div>
+        </details>
+      `
+      )
+      .join("");
+
+    const subtitle = isSessionExhausted
+      ? "Toutes les cartes prévues aujourd'hui ont été révisées. Revenez demain pour consolider votre mémoire !"
+      : "Bravo ! Faites une pause et revenez plus tard pour laisser la répétition espacée faire son effet.";
+
+    const nextBtnLabel = isSessionExhausted
+      ? `Réviser en avance (bloc de ${state.blockSize})`
+      : `Faire un autre bloc (${state.blockSize} questions)`;
+
+    container.innerHTML = `
+      <div class="card">
+        <div class="summary-head">
+          <div class="done-icon">${pct >= 80 ? "🎉" : "💪"}</div>
+          <h2>Bloc terminé ! Revenez plus tard</h2>
+          <p>${subtitle}</p>
+        </div>
+
+        <div class="summary-stats">
+          <div class="summary-stat ok">
+            <span class="s-val">${okCount}</span>
+            <span class="s-lbl">Justes</span>
+          </div>
+          <div class="summary-stat ko">
+            <span class="s-val">${koCount}</span>
+            <span class="s-lbl">Erreurs</span>
+          </div>
+          <div class="summary-stat pct">
+            <span class="s-val">${pct} %</span>
+            <span class="s-lbl">Réussite</span>
+          </div>
+        </div>
+
+        <div class="summary-section-lbl">Progression vers l'examen (Burn-down)</div>
+        <div class="pace-banner ${pace.cls}" style="margin-top:0">${escHtml(pace.text)}</div>
+        <div class="chart-wrap">${renderBurndownSvg()}</div>
+        <div class="chart-legend">
+          <span class="legend-item"><span class="legend-swatch ideal"></span>Objectif idéal</span>
+          <span class="legend-item"><span class="legend-swatch actual"></span>Questions restantes</span>
+        </div>
+
+        <div class="summary-section-lbl">Questions de ce bloc (${done}) — toucher pour relire</div>
+        <div class="summary-list">${listHtml}</div>
+
+        <div class="summary-actions">
+          <button type="button" class="btn-secondary" id="btn-next-block">${nextBtnLabel}</button>
+        </div>
+      </div>
+    `;
+
+    document.getElementById("btn-next-block").addEventListener("click", () => {
+      if (isSessionExhausted) practiceAhead = true;
+      resetBlock();
+      loadNextCard();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
   }
 
   // ===== Render Quiz View =====
@@ -504,10 +668,21 @@
       banner.style.display = "none";
     }
 
+    renderBlockProgress();
     const container = document.getElementById("quiz-card-slot");
 
+    if (blockComplete) {
+      renderBlockSummaryCard(container, false);
+      return;
+    }
+
     if (!currentCard) {
+      if (blockResults.length > 0) {
+        renderBlockSummaryCard(container, true);
+        return;
+      }
       const isHardEmpty = state.filterTheme === "hard" && pool.length === 0;
+      const pace = computePaceInfo();
       container.innerHTML = `
         <div class="card done-card">
           <div class="done-icon">${isHardEmpty ? "🎯" : "🎉"}</div>
@@ -515,8 +690,14 @@
           <p>${
             isHardEmpty
               ? "Vous n'avez aucune question marquée comme difficile pour le moment."
-              : "Toutes les cartes dues et nouvelles de cette sélection ont été révisées. Revenez demain ou continuez en avance."
+              : "Toutes les cartes dues et nouvelles de cette sélection ont été révisées. Revenez demain ou faites un bloc en avance."
           }</p>
+          ${
+            !isHardEmpty
+              ? `<div class="pace-banner ${pace.cls}" style="text-align:left;margin-bottom:8px">${escHtml(pace.text)}</div>
+                 <div class="chart-wrap" style="margin-bottom:12px">${renderBurndownSvg()}</div>`
+              : ""
+          }
           ${
             isHardEmpty
               ? `<button type="button" class="btn-primary" id="btn-clear-filter-empty">Revenir à tous les thèmes</button>`
@@ -528,6 +709,7 @@
       if (btnAhead) {
         btnAhead.addEventListener("click", () => {
           practiceAhead = true;
+          resetBlock();
           loadNextCard();
         });
       }
@@ -536,6 +718,7 @@
         btnClear.addEventListener("click", () => {
           state.filterTheme = "all";
           practiceAhead = false;
+          resetBlock();
           saveState();
           loadNextCard();
         });
@@ -624,6 +807,13 @@
       container.querySelectorAll(".rate-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
           const q = Number(btn.dataset.q);
+          blockResults.push({
+            id: currentCard.id,
+            question: currentCard.question,
+            correctAnswer: currentCard.correct,
+            explanation: currentCard.explanation,
+            ok: q > 1,
+          });
           applyRating(currentCard.id, q);
           renderHeader();
           loadNextCard();
@@ -755,30 +945,10 @@
     dateInput.value = isValidIsoDate(state.examDate) ? state.examDate : "";
 
     const allStats = countStats(CARDS);
-    const remaining = CARDS.length - allStats.mastered;
-    const dLeft = getDaysLeft();
+    const pace = computePaceInfo();
     const paceBox = document.getElementById("pace-banner");
-
-    if (remaining === 0) {
-      paceBox.className = "pace-banner good";
-      paceBox.textContent = "🎉 Toutes les 209 questions sont maîtrisées ! Vous êtes prêt pour l'examen.";
-    } else if (!isValidIsoDate(state.examDate) || dLeft <= 0) {
-      paceBox.className = "pace-banner warn";
-      paceBox.textContent = `Il reste ${remaining} questions à maîtriser. Choisissez une future date d'examen pour ajuster le rythme.`;
-    } else {
-      const perDay = Math.ceil(remaining / dLeft);
-      const start = isValidIsoDate(state.startDate) ? state.startDate : todayStr();
-      const startSpan = Math.max(1, daysBetween(start, state.examDate));
-      const elapsed = Math.max(0, daysBetween(start, todayStr()));
-      const idealRem = Math.max(0, Math.round(CARDS.length * (1 - elapsed / startSpan)));
-      if (remaining <= idealRem) {
-        paceBox.className = "pace-banner good";
-        paceBox.textContent = `✓ Dans les temps ! Il reste ${remaining} questions sur ${dLeft} jours (~${perDay} maîtrise(s)/jour).`;
-      } else {
-        paceBox.className = "pace-banner warn";
-        paceBox.textContent = `⚡ Rythme conseillé : viser ${perDay} nouvelles questions maîtrisées/jour (${remaining} restantes sur ${dLeft} j).`;
-      }
-    }
+    paceBox.className = `pace-banner ${pace.cls}`;
+    paceBox.textContent = pace.text;
 
     document.getElementById("burndown-slot").innerHTML = renderBurndownSvg();
 
@@ -822,6 +992,7 @@
       el.addEventListener("click", () => {
         state.filterTheme = Number(el.dataset.theme);
         practiceAhead = false;
+        resetBlock();
         saveState();
         switchTab("quiz");
         loadNextCard();
@@ -878,12 +1049,14 @@
         const k = btn.dataset.key;
         state.filterTheme = k === "all" || k === "hard" ? k : Number(k);
         practiceAhead = false;
+        resetBlock();
         saveState();
         switchTab("quiz");
         loadNextCard();
       });
     });
 
+    renderBlockSizeButtons();
     renderBrowseList();
   }
 
@@ -950,6 +1123,7 @@
   // ===== Init Events =====
   function init() {
     applyTheme(themePref);
+    renderBlockSizeButtons();
     renderHeader();
     loadNextCard();
 
@@ -969,8 +1143,24 @@
       applyTheme(VALID_THEME_PREFS[nextIdx]);
     });
 
-    document.querySelectorAll(".seg-btn").forEach((btn) => {
+    document.querySelectorAll(".seg-btn[data-theme-pref]").forEach((btn) => {
       btn.addEventListener("click", () => applyTheme(btn.dataset.themePref));
+    });
+
+    document.querySelectorAll(".block-size-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const sz = Number(btn.dataset.blockSize);
+        if (VALID_BLOCK_SIZES.includes(sz)) {
+          state.blockSize = sz;
+          saveState();
+          renderBlockSizeButtons();
+          if (blockResults.length >= state.blockSize && !blockComplete) {
+            blockComplete = true;
+            currentCard = null;
+          }
+          renderQuiz();
+        }
+      });
     });
 
     document.querySelectorAll(".tab-btn").forEach((btn) => {
@@ -984,6 +1174,7 @@
     document.getElementById("btn-reset-filter").addEventListener("click", () => {
       state.filterTheme = "all";
       practiceAhead = false;
+      resetBlock();
       saveState();
       loadNextCard();
     });
@@ -1027,6 +1218,7 @@
           state = sanitizeState(parsed);
           practiceAhead = false;
           sessionRequeue = [];
+          resetBlock();
           saveState();
           renderHeader();
           loadNextCard();
@@ -1047,6 +1239,7 @@
         state = defaultState();
         practiceAhead = false;
         sessionRequeue = [];
+        resetBlock();
         saveState();
         renderHeader();
         loadNextCard();
