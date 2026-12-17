@@ -1,0 +1,348 @@
+{
+  "theme": "Histoire, géographie et culture",
+  "items": [
+    {
+      "num": 1,
+      "subtheme": "Histoire de France",
+      "question": "Quel était le surnom de Louis XIV ?",
+      "answer": "Le « Roi-Soleil ». Louis XIV (1638-1715) incarne la monarchie absolue de droit divin sous l'Ancien Régime.",
+      "verified_via": "Fiche officielle (Ancien Régime) & Wikipédia"
+    },
+    {
+      "num": 2,
+      "subtheme": "Histoire de France",
+      "question": "Quel roi de France a été exécuté pendant la Révolution française ?",
+      "answer": "Louis XVI. Renversé le 10 août 1792, il est condamné à mort et guillotiné le 21 janvier 1793 à Paris, sous la Ire République.",
+      "verified_via": "Fiche officielle (Ire République) & Wikipédia"
+    },
+    {
+      "num": 3,
+      "subtheme": "Histoire de France",
+      "question": "En quelle année Napoléon Ier est-il devenu empereur ?",
+      "answer": "En 1804. Napoléon Bonaparte est proclamé empereur des Français le 18 mai 1804 (et sacré le 2 décembre 1804), fondant le Premier Empire (1804-1815).",
+      "verified_via": "Fiche officielle (1er Empire) & Wikipédia"
+    },
+    {
+      "num": 4,
+      "subtheme": "Histoire de France",
+      "question": "Lequel de ces personnages a un lien avec la République française ?",
+      "answer": "Parmi les grandes figures liées à la République : Charles de Gaulle (Ve République), Jean Moulin, Jules Ferry, Léon Gambetta, Victor Schœlcher, Maximilien Robespierre, Simone Veil, Robert Badinter, les présidents de la République et la figure symbolique Marianne.",
+      "verified_via": "Fiches officielles (Régimes politiques & Ve République)"
+    },
+    {
+      "num": 5,
+      "subtheme": "Histoire de France",
+      "question": "De quand date l'appel à la résistance du général de Gaulle ?",
+      "answer": "Du 18 juin 1940. Lancé à la radio depuis Londres, cet appel invite les Français à refuser la défaite et à poursuivre le combat contre l'Allemagne nazie.",
+      "verified_via": "Fiche officielle (Résistance et Libération) & Wikipédia"
+    },
+    {
+      "num": 6,
+      "subtheme": "Histoire de France",
+      "question": "Pourquoi la Shoah est-elle étudiée à l'école ?",
+      "answer": "Pour entretenir le devoir de mémoire face à ce crime contre l'humanité (génocide d'environ 6 millions de Juifs) et faire comprendre les conséquences de la haine, du racisme et de l'antisémitisme.",
+      "verified_via": "Fiche officielle (Zoom sur la Shoah)"
+    },
+    {
+      "num": 7,
+      "subtheme": "Histoire de France",
+      "question": "Quel pays a été colonisé par la France ?",
+      "answer": "Notamment l'Algérie, le Maroc, la Tunisie, le Sénégal, la Côte d'Ivoire, le Mali, la Guinée, le Gabon, le Tchad et Madagascar en Afrique, ainsi que le Vietnam, le Laos et le Cambodge (ex-Indochine) ou Haïti.",
+      "verified_via": "Fiches officielles (Territoire dans le temps & Décolonisation)"
+    },
+    {
+      "num": 8,
+      "subtheme": "Histoire de France",
+      "question": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?",
+      "answer": "Depuis 1962 (référendum du 28 octobre 1962 à l'initiative de Charles de Gaulle). La première élection présidentielle au suffrage universel direct sous la Ve République a lieu en 1965.",
+      "verified_via": "Fiche officielle (Présidents de la Ve République) & vie-publique.fr"
+    },
+    {
+      "num": 9,
+      "subtheme": "Histoire de France",
+      "question": "Quelle est la première étape de la construction européenne en 1951 ?",
+      "answer": "La création de la Communauté européenne du charbon et de l'acier (CECA) par le traité de Paris (18 avril 1951), entre 6 pays fondateurs : France, Allemagne (RFA), Italie, Belgique, Pays-Bas et Luxembourg.",
+      "verified_via": "Fiche officielle (Construction européenne) & Wikipédia"
+    },
+    {
+      "num": 10,
+      "subtheme": "Histoire de France",
+      "question": "Durant le mandat de quel président la peine de mort a-t-elle été abolie ?",
+      "answer": "Durant le mandat de François Mitterrand. La peine de mort est abolie par la loi du 9 octobre 1981, portée par son ministre de la Justice, Robert Badinter.",
+      "verified_via": "Fiche officielle (Abolition de la peine de mort) & Wikipédia"
+    },
+    {
+      "num": 11,
+      "subtheme": "Histoire de France",
+      "question": "Quel régime politique a été mis en place pendant la Révolution française en 1792 ?",
+      "answer": "La Ire République, proclamée le 22 septembre 1792 après la chute de la monarchie constitutionnelle (renversement de Louis XVI le 10 août 1792).",
+      "verified_via": "Fiche officielle (Ire République)"
+    },
+    {
+      "num": 12,
+      "subtheme": "Histoire de France",
+      "question": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?",
+      "answer": "Jean Moulin, qui a unifié les mouvements résistants en créant le Conseil national de la Résistance (CNR) en 1943, ainsi que le général Charles de Gaulle (France libre) ou Joséphine Baker.",
+      "verified_via": "Fiches officielles (Résistance & Artistes devenus français)"
+    },
+    {
+      "num": 13,
+      "subtheme": "Histoire de France",
+      "question": "En 1944, qu'est-ce qui a changé pour les femmes ?",
+      "answer": "Elles ont obtenu le droit de vote et d'éligibilité grâce à l'ordonnance du 21 avril 1944 (elles votent pour la première fois aux élections municipales d'avril 1945).",
+      "verified_via": "Fiches officielles (GPRF & IVe République) & Wikipédia"
+    },
+    {
+      "num": 14,
+      "subtheme": "Histoire de France",
+      "question": "Quelle organisation internationale a été créée en 1945 après la Seconde Guerre mondiale ?",
+      "answer": "L'Organisation des Nations unies (ONU), fondée en 1945 pour maintenir la paix et la sécurité internationales en remplacement de la Société des Nations.",
+      "verified_via": "Fiche officielle (Seconde Guerre mondiale) & Wikipédia"
+    },
+    {
+      "num": 15,
+      "subtheme": "Histoire de France",
+      "question": "Quelle peine a été supprimée en 1981 ?",
+      "answer": "La peine de mort (peine capitale), définitivement abolie en France par la loi du 9 octobre 1981 (puis inscrite dans la Constitution en 2007, art. 66-1).",
+      "verified_via": "Fiche officielle (Abolition de la peine de mort) & Wikipédia"
+    },
+    {
+      "num": 16,
+      "subtheme": "Histoire de France",
+      "question": "En quelle année l'euro est-elle devenue la monnaie utilisée en France ?",
+      "answer": "En 2002 (1er janvier 2002) pour les pièces et billets dans la vie quotidienne, remplaçant le franc (l'euro existait déjà comme monnaie bancaire depuis le 1er janvier 1999).",
+      "verified_via": "Fiche officielle (Construction européenne) & Wikipédia"
+    },
+    {
+      "num": 17,
+      "subtheme": "Histoire de France",
+      "question": "En quelle année a commencé la Première Guerre mondiale ?",
+      "answer": "En 1914 (déclenchée en août 1914 après l'assassinat de l'archiduc François-Ferdinand le 28 juin 1914 à Sarajevo ; elle se termine le 11 novembre 1918).",
+      "verified_via": "Fiche officielle (Première Guerre mondiale) & Wikipédia"
+    },
+    {
+      "num": 18,
+      "subtheme": "Histoire de France",
+      "question": "Où a eu lieu le débarquement en 1944 ?",
+      "answer": "En Normandie, le 6 juin 1944 (Jour J), marquant le début de la Libération de la France et de l'Europe (suivi d'un second débarquement en Provence le 15 août 1944).",
+      "verified_via": "Fiche officielle (Seconde Guerre mondiale) & Wikipédia"
+    },
+    {
+      "num": 19,
+      "subtheme": "Histoire de France",
+      "question": "Quel continent a été le plus concerné par la décolonisation française après la Seconde Guerre mondiale ?",
+      "answer": "L'Afrique (Afrique du Nord — Algérie, Maroc, Tunisie —, Afrique subsaharienne et Madagascar, avec une grande vague d'indépendances en 1960 et la fin de la guerre d'Algérie en 1962).",
+      "verified_via": "Fiche officielle (La décolonisation)"
+    },
+    {
+      "num": 20,
+      "subtheme": "Histoire de France",
+      "question": "Que fête-t-on le 8 mai ?",
+      "answer": "La victoire des Alliés et la fin de la Seconde Guerre mondiale en Europe, marquée par la capitulation de l'Allemagne nazie le 8 mai 1945 (jour férié national).",
+      "verified_via": "Fiches officielles (Jours fériés & Seconde Guerre mondiale) & Wikipédia"
+    },
+    {
+      "num": 21,
+      "subtheme": "Géographie et démographie",
+      "question": "Quelle mer ou océan borde la France métropolitaine ?",
+      "answer": "La France métropolitaine est bordée par 4 façades maritimes : la mer du Nord, la Manche (au nord-ouest), l'océan Atlantique (à l'ouest) et la mer Méditerranée (au sud).",
+      "verified_via": "Fiche officielle (Les frontières de la France)"
+    },
+    {
+      "num": 22,
+      "subtheme": "Géographie et démographie",
+      "question": "Quel pays a une frontière terrestre avec la France métropolitaine ?",
+      "answer": "La France métropolitaine partage une frontière terrestre avec 8 pays européens : la Belgique, le Luxembourg, l'Allemagne, la Suisse, l'Italie, l'Espagne, Andorre et Monaco.",
+      "verified_via": "Fiche officielle (Les frontières de la France) & Wikipédia"
+    },
+    {
+      "num": 23,
+      "subtheme": "Géographie et démographie",
+      "question": "Quelle ville française est un port maritime ?",
+      "answer": "Les 7 grands ports maritimes métropolitains sont Marseille, Le Havre, Dunkerque, Nantes-Saint-Nazaire, Rouen, Bordeaux et La Rochelle (ainsi que Calais, Brest, Toulon, Nice, Cherbourg, Sète ou Ajaccio).",
+      "verified_via": "Fiche officielle (Les ports français)"
+    },
+    {
+      "num": 24,
+      "subtheme": "Géographie et démographie",
+      "question": "Quelle mer se situe entre la France et l'Angleterre ?",
+      "answer": "La Manche, qui sépare la France (Hauts-de-France, Normandie, Bretagne) de l'Angleterre (Royaume-Uni), reliées par le tunnel sous la Manche.",
+      "verified_via": "Fiches officielles (Frontières & Hauts-de-France)"
+    },
+    {
+      "num": 25,
+      "subtheme": "Géographie et démographie",
+      "question": "Qu'est ce que la France d'outre-mer ?",
+      "answer": "L'ensemble des territoires français situés hors d'Europe (océans Atlantique, Indien, Pacifique et Antarctique) : les 5 DROM (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte) et les COM/statuts particuliers (Polynésie française, Nouvelle-Calédonie, etc.).",
+      "verified_via": "Fiche officielle (Le territoire de la France)"
+    },
+    {
+      "num": 26,
+      "subtheme": "Géographie et démographie",
+      "question": "Quelle chaîne de montagnes est située entre la France et l’Espagne ?",
+      "answer": "Les Pyrénées, qui forment une frontière naturelle montagneuse au sud entre la France et l'Espagne (et abritent la principauté d'Andorre).",
+      "verified_via": "Fiche officielle (Les frontières de la France)"
+    },
+    {
+      "num": 27,
+      "subtheme": "Géographie et démographie",
+      "question": "Quelle île française se trouve dans l'océan Indien ?",
+      "answer": "La Réunion et Mayotte (deux départements et régions d'outre-mer situés dans l'océan Indien, près de Madagascar), ainsi que les îles Éparses (TAAF).",
+      "verified_via": "Fiches officielles (La Réunion, Mayotte & Puissance maritime)"
+    },
+    {
+      "num": 28,
+      "subtheme": "Géographie et démographie",
+      "question": "Quelle est la population approximative de la France en 2025 ?",
+      "answer": "Environ 68,6 millions d'habitants au 1er janvier 2025 selon l'Insee (soit près de 68 à 69 millions : 66,4 millions en France métropolitaine et 2,3 millions dans les DROM).",
+      "verified_via": "Fiche officielle (La démographie française) & Insee 2025"
+    },
+    {
+      "num": 29,
+      "subtheme": "Géographie et démographie",
+      "question": "Quel fleuve traverse Paris ?",
+      "answer": "La Seine (776 km), qui prend sa source en Bourgogne, traverse Troyes, Paris, Rouen et Le Havre, puis se jette dans la Manche.",
+      "verified_via": "Fiche officielle (Les fleuves français)"
+    },
+    {
+      "num": 30,
+      "subtheme": "Géographie et démographie",
+      "question": "Lequel de ces pays partage des frontières terrestres avec la France ?",
+      "answer": "En Europe : Belgique, Luxembourg, Allemagne, Suisse, Italie, Espagne, Andorre et Monaco ; en outre-mer : Brésil et Suriname (via la Guyane) et Pays-Bas (sur l'île de Saint-Martin).",
+      "verified_via": "Fiche officielle (Les frontières de la France) & Wikipédia"
+    },
+    {
+      "num": 31,
+      "subtheme": "Géographie et démographie",
+      "question": "Quel pays a une frontière avec la France métropolitaine au nord-est ?",
+      "answer": "La Belgique, le Luxembourg et l'Allemagne bordent la France métropolitaine au nord-est (la Suisse se situe plus à l'est).",
+      "verified_via": "Fiches officielles (Frontières & Grand Est)"
+    },
+    {
+      "num": 32,
+      "subtheme": "Géographie et démographie",
+      "question": "Où se trouvent les principales activités économiques en France ?",
+      "answer": "Elles se concentrent dans les grandes métropoles et leurs aires urbaines (métropolisation), en particulier en Île-de-France (région parisienne), ainsi que dans les pôles de Lyon, Marseille, Toulouse, Lille et Bordeaux.",
+      "verified_via": "Fiches officielles (Aire urbaine et métropolisation & Île-de-France)"
+    },
+    {
+      "num": 33,
+      "subtheme": "Géographie et démographie",
+      "question": "Parmi ces pays, lequel attire le plus de visiteurs chaque année ?",
+      "answer": "La France, qui est la première destination touristique au monde, avec plus de 100 millions de visiteurs internationaux accueillis en 2024.",
+      "verified_via": "Fiche officielle (Une puissance touristique)"
+    },
+    {
+      "num": 34,
+      "subtheme": "Géographie et démographie",
+      "question": "Où habite la majorité des Français ?",
+      "answer": "En ville et dans les aires urbaines : environ 81 % de la population vit en zone urbaine et près de 9 personnes sur 10 résident dans une aire urbaine (métropoles et littoraux).",
+      "verified_via": "Fiches officielles (Démographie & Aire urbaine et métropolisation)"
+    },
+    {
+      "num": 35,
+      "subtheme": "Géographie et démographie",
+      "question": "Quelle région est la plus peuplée ?",
+      "answer": "L'Île-de-France, qui compte environ 12,4 millions d'habitants (devant Auvergne-Rhône-Alpes, 2e avec 8,1 millions d'habitants).",
+      "verified_via": "Fiche officielle (Île-de-France) & Insee"
+    },
+    {
+      "num": 36,
+      "subtheme": "Géographie et démographie",
+      "question": "Quelle ville française fait partie des 10 plus grandes métropoles du pays ?",
+      "answer": "Les 10 plus grandes métropoles françaises sont : Paris (Grand Paris), Aix-Marseille, Lyon, Lille, Bordeaux, Toulouse, Nantes, Nice, Montpellier et Strasbourg.",
+      "verified_via": "Fiche officielle (Aire urbaine et métropolisation)"
+    },
+    {
+      "num": 37,
+      "subtheme": "Géographie et démographie",
+      "question": "Lequel de ces départements de France est le plus touristique ?",
+      "answer": "Paris (75) est le département le plus touristique de France (plus de 40 millions de nuitées hôtelières par an). En province, les Alpes-Maritimes (06), le Var (83) et la Vendée (85) figurent en tête.",
+      "verified_via": "Insee (Fréquentation touristique des hébergements collectifs)"
+    },
+    {
+      "num": 38,
+      "subtheme": "Culture, patrimoine et francophonie",
+      "question": "Quand peut-on visiter gratuitement des lieux culturels en France ?",
+      "answer": "Lors des Journées européennes du patrimoine (en septembre) et le 1er dimanche de chaque mois dans la plupart des musées nationaux (ainsi que lors d'événements comme la Nuit Blanche, ou toute l'année pour certains jeunes/étudiants).",
+      "verified_via": "Fiche officielle (L'accès à la culture)"
+    },
+    {
+      "num": 39,
+      "subtheme": "Culture, patrimoine et francophonie",
+      "question": "Combien de personnes parlent français dans le monde ?",
+      "answer": "Plus de 396 millions de locuteurs selon la fiche officielle et le rapport OIF 2026 (environ 321 millions selon le précédent rapport OIF 2022, chiffre parfois encore repris dans les QCM).",
+      "verified_via": "Fiche officielle (Langue française dans le monde) & OIF 2022/2026"
+    },
+    {
+      "num": 40,
+      "subtheme": "Culture, patrimoine et francophonie",
+      "question": "Qui était Marguerite Yourcenar ?",
+      "answer": "Une célèbre écrivaine française du XXe siècle (1903-1987), auteure de Mémoires d'Hadrien et de L'Œuvre au noir. En 1980, elle est devenue la première femme élue à l'Académie française.",
+      "verified_via": "Fiche officielle (Auteurs 3/3) & Wikipédia"
+    },
+    {
+      "num": 41,
+      "subtheme": "Culture, patrimoine et francophonie",
+      "question": "Quel peintre est français ?",
+      "answer": "Parmi les peintres français emblématiques des fiches officielles : Claude Monet, Auguste Renoir, Paul Cézanne, Eugène Delacroix, ainsi que Marc Chagall (naturalisé français en 1937) ou Henri Matisse.",
+      "verified_via": "Fiches officielles (Peintres & Artistes devenus français)"
+    },
+    {
+      "num": 42,
+      "subtheme": "Culture, patrimoine et francophonie",
+      "question": "Quel musée est situé à Paris ?",
+      "answer": "Les grands musées parisiens cités dans les fiches officielles sont le musée du Louvre, le musée d'Orsay, le musée Rodin, le Centre Pompidou et le Musée national de l'histoire de l'immigration (Palais de la Porte Dorée).",
+      "verified_via": "Fiches officielles (Puissance culturelle, Accès à la culture & Sculpteurs)"
+    },
+    {
+      "num": 43,
+      "subtheme": "Culture, patrimoine et francophonie",
+      "question": "Qui était Auguste Rodin ?",
+      "answer": "Un grand sculpteur français (1840-1917), pionnier de la sculpture moderne, célèbre pour ses œuvres Le Penseur, Le Baiser et La Porte de l'Enfer (le musée Rodin lui est consacré à Paris).",
+      "verified_via": "Fiche officielle (Sculpteurs) & Wikipédia"
+    },
+    {
+      "num": 44,
+      "subtheme": "Culture, patrimoine et francophonie",
+      "question": "Quel est le classement de la langue française parmi les langues les plus parlées dans le monde ?",
+      "answer": "Le français est la 4e langue la plus parlée au monde selon la fiche officielle et le rapport OIF 2026 (il était classé 5e dans le rapport OIF 2022, classement encore cité dans certains QCM).",
+      "verified_via": "Fiche officielle (Langue française dans le monde) & OIF 2022/2026"
+    },
+    {
+      "num": 45,
+      "subtheme": "Culture, patrimoine et francophonie",
+      "question": "Quelle cathédrale célèbre a été en partie détruite par un incendie en 2019 ?",
+      "answer": "La cathédrale Notre-Dame de Paris, ravagée en partie par un incendie le 15 avril 2019 (charpente et flèche détruites), puis restaurée grâce à une vaste mobilisation et rouverte en décembre 2024.",
+      "verified_via": "Fiche officielle (Citoyen acteur de la culture) & Wikipédia"
+    },
+    {
+      "num": 46,
+      "subtheme": "Culture, patrimoine et francophonie",
+      "question": "Qui était une écrivaine française célèbre ?",
+      "answer": "Les écrivaines françaises mises en avant dans les fiches officielles sont George Sand (XIXe s.), Simone de Beauvoir (Le Deuxième Sexe), Marguerite Yourcenar (Mémoires d'Hadrien) et Annie Ernaux (prix Nobel de littérature).",
+      "verified_via": "Fiches officielles (Auteurs 2/3, 3/3 & Puissance culturelle)"
+    },
+    {
+      "num": 47,
+      "subtheme": "Culture, patrimoine et francophonie",
+      "question": "Qui était un célèbre musicien français ?",
+      "answer": "Dans les fiches officielles : le compositeur Claude Debussy (Clair de Lune, La Mer) et la chanteuse Édith Piaf (La Vie en rose), ainsi que Joséphine Baker (ou des compositeurs classiques comme Maurice Ravel et Georges Bizet).",
+      "verified_via": "Fiches officielles (Musique & Artistes devenus français)"
+    },
+    {
+      "num": 48,
+      "subtheme": "Culture, patrimoine et francophonie",
+      "question": "Qui était Auguste Renoir ?",
+      "answer": "Un célèbre peintre impressionniste français (1841-1919), connu pour ses scènes lumineuses de la vie quotidienne et ses portraits, tels que Le Déjeuner des canotiers et Bal du moulin de la Galette.",
+      "verified_via": "Fiche officielle (Peintres) & Wikipédia"
+    },
+    {
+      "num": 49,
+      "subtheme": "Culture, patrimoine et francophonie",
+      "question": "Quelle fête est française ?",
+      "answer": "La fête nationale du 14 juillet (fête de la République), ainsi que la Fête de la musique (21 juin, créée en France en 1982), la Fête des Lumières (Lyon, 8 décembre) et les commémorations du 8 mai et du 11 novembre.",
+      "verified_via": "Fiches officielles (Jours fériés & Accès à la culture)"
+    }
+  ]
+}

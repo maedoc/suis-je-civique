@@ -1,0 +1,355 @@
+{
+  "theme": "Système institutionnel et politique",
+  "items": [
+    {
+      "num": 1,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Qu'est-ce que l'État de droit ?",
+      "answer": "Un système institutionnel dans lequel la loi s'impose à tous de manière égale, y compris à l'État et aux autorités publiques. Il repose sur la primauté du droit, la séparation des pouvoirs et le contrôle par des juges indépendants.",
+      "verified_via": "Fiche officielle État de droit ; vie-publique.fr"
+    },
+    {
+      "num": 2,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Le président de la République a commis un crime. Quelle proposition est correcte ?",
+      "answer": "Pendant son mandat, il bénéficie d'une inviolabilité devant la justice ordinaire (art. 67 Constitution) et ne peut être poursuivi qu'un mois après son départ. Il peut toutefois être destitué par le Parlement réuni en Haute Cour (art. 68) ou jugé par la CPI.",
+      "verified_via": "Constitution (art. 53-2, 67, 68) ; vie-publique.fr ; conseil-constitutionnel.fr"
+    },
+    {
+      "num": 3,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "La loi est l'expression de :",
+      "answer": "La volonté générale (article 6 de la Déclaration des droits de l'homme et du citoyen de 1789). Elle est votée par le Parlement, qui représente les citoyens, et doit être la même pour tous.",
+      "verified_via": "Fiche officielle Comment voter une loi ; DDHC 1789 (art. 6)"
+    },
+    {
+      "num": 4,
+      "subtheme": "Collectivités territoriales",
+      "question": "Quelle est la durée du mandat du conseil municipal et du maire ?",
+      "answer": "6 ans. Les conseillers municipaux sont élus au suffrage universel direct tous les 6 ans lors des élections municipales, puis ils élisent le maire en leur sein pour la même durée.",
+      "verified_via": "Fiche officielle La démocratie et la République (2/2) ; Code électoral"
+    },
+    {
+      "num": 5,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Que garantit l’État de droit ?",
+      "answer": "Le respect des droits et libertés fondamentaux, l'égalité de tous devant la loi, la sécurité juridique et la protection contre l'arbitraire des pouvoirs publics, grâce au contrôle de juges indépendants.",
+      "verified_via": "Fiche officielle État de droit ; vie-publique.fr"
+    },
+    {
+      "num": 6,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Une personne peut-elle voter à la place d'une autre ?",
+      "answer": "Oui, uniquement grâce à une procuration de vote officielle. L'électeur absent (mandant) désigne un autre électeur inscrit sur les listes électorales (mandataire), qui se rend dans le bureau de vote du mandant.",
+      "verified_via": "Fiche officielle Les conditions pour voter (1/2) ; service-public.fr"
+    },
+    {
+      "num": 7,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Est-ce que le vote est obligatoire ?",
+      "answer": "Non, en France le vote n'est pas obligatoire pour les citoyens : c'est un droit civique (et un devoir moral), exercé librement et secrètement, sans sanction en cas d'abstention.",
+      "verified_via": "Fiche officielle Les conditions pour voter (1/2 et 2/2)"
+    },
+    {
+      "num": 8,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "À la fin de son mandat, le président de la République peut-il décider de rester au pouvoir ?",
+      "answer": "Non. Le président est élu pour 5 ans au suffrage universel direct et ne peut pas prolonger seul son mandat. Il ne peut se représenter qu'une seule fois de suite (maximum deux mandats consécutifs, art. 6 Constitution).",
+      "verified_via": "Constitution (art. 6) ; vie-publique.fr"
+    },
+    {
+      "num": 9,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Qui dirige l'action du Gouvernement ?",
+      "answer": "Le Premier ministre, conformément à l'article 21 de la Constitution. Chef du Gouvernement, il coordonne l'action des ministres, assure l'exécution des lois et est responsable de la défense nationale.",
+      "verified_via": "Constitution (art. 21) ; vie-publique.fr"
+    },
+    {
+      "num": 10,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Qui nomme le Premier ministre ?",
+      "answer": "Le président de la République (article 8 de la Constitution), généralement en tenant compte de la majorité à l'Assemblée nationale. Il nomme ensuite les autres ministres sur proposition du Premier ministre.",
+      "verified_via": "Fiche officielle Présentation des 3 pouvoirs ; Constitution (art. 8)"
+    },
+    {
+      "num": 11,
+      "subtheme": "Collectivités territoriales",
+      "question": "Quelle est l'organisation administrative de la France ?",
+      "answer": "La France est un État unitaire décentralisé (art. 1er Constitution). Elle associe l'administration centrale (ministères) et déconcentrée (préfets) aux collectivités territoriales : communes, départements, régions, collectivités à statut particulier et collectivités d'outre-mer.",
+      "verified_via": "Fiche officielle Le découpage administratif (1/3 et 3/3) ; Constitution (art. 1er) ; vie-publique.fr"
+    },
+    {
+      "num": 12,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Qu'est-ce que le pouvoir législatif ? Le pouvoir :",
+      "answer": "De proposer, discuter, amender et voter la loi. Exercé par le Parlement (Assemblée nationale et Sénat), il contrôle également l'action du Gouvernement et évalue les politiques publiques (art. 24 Constitution).",
+      "verified_via": "Fiche officielle Présentation des 3 pouvoirs (1/2) ; Constitution (art. 24)"
+    },
+    {
+      "num": 13,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Pourquoi séparer les trois pouvoirs dans une démocratie ?",
+      "answer": "Pour éviter la concentration des pouvoirs entre les mêmes mains et tout abus ou arbitraire. Les pouvoirs se contrôlent mutuellement, garantissant ainsi l'équilibre institutionnel, la démocratie et les droits fondamentaux.",
+      "verified_via": "Fiche officielle État de droit et séparation des pouvoirs ; DDHC 1789 (art. 16)"
+    },
+    {
+      "num": 14,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Qui sanctionne l'auteur d'un vol ?",
+      "answer": "L'autorité judiciaire, plus précisément la justice pénale (un juge / tribunal correctionnel pour un vol simple, qui est un délit). Les forces de l'ordre enquêtent et interpellent, mais seuls les juges prononcent la sanction.",
+      "verified_via": "Fiche officielle Présentation des 3 pouvoirs (2/2) ; Code pénal"
+    },
+    {
+      "num": 15,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Quel est le rôle du gouvernement ?",
+      "answer": "Il détermine et conduit la politique de la Nation (art. 20 Constitution), applique et fait respecter les lois, propose des projets de loi et dispose de l'administration et de la force armée.",
+      "verified_via": "Fiche officielle Présentation des 3 pouvoirs (1/2) ; Constitution (art. 20) ; vie-publique.fr"
+    },
+    {
+      "num": 16,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Que se passe-t-il si un ministre ne respecte pas la loi ?",
+      "answer": "Il peut être poursuivi et sanctionné comme tout citoyen : devant la Cour de justice de la République (art. 68-1 Constitution) pour les crimes et délits commis dans l'exercice de ses fonctions, et devant la justice ordinaire pour sa vie privée.",
+      "verified_via": "Fiche officielle État de droit ; Constitution (art. 68-1, 68-2) ; vie-publique.fr"
+    },
+    {
+      "num": 17,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Combien de députés composent l’Assemblée nationale ?",
+      "answer": "577 députés, élus pour 5 ans au suffrage universel direct lors des élections législatives (sauf dissolution anticipée de l'Assemblée nationale par le président de la République).",
+      "verified_via": "Fiche officielle La démocratie et la République (2/2) ; Constitution (art. 24)"
+    },
+    {
+      "num": 18,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Qui peut voter aux élections en France ?",
+      "answer": "Tout citoyen français âgé d'au moins 18 ans, jouissant de ses droits civils et politiques et inscrit sur les listes électorales. Les citoyens de l'UE résidant en France peuvent aussi voter aux élections municipales et européennes.",
+      "verified_via": "Fiche officielle Les conditions pour voter (1/2) ; service-public.fr"
+    },
+    {
+      "num": 19,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Pour combien de temps sont élus les sénateurs ?",
+      "answer": "6 ans. Les 348 sénateurs sont élus au suffrage universel indirect par les grands électeurs (maires, conseillers municipaux, départementaux, régionaux, députés), et le Sénat est renouvelé par moitié tous les 3 ans.",
+      "verified_via": "Fiche officielle Les conditions pour voter (2/2) ; Sénat"
+    },
+    {
+      "num": 20,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?",
+      "answer": "Le pouvoir législatif (Parlement : vote les lois), le pouvoir exécutif (président de la République et Gouvernement : applique les lois) et l'autorité judiciaire (juges et magistrats : contrôle l'application des lois et sanctionne).",
+      "verified_via": "Fiche officielle Présentation des 3 pouvoirs (1/2)"
+    },
+    {
+      "num": 21,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Est-ce que le président de la République a tous les pouvoirs ?",
+      "answer": "Non. En raison de la séparation des pouvoirs et de l'État de droit, ses pouvoirs sont encadrés par la Constitution et équilibrés par le Parlement, le Gouvernement et une justice indépendante.",
+      "verified_via": "Fiche officielle État de droit et séparation des pouvoirs"
+    },
+    {
+      "num": 22,
+      "subtheme": "Collectivités territoriales",
+      "question": "Qui est le préfet ?",
+      "answer": "Le représentant de l'État dans le département (ou la région), nommé par le président de la République. Il dirige les services déconcentrés de l'État, veille à l'ordre public, délivre des titres administratifs et contrôle la légalité des collectivités.",
+      "verified_via": "Fiche officielle Le découpage administratif (2/3) ; vie-publique.fr"
+    },
+    {
+      "num": 23,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Quelle condition est nécessaire pour voter aux élections ?",
+      "answer": "Quatre conditions cumulatives : avoir la nationalité française (ou d'un État de l'UE pour les municipales et européennes), avoir au moins 18 ans, jouir de ses droits civils et politiques et être inscrit sur les listes électorales.",
+      "verified_via": "Fiche officielle Les conditions pour voter (1/2) ; Constitution (art. 3)"
+    },
+    {
+      "num": 24,
+      "subtheme": "Collectivités territoriales",
+      "question": "Qui dirige la commune ?",
+      "answer": "Le maire (assisté de ses adjoints), qui exécute les décisions du conseil municipal. Élu par le conseil municipal pour 6 ans, le maire est à la fois représentant de la commune et agent de l'État (état civil, police).",
+      "verified_via": "Fiche officielle Le découpage administratif (1/3) ; vie-publique.fr"
+    },
+    {
+      "num": 25,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Quel est le régime politique de la France aujourd'hui ?",
+      "answer": "Une République démocratique, la Ve République (Constitution de 1958). Sur le plan institutionnel, c'est un régime semi-présidentiel : le président est élu au suffrage universel direct et le Gouvernement est responsable devant l'Assemblée nationale.",
+      "verified_via": "Fiche officielle La démocratie et la République (1/2) ; vie-publique.fr"
+    },
+    {
+      "num": 26,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Qu'est-ce que l'Hôtel de Matignon ?",
+      "answer": "La résidence officielle et le lieu de travail du Premier ministre, situé à Paris (7e arrondissement). À ne pas confondre avec le Palais de l'Élysée, résidence du président de la République.",
+      "verified_via": "Fiche officielle Présentation des 3 pouvoirs (1/2)"
+    },
+    {
+      "num": 27,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Le Parlement est composé :",
+      "answer": "De deux chambres : l'Assemblée nationale (577 députés élus au suffrage universel direct pour 5 ans) et le Sénat (348 sénateurs élus au suffrage universel indirect pour 6 ans).",
+      "verified_via": "Fiche officielle Présentation des 3 pouvoirs (1/2) ; Constitution (art. 24)"
+    },
+    {
+      "num": 28,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Quel est le rôle du président de la République ?",
+      "answer": "Chef de l'État et des armées, il veille au respect de la Constitution et à la continuité de l'État (art. 5). Il nomme le Premier ministre, promulgue les lois, conduit la diplomatie et peut dissoudre l'Assemblée nationale.",
+      "verified_via": "Fiche officielle Présentation des 3 pouvoirs (1/2) ; Constitution (art. 5, 8, 10, 12, 15)"
+    },
+    {
+      "num": 29,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Quel est le rôle du Premier ministre ?",
+      "answer": "Chef du Gouvernement, il dirige l'action des ministres, propose leur nomination au président, assure l'exécution des lois, dispose du pouvoir réglementaire (décrets) et est responsable de la défense nationale (art. 21 Constitution).",
+      "verified_via": "Constitution (art. 8, 21) ; vie-publique.fr"
+    },
+    {
+      "num": 30,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Qui est le chef du Gouvernement ?",
+      "answer": "Le Premier ministre. Nommé par le président de la République (art. 8), il dirige l'action du Gouvernement (art. 21) et réside à l'Hôtel de Matignon.",
+      "verified_via": "Fiche officielle Présentation des 3 pouvoirs (1/2) ; Constitution (art. 8, 21)"
+    },
+    {
+      "num": 31,
+      "subtheme": "Collectivités territoriales",
+      "question": "Combien y a-t-il de régions en France ?",
+      "answer": "18 régions : 13 en France métropolitaine (dont la Corse) et 5 régions/départements d'outre-mer (Guadeloupe, Martinique, Guyane, La Réunion et Mayotte). Elles gèrent notamment les lycées, les transports régionaux et le développement économique.",
+      "verified_via": "Fiche officielle Le découpage administratif (1/3 et 3/3) ; INSEE"
+    },
+    {
+      "num": 32,
+      "subtheme": "État de droit, démocratie et institutions françaises",
+      "question": "Quel est le rôle du Défenseur des droits ?",
+      "answer": "Autorité constitutionnelle indépendante (art. 71-1), il veille au respect des droits et libertés : il règle les litiges entre usagers et services publics, lutte contre les discriminations, défend les droits de l'enfant, contrôle la déontologie de la sécurité et protège les lanceurs d'alerte.",
+      "verified_via": "Fiche officielle Les acteurs institutionnels (Thème 3) ; Constitution (art. 71-1) ; vie-publique.fr"
+    },
+    {
+      "num": 33,
+      "subtheme": "Union européenne",
+      "question": "Depuis quand l'euro est-elle la monnaie unique ?",
+      "answer": "Depuis le 1er janvier 1999 comme monnaie comptable (scripturale), et depuis le 1er janvier 2002 pour la mise en circulation effective des pièces et billets en France et dans la zone euro.",
+      "verified_via": "Fiche officielle Thème 4 (2002) ; fr.wikipedia.org ; sgae.gouv.fr"
+    },
+    {
+      "num": 34,
+      "subtheme": "Collectivités territoriales",
+      "question": "Quel est le rôle principal du département ?",
+      "answer": "L'action sociale et les solidarités (gestion du RSA, aide sociale à l'enfance, aide aux personnes âgées et handicapées). Il gère également les collèges et les routes départementales (101 départements en France).",
+      "verified_via": "Fiche officielle Le découpage administratif (1/3 et 3/3)"
+    },
+    {
+      "num": 35,
+      "subtheme": "Collectivités territoriales",
+      "question": "Quel est le rôle principal des communes ?",
+      "answer": "Gérer les services de proximité et les affaires d'intérêt local : écoles maternelles et primaires, urbanisme, logement, action sociale locale, état civil, voirie communale et équipements culturels ou sportifs.",
+      "verified_via": "Fiche officielle Le découpage administratif (1/3 et 3/3)"
+    },
+    {
+      "num": 36,
+      "subtheme": "Collectivités territoriales",
+      "question": "Combien de communes environ existe-t-il en France ?",
+      "answer": "Environ 35 000 communes (exactement 34 875 selon l'INSEE au 1er janvier 2025 et 2026, dont 34 746 en métropole et 129 en outre-mer). C'est la collectivité territoriale la plus nombreuse.",
+      "verified_via": "Fiche officielle Le découpage administratif (1/3 et 3/3) ; INSEE COG 2025/2026"
+    },
+    {
+      "num": 37,
+      "subtheme": "Union européenne",
+      "question": "Quel traité concerne la construction de l'Union européenne ?",
+      "answer": "Les principaux traités fondateurs et réformateurs sont : le traité de Paris (1951, CECA), les traités de Rome (1957, CEE/Euratom), le traité de Maastricht (1992, création de l'UE) et le traité de Lisbonne (2007).",
+      "verified_via": "Fiche officielle Les étapes clés de la construction européenne ; fr.wikipedia.org"
+    },
+    {
+      "num": 38,
+      "subtheme": "Union européenne",
+      "question": "Quel État a quitté l'Union européenne en 2020 ?",
+      "answer": "Le Royaume-Uni, qui a officiellement quitté l'Union européenne le 31 janvier 2020 (Brexit), à la suite du référendum britannique de 2016. L'Union européenne compte depuis 27 États membres.",
+      "verified_via": "Fiche officielle Les étapes clés de la construction européenne ; fr.wikipedia.org"
+    },
+    {
+      "num": 39,
+      "subtheme": "Union européenne",
+      "question": "Quelle est la devise de l’Union européenne ?",
+      "answer": "« Unie dans la diversité » (adoptée en 2000). Elle symbolise le rassemblement des peuples européens pour la paix et la prospérité dans le respect de leurs cultures, traditions et langues.",
+      "verified_via": "Fiche officielle Les symboles européens (2/2)"
+    },
+    {
+      "num": 40,
+      "subtheme": "Union européenne",
+      "question": "Quel est l'hymne de l'Union européenne ?",
+      "answer": "L'« Ode à la joie », extrait de la 9e Symphonie de Ludwig van Beethoven (sans paroles). Adoptée par le Conseil de l'Europe en 1972 puis par la CEE en 1985, elle symbolise liberté, paix et solidarité.",
+      "verified_via": "Fiche officielle Les symboles européens (1/2) ; europa.eu"
+    },
+    {
+      "num": 41,
+      "subtheme": "Union européenne",
+      "question": "De quoi est composé le drapeau européen ?",
+      "answer": "D'un cercle de douze étoiles d'or (jaunes) à cinq branches sur un fond bleu. Le chiffre douze symbolise la perfection, l'unité et la solidarité, indépendamment du nombre d'États membres (27).",
+      "verified_via": "Fiche officielle Les symboles européens (1/2) ; europa.eu"
+    },
+    {
+      "num": 42,
+      "subtheme": "Union européenne",
+      "question": "De quelle couleur est le drapeau européen ?",
+      "answer": "Bleu avec des étoiles jaunes (d'or) : douze étoiles dorées formant un cercle sur un fond bleu azur.",
+      "verified_via": "Fiche officielle Les symboles européens (1/2)"
+    },
+    {
+      "num": 43,
+      "subtheme": "Union européenne",
+      "question": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?",
+      "answer": "En 1992 (signé le 7 février 1992, entré en vigueur le 1er novembre 1993). Il crée l'Union européenne, institue la citoyenneté européenne et prépare la monnaie unique (l'euro).",
+      "verified_via": "Fiche officielle Les étapes clés de la construction européenne ; fr.wikipedia.org"
+    },
+    {
+      "num": 44,
+      "subtheme": "Union européenne",
+      "question": "Où est le siège du Parlement européen ?",
+      "answer": "À Strasbourg (France), qui est son siège officiel où se tiennent les sessions plénières mensuelles. Les commissions parlementaires se réunissent également à Bruxelles et le secrétariat général est à Luxembourg.",
+      "verified_via": "Fiche officielle Le fonctionnement européen (2/2) ; fr.wikipedia.org ; europa.eu"
+    },
+    {
+      "num": 45,
+      "subtheme": "Union européenne",
+      "question": "Où est le siège de la Commission européenne ?",
+      "answer": "À Bruxelles (Belgique), principalement dans le bâtiment du Berlaymont (avec certains services à Luxembourg). Elle représente l'intérêt général de l'UE, propose les lois européennes et exécute les décisions.",
+      "verified_via": "Fiche officielle Le fonctionnement européen (1/2 et 2/2) ; fr.wikipedia.org"
+    },
+    {
+      "num": 46,
+      "subtheme": "Union européenne",
+      "question": "Quel État n'est pas membre de l'Union européenne ?",
+      "answer": "Parmi les pays européens non membres de l'UE (qui compte 27 États) figurent notamment : le Royaume-Uni (sorti en 2020), la Suisse, la Norvège, l'Islande, la Turquie, l'Ukraine, la Serbie, Monaco et Andorre.",
+      "verified_via": "Fiche officielle Les étapes clés de la construction européenne ; fr.wikipedia.org"
+    },
+    {
+      "num": 47,
+      "subtheme": "Union européenne",
+      "question": "Quand célèbre-t-on la journée de l'Europe ?",
+      "answer": "Le 9 mai de chaque année. Cette date commémore la déclaration Schuman du 9 mai 1950, acte fondateur de la construction européenne.",
+      "verified_via": "Fiche officielle Les symboles européens (2/2)"
+    },
+    {
+      "num": 48,
+      "subtheme": "Union européenne",
+      "question": "À quelle fréquence les élections européennes sont-elles organisées ?",
+      "answer": "Tous les 5 ans, au suffrage universel direct. Elles permettent d'élire les 720 députés du Parlement européen (dont 81 représentants pour la France depuis 2024).",
+      "verified_via": "Fiche officielle Les élections européennes"
+    },
+    {
+      "num": 49,
+      "subtheme": "Union européenne",
+      "question": "Quelle condition est nécessaire pour voter aux élections européennes ?",
+      "answer": "Pour voter en France : avoir la nationalité française ou celle d'un autre État membre de l'UE, résider en France, avoir au moins 18 ans, jouir de ses droits civils et politiques et être inscrit sur les listes électorales.",
+      "verified_via": "Fiche officielle Les élections européennes ; service-public.fr"
+    },
+    {
+      "num": 50,
+      "subtheme": "Union européenne",
+      "question": "Quel pays est un pays fondateur de l'Union européenne ?",
+      "answer": "Les 6 pays fondateurs (traité de Paris 1951 et traités de Rome 1957) sont : la France, l'Allemagne (alors RFA), l'Italie, la Belgique, les Pays-Bas et le Luxembourg.",
+      "verified_via": "Fiche officielle Les étapes clés de la construction européenne ; fr.wikipedia.org"
+    }
+  ]
+}

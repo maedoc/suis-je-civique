@@ -1,0 +1,362 @@
+[
+  {
+    "num": 1,
+    "correct": "Être bénévole dans une association ou voter aux élections",
+    "distractors": [
+      "Regarder les débats politiques à la télévision chez soi",
+      "Faire ses courses dans un commerce de proximité",
+      "Partir en vacances dans une autre région de France"
+    ]
+  },
+  {
+    "num": 2,
+    "correct": "Le droit d'exprimer librement ses opinions dans les limites de la loi",
+    "distractors": [
+      "Le droit de tout dire sans aucune limite ni sanction légale",
+      "Le droit d'insulter une personne tant que cela reste sur internet",
+      "Le droit d'imposer ses convictions politiques à ses collègues de travail"
+    ]
+  },
+  {
+    "num": 3,
+    "correct": "À autoriser un étranger à résider légalement en France",
+    "distractors": [
+      "À voter aux élections présidentielles et législatives françaises",
+      "À obtenir automatiquement la nationalité française après un an",
+      "À remplacer le passeport pour voyager dans le monde entier"
+    ]
+  },
+  {
+    "num": 4,
+    "correct": "Se déplacer et choisir librement son lieu de résidence en France",
+    "distractors": [
+      "Conduire un véhicule sur la voie publique sans permis",
+      "Entrer librement dans n'importe quelle propriété privée",
+      "Voyager dans les transports en commun sans payer de billet"
+    ]
+  },
+  {
+    "num": 5,
+    "correct": "Sur les sites officiels de l'État se terminant par .gouv.fr",
+    "distractors": [
+      "Sur tous les sites commerciaux enregistrés en .fr",
+      "Uniquement sur les réseaux sociaux des partis politiques",
+      "Sur les sites privés d'actualités et de presse nationale"
+    ]
+  },
+  {
+    "num": 6,
+    "correct": "citoyens",
+    "distractors": [
+      "patriotes",
+      "Français",
+      "soldats"
+    ]
+  },
+  {
+    "num": 7,
+    "correct": "Le jour de gloire est arrivé !",
+    "distractors": [
+      "Le temps de paix est annoncé !",
+      "Le jour de fête est célébré !",
+      "Le chant du peuple s'est levé !"
+    ]
+  },
+  {
+    "num": 8,
+    "correct": "Vivre librement et exprimer ses opinions sans nuire à autrui",
+    "distractors": [
+      "Refuser de respecter les lois qui ne lui conviennent pas",
+      "Détenir une arme à feu sans aucune autorisation légale",
+      "Empêcher ses voisins de pratiquer leur religion chez eux"
+    ]
+  },
+  {
+    "num": 9,
+    "correct": "Chacun est libre de pratiquer sa religion dans le respect de l'ordre public",
+    "distractors": [
+      "Toute pratique religieuse est strictement interdite dans l'espace public",
+      "Seules les religions historiques reconnues par l'État sont autorisées",
+      "Les citoyens doivent déclarer leur religion à la mairie chaque année"
+    ]
+  },
+  {
+    "num": 10,
+    "correct": "Non, les cours obligatoires et la mixité s'appliquent à tous les élèves",
+    "distractors": [
+      "Oui, les parents peuvent choisir les matières selon leurs convictions",
+      "Oui, une simple lettre écrite des parents suffit pour dispenser l'élève",
+      "Non, sauf si l'enfant est inscrit dans une école publique primaire"
+    ]
+  },
+  {
+    "num": 11,
+    "correct": "Liberté, Égalité, Fraternité",
+    "distractors": [
+      "Liberté, Justice, Solidarité",
+      "Union, Travail, Patrie",
+      "Paix, Égalité, Démocratie"
+    ]
+  },
+  {
+    "num": 12,
+    "correct": "Strictement interdite et non reconnue par la loi française",
+    "distractors": [
+      "Autorisée si le mariage a été célébré à l'étranger",
+      "Tolérée en cas d'accord écrit devant un représentant religieux",
+      "Reconnue comme une forme simplifiée de divorce en France"
+    ]
+  },
+  {
+    "num": 13,
+    "correct": "Payer ses impôts est une obligation répartie selon les revenus de chacun",
+    "distractors": [
+      "Seuls les citoyens de nationalité française doivent payer des impôts",
+      "Le paiement des impôts est facultatif pour les résidents étrangers",
+      "Chaque contribuable choisit librement quels services publics il finance"
+    ]
+  },
+  {
+    "num": 14,
+    "correct": "Non, c'est un outrage interdit et puni par la loi",
+    "distractors": [
+      "Oui, c'est toujours autorisé au nom de la liberté d'expression",
+      "Oui, à condition de le faire lors d'une manifestation déclarée",
+      "Non, sauf si le drapeau appartient à la personne qui le brûle"
+    ]
+  },
+  {
+    "num": 15,
+    "correct": "Il les interdit, les sanctionne pénalement et protège les victimes",
+    "distractors": [
+      "Il se contente de recommandations sans prévoir de sanctions pénales",
+      "Il laisse chaque employeur libre de fixer ses propres critères",
+      "Il sanctionne uniquement les discriminations commises dans la fonction publique"
+    ]
+  },
+  {
+    "num": 16,
+    "correct": "La République française, la démocratie et la liberté du peuple",
+    "distractors": [
+      "La première reine élue par le Parlement français en 1789",
+      "La sainte patronne officielle des religions reconnues en France",
+      "L'héroïne militaire qui a fondé la Cinquième République en 1958"
+    ]
+  },
+  {
+    "num": 17,
+    "correct": "Le droit de créer librement une association ou d'y adhérer",
+    "distractors": [
+      "L'obligation pour chaque habitant d'adhérer à une association locale",
+      "Le droit réservé aux seuls citoyens français de fonder une association",
+      "Le droit de créer une association uniquement avec l'accord du maire"
+    ]
+  },
+  {
+    "num": 18,
+    "correct": "Pouvoir faire tout ce qui ne nuit pas à autrui, dans le respect de la loi",
+    "distractors": [
+      "Pouvoir faire tout ce que l'on veut sans aucune règle ni limite",
+      "Pouvoir choisir les lois de la République que l'on souhaite appliquer",
+      "Pouvoir imposer ses propres opinions aux personnes qui pensent autrement"
+    ]
+  },
+  {
+    "num": 19,
+    "correct": "L'hymne national officiel de la République française",
+    "distractors": [
+      "La devise inscrite sur le fronton des mairies françaises",
+      "La loi fondamentale qui organise les pouvoirs de l'État",
+      "La fête nationale célébrée chaque année le 14 juillet"
+    ]
+  },
+  {
+    "num": 20,
+    "correct": "Sur la carte nationale d'identité et les courriers officiels de l'État",
+    "distractors": [
+      "Sur les tickets de caisse des commerces et supermarchés privés",
+      "Sur les factures d'électricité et les contrats d'assurance privés",
+      "Sur les cartes bancaires délivrées par toutes les banques privées"
+    ]
+  },
+  {
+    "num": 21,
+    "correct": "C'est une discrimination interdite, punie de prison et d'amende",
+    "distractors": [
+      "C'est autorisé dans les entreprises privées de moins de 50 salariés",
+      "C'est légal si l'employeur justifie ce choix par des raisons internes",
+      "C'est toléré tant que le refus n'est pas écrit dans l'offre d'emploi"
+    ]
+  },
+  {
+    "num": 22,
+    "correct": "Tous les individus ont les mêmes droits et devoirs devant la loi",
+    "distractors": [
+      "Tous les habitants doivent percevoir exactement le même salaire",
+      "Tous les citoyens doivent partager les mêmes opinions politiques",
+      "Seuls les citoyens nés en France bénéficient de l'égalité devant la loi"
+    ]
+  },
+  {
+    "num": 23,
+    "correct": "C'est l'unique langue officielle de la République selon la Constitution",
+    "distractors": [
+      "Elle partage le statut de langue officielle avec l'anglais",
+      "Elle est facultative dans les administrations et devant la justice",
+      "Elle est remplacée par les langues régionales dans les écoles publiques"
+    ]
+  },
+  {
+    "num": 24,
+    "correct": "Le drapeau tricolore, La Marseillaise, la devise et Marianne",
+    "distractors": [
+      "La tour Eiffel, le coq gaulois, le béret et la baguette",
+      "La couronne royale, la fleur de lys et le sceptre",
+      "Le drapeau européen, l'euro, le Louvre et Notre-Dame"
+    ]
+  },
+  {
+    "num": 25,
+    "correct": "Non, l'injure publique discriminatoire est un délit puni par la loi",
+    "distractors": [
+      "Oui, la liberté d'expression autorise toutes les insultes publiques",
+      "Oui, tant que la personne visée n'est pas présente sur place",
+      "Non, sauf si l'insulte est publiée de façon anonyme sur internet"
+    ]
+  },
+  {
+    "num": 26,
+    "correct": "Une République indivisible, laïque, démocratique et sociale",
+    "distractors": [
+      "Une monarchie constitutionnelle parlementaire",
+      "Un État fédéral composé d'États autonomes",
+      "Une république confessionnelle à religion officielle"
+    ]
+  },
+  {
+    "num": 27,
+    "correct": "Pour garantir la neutralité, l'égalité et la liberté de conscience des élèves",
+    "distractors": [
+      "Pour interdire aux élèves d'avoir une religion dans leur vie privée",
+      "Pour imposer une seule religion commune à l'ensemble des classes",
+      "Pour supprimer l'enseignement de l'histoire des religions au programme"
+    ]
+  },
+  {
+    "num": 28,
+    "correct": "1905",
+    "distractors": [
+      "1789",
+      "1945",
+      "1958"
+    ]
+  },
+  {
+    "num": 29,
+    "correct": "Oui, la liberté de conscience garantit le droit de ne pas croire",
+    "distractors": [
+      "Non, chaque résident doit appartenir à une religion reconnue",
+      "Oui, mais uniquement après en avoir informé la préfecture",
+      "Non, l'athéisme est interdit dans les lieux publics en France"
+    ]
+  },
+  {
+    "num": 30,
+    "correct": "La liberté de conscience et le libre exercice des cultes",
+    "distractors": [
+      "Le financement public obligatoire des lieux de culte par l'État",
+      "Le droit d'imposer ses règles religieuses dans les services publics",
+      "L'interdiction totale d'exprimer toute conviction religieuse en France"
+    ]
+  },
+  {
+    "num": 31,
+    "correct": "Ni les élèves ni les personnels de l'école publique",
+    "distractors": [
+      "Tous les élèves, mais pas les enseignants ni les directeurs",
+      "Uniquement les élèves du lycée, mais pas ceux du primaire",
+      "Les enseignants et les élèves, à condition de rester silencieux"
+    ]
+  },
+  {
+    "num": 32,
+    "correct": "L'État ne reconnaît, ne salarie ni ne subventionne aucun culte",
+    "distractors": [
+      "L'État interdit toute pratique religieuse sur le territoire national",
+      "L'État finance uniquement la religion majoritaire en France",
+      "L'État oblige les citoyens à cacher leurs croyances chez eux"
+    ]
+  },
+  {
+    "num": 33,
+    "correct": "Porter un signe religieux à visage découvert sans troubler le service",
+    "distractors": [
+      "Exiger d'être reçu uniquement par un agent de même religion",
+      "Distribuer des tracts religieux aux autres usagers dans le hall",
+      "Refuser de montrer son visage lors d'un contrôle d'identité"
+    ]
+  },
+  {
+    "num": 34,
+    "correct": "Tous les agents publics et personnels chargés du service public",
+    "distractors": [
+      "Uniquement les usagers étrangers venus déposer un dossier",
+      "Seulement le préfet et les directeurs, pas les agents d'accueil",
+      "Personne, car la neutralité ne s'applique qu'à l'école publique"
+    ]
+  },
+  {
+    "num": 35,
+    "correct": "Oui, ils doivent être strictement neutres dans l'exercice de leurs fonctions",
+    "distractors": [
+      "Non, ils peuvent afficher leurs convictions religieuses au guichet",
+      "Oui, mais uniquement lorsqu'ils travaillent dans une école publique",
+      "Non, la neutralité ne concerne que les élus et non les fonctionnaires"
+    ]
+  },
+  {
+    "num": 36,
+    "correct": "La liberté de conscience, la neutralité de l'État et l'égalité de tous",
+    "distractors": [
+      "La suppression des fêtes et lieux de culte sur tout le territoire",
+      "La priorité accordée aux lois religieuses sur les lois civiles",
+      "L'obligation pour chaque citoyen de déclarer sa confession à l'État"
+    ]
+  },
+  {
+    "num": 37,
+    "correct": "Oui, chacun peut changer de religion librement et sans sanction",
+    "distractors": [
+      "Non, on conserve toute sa vie la religion de sa naissance",
+      "Oui, mais seulement après avoir obtenu l'accord du tribunal",
+      "Non, sauf en cas de mariage civil avec un citoyen français"
+    ]
+  },
+  {
+    "num": 38,
+    "correct": "Un principe constitutionnel garantissant liberté de conscience et neutralité",
+    "distractors": [
+      "Une religion officielle d'État imposée à tous les citoyens",
+      "Une opinion politique interdisant de croire en une religion",
+      "Une règle facultative appliquée seulement dans certaines communes"
+    ]
+  },
+  {
+    "num": 39,
+    "correct": "Le port de signes religieux ostensibles par les élèves et le prosélytisme",
+    "distractors": [
+      "L'étude historique des grandes religions dans les cours d'histoire",
+      "La fréquentation de l'école publique par des élèves croyants",
+      "L'accueil des parents d'élèves portant un signe religieux à la sortie"
+    ]
+  },
+  {
+    "num": 40,
+    "correct": "La France est une République indivisible, laïque, démocratique et sociale",
+    "distractors": [
+      "La France est une République fédérale, confessionnelle et monarchique",
+      "La France reconnaît une religion officielle et protège les autres cultes",
+      "La France réserve l'égalité devant la loi aux seuls citoyens majeurs"
+    ]
+  }
+]

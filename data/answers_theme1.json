@@ -1,0 +1,285 @@
+{
+  "theme": "Principes et valeurs de la République",
+  "items": [
+    {
+      "num": 1,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Parmi les propositions suivantes, laquelle constitue une participation citoyenne ?",
+      "answer": "S'impliquer dans la vie collective et démocratique : voter aux élections, être bénévole dans une association, adhérer à un syndicat ou un parti politique, assister à un conseil municipal ou participer à une consultation citoyenne (conseil de quartier, budget participatif).",
+      "verified_via": "Fiche officielle (La fraternité 2/2) + vie-publique.fr"
+    },
+    {
+      "num": 2,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Que garantit la liberté d’expression ?",
+      "answer": "Garantie par l'article 11 de la DDHC de 1789, elle permet à chacun d'exprimer librement ses opinions, par la parole, l'écrit ou la caricature (y compris critiquer une religion), dans les limites fixées par la loi (interdiction des injures, diffamations et incitations à la haine).",
+      "verified_via": "Fiche officielle (Le blasphème) + DDHC 1789 art. 10-11 (Légifrance)"
+    },
+    {
+      "num": 3,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "À quoi sert un titre de séjour ?",
+      "answer": "Il autorise un ressortissant étranger (hors UE/EEE/Suisse) à résider légalement en France plus de 3 mois, à circuler (quitter le pays et y revenir avec un passeport), à accéder aux droits sociaux et, selon la mention de la carte, à travailler.",
+      "verified_via": "Fiche officielle (La liberté, Contrat d'engagement républicain) + service-public.fr"
+    },
+    {
+      "num": 4,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "La liberté de circulation permet à toute personne de :",
+      "answer": "Se déplacer librement sur l'ensemble du territoire français, choisir librement son lieu de résidence, ainsi que quitter la France et y revenir (sous réserve d'un titre de séjour valide pour les étrangers), dans les limites de la loi et de l'ordre public.",
+      "verified_via": "Fiche officielle (La liberté) + vie-publique.fr / Conseil constitutionnel"
+    },
+    {
+      "num": 5,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Sur quel site internet peut-on retrouver le symbole de la République française ?",
+      "answer": "Sur les sites officiels de l'État et des administrations françaises, identifiables par l'extension .gouv.fr (interieur.gouv.fr, info.gouv.fr) ou les portails officiels (service-public.fr, elysee.fr, vie-publique.fr), qui affichent le bloc-marque (Marianne, tricolore et devise).",
+      "verified_via": "Fiche officielle (Marianne) + info.gouv.fr / systeme-de-design.gouv.fr"
+    },
+    {
+      "num": 6,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Complétez ces paroles de la Marseillaise : \"Aux armes […] ! Formez vos bataillons\"",
+      "answer": "« Aux armes, citoyens ! Formez vos bataillons » (début du refrain de La Marseillaise, suivi de : « Marchons, marchons ! Qu'un sang impur abreuve nos sillons ! »).",
+      "verified_via": "Fiche officielle (L'hymne français) + elysee.fr / Wikipédia"
+    },
+    {
+      "num": 7,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Complétez les paroles de la Marseillaise : \"Allons enfants de la patrie […]\"",
+      "answer": "« Allons enfants de la Patrie, Le jour de gloire est arrivé ! » (deux premiers vers du premier couplet de La Marseillaise, composée en 1792 par Rouget de Lisle).",
+      "verified_via": "Fiche officielle (L'hymne français) + elysee.fr / Wikipédia"
+    },
+    {
+      "num": 8,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "En application de la liberté individuelle, quelle proposition est correcte ? Une personne peut :",
+      "answer": "Penser, s'exprimer et vivre librement sans nuire à autrui : se déplacer sur le territoire, avoir ou non une religion, exprimer ses opinions, vivre avec la personne de son choix et bénéficier du respect de sa vie privée (sans détention arbitraire).",
+      "verified_via": "Fiche officielle (La liberté) + DDHC 1789 art. 4 et 7 (Légifrance)"
+    },
+    {
+      "num": 9,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Concernant la pratique de la religion, quelle proposition est correcte ?",
+      "answer": "Chacun est libre de pratiquer la religion de son choix, d'en changer ou de ne pas en avoir, y compris dans l'espace public, à condition de respecter la loi, l'ordre public et la liberté des autres (sans contrainte ni trouble).",
+      "verified_via": "Fiches officielles (La définition de la laïcité 1/2 et 2/2, La laïcité dans l'espace public)"
+    },
+    {
+      "num": 10,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "En tant que parent, peut-on refuser que son enfant participe aux cours de sport à l'école car ils sont mixtes ?",
+      "answer": "Non. L'école publique est mixte et suit un programme national fixé par l'État. Selon la Charte de la laïcité, nul ne peut invoquer des motifs religieux ou personnels pour refuser un cours (sport, sortie scolaire) ou une règle de l'école.",
+      "verified_via": "Fiches officielles (La laïcité à l'école 1/2 et 2/2, Charte de la laïcité art. 9 et 13)"
+    },
+    {
+      "num": 11,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Quelle est la devise de la France ?",
+      "answer": "« Liberté, Égalité, Fraternité ». Apparue lors de la Révolution de 1789, adoptée officiellement en 1848 et inscrite à l'article 2 de la Constitution de 1958, elle exprime les trois valeurs fondamentales de la République.",
+      "verified_via": "Fiche officielle (La devise française) + Constitution de 1958 art. 2 (Légifrance)"
+    },
+    {
+      "num": 12,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "La répudiation de sa femme est :",
+      "answer": "Strictement interdite et non reconnue en France, car cette rupture unilatérale du mariage est contraire à l'ordre public et au principe d'égalité entre les femmes et les hommes. Seul le divorce légal, garantissant des droits égaux aux deux époux, est reconnu.",
+      "verified_via": "Fiche officielle (L'égalité 2/3) + droit français / ordre public international"
+    },
+    {
+      "num": 13,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?",
+      "answer": "Payer ses impôts est une obligation pour tous, répartie selon les revenus et facultés de chacun (art. 13 de la DDHC). Ils financent les services publics accessibles à tous (écoles, hôpitaux, justice, police, routes) et la solidarité collective.",
+      "verified_via": "Fiche officielle (La fraternité 1/2) + DDHC 1789 art. 13 / vie-publique.fr"
+    },
+    {
+      "num": 14,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Peut-on brûler publiquement un drapeau français ?",
+      "answer": "Non. L'outrage public au drapeau tricolore (le brûler, le détruire ou l'utiliser de manière dégradante) est interdit et puni : jusqu'à 1 500 € d'amende (art. R. 645-15), voire 7 500 € (et 6 mois de prison en réunion) lors d'une manifestation publique organisée (art. 433-5-1).",
+      "verified_via": "Fiche officielle (Le drapeau français) + Code pénal art. 433-5-1 et R. 645-15 (Légifrance)"
+    },
+    {
+      "num": 15,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Que fait l’État pour lutter contre les discriminations ?",
+      "answer": "Il les interdit (plus de 26 critères prohibés) et les sanctionne pénalement (jusqu'à 3 ans de prison et 45 000 € d'amende, voire 5 ans et 75 000 € en lieu public), mène des plans de prévention (DILCRAH) et protège les victimes via le Défenseur des droits.",
+      "verified_via": "Fiche officielle (L'égalité 3/3) + Code pénal art. 225-2 / service-public.fr"
+    },
+    {
+      "num": 16,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Que représente Marianne ?",
+      "answer": "Symbole officiel de la République française apparu pendant la Révolution, Marianne représente la République, la démocratie, la volonté du peuple et la devise « Liberté, Égalité, Fraternité ». Elle porte le bonnet phrygien, symbole de la liberté.",
+      "verified_via": "Fiche officielle (Marianne) + elysee.fr"
+    },
+    {
+      "num": 17,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Qu'est-ce que la liberté d'association ?",
+      "answer": "Garantie par la loi du 1er juillet 1901, c'est le droit pour toute personne, française ou étrangère, de créer librement une association à but non lucratif (à partir de deux personnes, sans autorisation préalable) ou d'y adhérer.",
+      "verified_via": "Fiche officielle (La fraternité 2/2) + loi du 1er juillet 1901"
+    },
+    {
+      "num": 18,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Qu'est-ce que la liberté ?",
+      "answer": "Valeur fondamentale inscrite à l'article 4 de la DDHC de 1789, la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui : penser, s'exprimer et vivre librement, dans le respect de la loi et des libertés des autres.",
+      "verified_via": "Fiche officielle (La liberté) + DDHC 1789 art. 4 (Légifrance)"
+    },
+    {
+      "num": 19,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Qu'est-ce que la Marseillaise ?",
+      "answer": "C'est l'hymne national de la France (article 2 de la Constitution). Composé en 1792 par Claude Joseph Rouget de Lisle pendant la Révolution et devenu hymne officiel en 1879, ce chant symbolise la liberté, la résistance et l'unité nationale.",
+      "verified_via": "Fiche officielle (L'hymne français) + Constitution art. 2 / elysee.fr"
+    },
+    {
+      "num": 20,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Sur quel document peut-on voir Marianne ?",
+      "answer": "Sur la carte nationale d'identité, les documents administratifs officiels (déclaration d'impôts, courriers portant le bloc-marque de l'État), les timbres-poste et certaines pièces d'euro françaises. Son buste figure également dans toutes les mairies.",
+      "verified_via": "Fiche officielle (Marianne) + info.gouv.fr"
+    },
+    {
+      "num": 21,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Un employeur refuse d’embaucher des femmes dans son entreprise. Que dit la loi ?",
+      "answer": "C'est une discrimination fondée sur le sexe, strictement interdite par le Code du travail et le Code pénal (art. 225-1 et 225-2). L'employeur encourt jusqu'à 3 ans d'emprisonnement et 45 000 € d'amende.",
+      "verified_via": "Fiches officielles (L'égalité 2/3 et 3/3) + Code pénal art. 225-2 / service-public.fr"
+    },
+    {
+      "num": 22,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Une des valeurs de la devise républicaine est l'égalité. Qu'est-ce que cela signifie ?",
+      "answer": "Tous les individus ont les mêmes droits et devoirs sans discrimination (sexe, origine, religion, handicap...) : égalité devant la loi, égalité femmes-hommes, égalité des droits civiques et accès égal aux services publics. Des tarifs adaptés restent possibles selon les situations.",
+      "verified_via": "Fiches officielles (L'égalité 1/3 et 2/3) + DDHC 1789 art. 1er et 6"
+    },
+    {
+      "num": 23,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Quelle est la place de la langue française dans la République ?",
+      "answer": "Selon l'article 2 de la Constitution (depuis 1992), « la langue de la République est le français ». C'est l'unique langue officielle (école, administration, justice, vie publique), garante de l'égalité d'accès aux droits et de la cohésion nationale ; les langues régionales relèvent du patrimoine.",
+      "verified_via": "Fiche officielle (La langue française) + Constitution art. 2 (Légifrance)"
+    },
+    {
+      "num": 24,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Quels sont des symboles officiels de la République française ?",
+      "answer": "Le drapeau tricolore (bleu, blanc, rouge), l'hymne national (La Marseillaise) et la devise (« Liberté, Égalité, Fraternité »), inscrits à l'article 2 de la Constitution, ainsi que Marianne et la fête nationale du 14 juillet. Le coq est un symbole coutumier non officiel.",
+      "verified_via": "Fiches officielles (Les symboles de la République) + Constitution art. 2"
+    },
+    {
+      "num": 25,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "A-t-on le droit d'insulter publiquement quelqu’un parce qu’il est différent (handicap, apparence physique, sexe…) ?",
+      "answer": "Non. L'injure publique est interdite et sanctionnée par la loi (jusqu'à 12 000 € d'amende pour injure publique envers un particulier, et jusqu'à 1 an de prison et 45 000 € d'amende pour injure discriminatoire fondée sur le handicap, le sexe, l'origine ou la religion).",
+      "verified_via": "Fiches officielles (L'égalité 3/3, Le blasphème) + loi de 1881 art. 33 / service-public.fr"
+    },
+    {
+      "num": 26,
+      "subtheme": "Valeurs, devise et symboles de la République",
+      "question": "Le régime de la France est :",
+      "answer": "Une République démocratique (Constitution de 1958, art. 1er : « République indivisible, laïque, démocratique et sociale »). Sous la Ve République, c'est un régime semi-présidentiel fondé sur la souveraineté du peuple, le suffrage universel et la séparation des pouvoirs.",
+      "verified_via": "Fiche officielle (La définition de la laïcité 1/2) + Constitution art. 1er et 2 (Légifrance)"
+    },
+    {
+      "num": 27,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "Pourquoi le principe de laïcité doit-il être respecté à l'école ?",
+      "answer": "Pour garantir la neutralité de l'enseignement, l'égalité de traitement entre tous les élèves et la liberté de conscience. Elle protège les élèves de tout prosélytisme ou pression, leur permet de construire librement leur esprit critique et favorise le vivre-ensemble.",
+      "verified_via": "Fiches officielles (La laïcité à l'école 1/2 et 2/2, Charte de la laïcité)"
+    },
+    {
+      "num": 28,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "En quelle année la loi de séparation des Églises et de l'Etat a-t-elle été votée ?",
+      "answer": "En 1905 (loi du 9 décembre 1905). Elle garantit la liberté de conscience et le libre exercice des cultes, et pose le principe que la République ne reconnaît, ne salarie ni ne subventionne aucun culte.",
+      "verified_via": "Fiche officielle (Histoire de la laïcité) + vie-publique.fr / Légifrance"
+    },
+    {
+      "num": 29,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "Une personne a-t-elle le droit de ne pas croire en une religion ?",
+      "answer": "Oui. La laïcité et la liberté de conscience garantissent à toute personne le droit de croire, de ne pas croire, de ne plus croire ou de changer de religion, sans pouvoir être contrainte ni discriminée.",
+      "verified_via": "Fiches officielles (La définition de la laïcité 1/2 et 2/2)"
+    },
+    {
+      "num": 30,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "Quel droit est garanti par la laïcité ?",
+      "answer": "La liberté de conscience : le droit de croire ou de ne pas croire, de changer de religion et de pratiquer librement son culte dans le respect de l'ordre public, ainsi que l'égalité devant la loi sans distinction de croyance.",
+      "verified_via": "Fiche officielle (La définition de la laïcité 1/2) + loi du 9 décembre 1905"
+    },
+    {
+      "num": 31,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "À l'école publique, qui peut porter des signes religieux très visibles ?",
+      "answer": "Personne parmi les élèves ni les personnels : la loi du 15 mars 2004 interdit aux élèves (écoles, collèges et lycées publics) tout signe ou tenue manifestant ostensiblement une religion, et tous les personnels ont un devoir de stricte neutralité. Les parents d'élèves (usagers) ne sont pas visés par cette loi.",
+      "verified_via": "Fiches officielles (La laïcité à l'école 1/2) + loi du 15 mars 2004 (Code de l'éducation art. L141-5-1)"
+    },
+    {
+      "num": 32,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "Selon le principe de laïcité, que signifie la neutralité de l’État ?",
+      "answer": "L'État, les collectivités territoriales et les services publics sont indépendants des religions : ils ne reconnaissent, ne salarient ni ne subventionnent aucun culte, ne privilégient aucune religion et traitent tous les citoyens à égalité sans distinction de croyance.",
+      "verified_via": "Fiche officielle (La définition de la laïcité 1/2) + loi de 1905 / vie-publique.fr"
+    },
+    {
+      "num": 33,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "Que peut faire un usager du service public dans une mairie ?",
+      "answer": "N'étant pas soumis à la neutralité, un usager peut porter un signe religieux (à visage découvert, loi du 11 octobre 2010), à condition de respecter le bon fonctionnement du service, sans prosélytisme ni exigence d'adaptation religieuse, et en acceptant un contrôle d'identité ponctuel.",
+      "verified_via": "Fiches officielles (La laïcité dans les services publics, La laïcité dans l'espace public)"
+    },
+    {
+      "num": 34,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "Qui doit respecter le principe de neutralité religieuse dans une préfecture ?",
+      "answer": "Tous les agents publics ainsi que toute personne participant à une mission de service public dans l'exercice de leurs fonctions (et les locaux eux-mêmes, sans aucun signe religieux exposé). Les usagers n'y sont pas soumis.",
+      "verified_via": "Fiches officielles (La laïcité dans les services publics, La laïcité au travail)"
+    },
+    {
+      "num": 35,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "La laïcité impose-t-elle aux agents publics d'être neutres vis-à-vis des usagers ?",
+      "answer": "Oui. Dans l'exercice de leurs fonctions, les agents publics ont un devoir de stricte neutralité : ils ne doivent porter aucun signe religieux, politique ou philosophique, ne faire aucun prosélytisme et traiter tous les usagers de manière équitable.",
+      "verified_via": "Fiches officielles (La laïcité dans les services publics, La laïcité au travail)"
+    },
+    {
+      "num": 36,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "Que garantit le principe de laïcité ?",
+      "answer": "Il garantit la liberté de conscience (croire, ne pas croire ou changer de religion), le libre exercice des cultes dans le respect de l'ordre public, la séparation des Églises et de l'État, la neutralité des pouvoirs publics et l'égalité devant la loi.",
+      "verified_via": "Fiche officielle (La définition de la laïcité 1/2) + Constitution art. 1er / loi de 1905"
+    },
+    {
+      "num": 37,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "A-t-on le droit de changer de religion ?",
+      "answer": "Oui. En France, le droit de changer de religion ou de ne plus en avoir est pleinement garanti par la liberté de conscience et le principe de laïcité, sans aucune contrainte ni sanction.",
+      "verified_via": "Fiches officielles (La définition de la laïcité 1/2 et 2/2)"
+    },
+    {
+      "num": 38,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "Que représente la laïcité ?",
+      "answer": "C'est un principe constitutionnel (art. 1er de la Constitution de 1958), et non une opinion, qui garantit la liberté de conscience, la neutralité de l'État et l'égalité de tous les citoyens, quelles que soient leurs convictions, pour vivre ensemble dans le respect mutuel.",
+      "verified_via": "Fiches officielles (La définition de la laïcité 1/2, La laïcité à l'école 2/2)"
+    },
+    {
+      "num": 39,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "Qu'est ce qui est interdit par la Charte de la laïcité à l'école ?",
+      "answer": "Le port par les élèves de signes ou tenues manifestant ostensiblement une appartenance religieuse, tout prosélytisme ou pression, la manifestation par les personnels de leurs convictions religieuses ou politiques, et le refus d'un cours ou d'une règle scolaire pour motif religieux.",
+      "verified_via": "Fiches officielles (La laïcité à l'école 1/2 et 2/2, Charte de la laïcité art. 6, 11-14)"
+    },
+    {
+      "num": 40,
+      "subtheme": "Laïcité et neutralité de l'État",
+      "question": "Que dit l'article 1er de la Constitution française ?",
+      "answer": "« La France est une République indivisible, laïque, démocratique et sociale. Elle assure l'égalité devant la loi de tous les citoyens sans distinction d'origine, de race ou de religion. Elle respecte toutes les croyances. Son organisation est décentralisée. » (Il affirme aussi l'égal accès femmes-hommes aux mandats et responsabilités.)",
+      "verified_via": "Constitution du 4 octobre 1958 art. 1er (Légifrance) + Fiche officielle"
+    }
+  ]
+}

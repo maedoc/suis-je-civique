@@ -1,0 +1,271 @@
+{
+  "theme": "Droits et devoirs",
+  "items": [
+    {
+      "num": 1,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "À quelle liberté la PMA fait-elle référence ?",
+      "answer": "La liberté d'avoir des enfants (liberté de fonder une famille / devenir parent). Depuis la loi bioéthique du 2 août 2021, la PMA est ouverte à égalité aux couples hétérosexuels, aux couples de femmes et aux femmes non mariées.",
+      "verified_via": "Fiche officielle « Les libertés au sein du couple » + service-public.fr (loi bioéthique du 2 août 2021)"
+    },
+    {
+      "num": 2,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Au nom de quoi l'État justifie-t-il la restriction des droits ?",
+      "answer": "Au nom de l'intérêt général, de la défense de l'ordre public (sécurité, tranquillité, salubrité), de la protection des libertés d'autrui (art. 4 de la DDHC) et du respect de la dignité humaine.",
+      "verified_via": "Fiche officielle « La limite des libertés individuelles » + DDHC 1789 art. 4"
+    },
+    {
+      "num": 3,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Concernant le droit de se marier, quelle proposition est correcte ?",
+      "answer": "En France, toute personne majeure est libre de se marier (ou non) avec la personne de son choix, quel que soit son sexe (loi du 17 mai 2013). Le consentement libre des deux époux est obligatoire (art. 146 du Code civil).",
+      "verified_via": "Fiches officielles « Les libertés au sein du couple » et « Le mariage pour tous » + Code civil art. 146"
+    },
+    {
+      "num": 4,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Est-il toujours possible de divorcer ?",
+      "answer": "Oui. En vertu de la liberté conjugale, chaque époux peut demander le divorce, par consentement mutuel ou devant le juge, sans avoir à prouver de faute et même sans l'accord de son conjoint (après 1 an de séparation).",
+      "verified_via": "Fiche officielle « Les libertés au sein du couple » + service-public.fr (Code civil art. 237-238)"
+    },
+    {
+      "num": 5,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "La peine de mort est :",
+      "answer": "Totalement abolie et interdite en France : supprimée par la loi du 9 octobre 1981 (portée par Robert Badinter) et inscrite dans la Constitution depuis 2007 (art. 66-1 : « Nul ne peut être condamné à la peine de mort »).",
+      "verified_via": "Fiche officielle « L'abolition de la peine de mort » + vie-publique.fr (Constitution art. 66-1)"
+    },
+    {
+      "num": 6,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Laquelle de ces citations est inscrite dans la Déclaration des Droits de l'homme et du Citoyen de 1789 ?",
+      "answer": "Citations clés de la DDHC (1789) : « Les hommes naissent et demeurent libres et égaux en droits » (art. 1er) ; « La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui » (art. 4) ; « La loi est l'expression de la volonté générale » (art. 6) ; « Nul ne doit être inquiété pour ses opinions, même religieuses » (art. 10).",
+      "verified_via": "Fiche officielle « La Déclaration des droits de l'homme et du citoyen » (transcription intégrale)"
+    },
+    {
+      "num": 7,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Le recours à l'avortement est-il autorisé ?",
+      "answer": "Oui. L'IVG est autorisée depuis la loi Veil du 17 janvier 1975 et inscrite comme liberté garantie dans la Constitution (art. 34, révision du 8 mars 2024). Elle est possible jusqu'à 14 semaines de grossesse (16 SA) et remboursée à 100 %.",
+      "verified_via": "Fiches officielles IVG + vie-publique.fr / legifrance.gouv.fr (loi constitutionnelle n° 2024-200 du 8 mars 2024)"
+    },
+    {
+      "num": 8,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Que contient la Constitution ?",
+      "answer": "La Constitution de 1958 contient un Préambule (renvoyant à la DDHC de 1789, au Préambule de 1946 et à la Charte de l'environnement de 2004) et les règles d'organisation de l'État, de répartition des pouvoirs et de garantie des droits fondamentaux.",
+      "verified_via": "Fiche officielle « La Constitution de la Vème République »"
+    },
+    {
+      "num": 9,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Que garantit la liberté de la presse ?",
+      "answer": "Garantie par la DDHC (art. 11) et la loi du 29 juillet 1881, elle assure aux médias et aux citoyens le droit d'informer, de publier et de critiquer librement sans censure préalable, dans le respect de la loi (interdiction de la diffamation et de la haine).",
+      "verified_via": "Fiche officielle « Le blasphème » + vie-publique.fr (loi du 29 juillet 1881)"
+    },
+    {
+      "num": 10,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Que prévoit la Charte de l'environnement ?",
+      "answer": "Intégrée au bloc de constitutionnalité en 2005, elle garantit à chacun le droit de vivre dans un environnement équilibré et respectueux de la santé (art. 1er), impose le devoir de le préserver (art. 2) et consacre les principes de précaution et de développement durable.",
+      "verified_via": "Fiche officielle « La Charte de l'environnement » (loi constitutionnelle du 1er mars 2005)"
+    },
+    {
+      "num": 11,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Que signifie la dignité humaine ?",
+      "answer": "C'est le principe fondamental selon lequel chaque être humain possède une valeur intrinsèque et mérite un respect inconditionnel, sans distinction (âge, sexe, origine, santé, religion). Nul ne peut être traité comme un objet, soumis à la torture ou à l'esclavage.",
+      "verified_via": "Fiche officielle « La dignité humaine » + Charte des droits fondamentaux de l'UE (art. 1-5)"
+    },
+    {
+      "num": 12,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Que signifie le droit de manifester ?",
+      "answer": "C'est la liberté collective de se rassembler pacifiquement sur la voie publique pour exprimer des opinions ou revendications. Elle requiert une déclaration préalable en mairie ou préfecture (pas d'autorisation) et doit respecter l'ordre public.",
+      "verified_via": "Fiche officielle « La liberté » + service-public.fr / vie-publique.fr"
+    },
+    {
+      "num": 13,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Que signifie PMA ?",
+      "answer": "Procréation Médicalement Assistée (aussi appelée AMP : Assistance Médicale à la Procréation). C'est l'ensemble des techniques médicales permettant d'aider à avoir un enfant, ouvertes aux couples hétérosexuels, aux couples de femmes et aux femmes seules depuis 2021.",
+      "verified_via": "Fiche officielle « Les libertés au sein du couple » + service-public.fr"
+    },
+    {
+      "num": 14,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Quel texte est le plus difficile à modifier ?",
+      "answer": "La Constitution (norme suprême du droit français). Sa révision (art. 89) exige un vote en termes identiques par l'Assemblée nationale et le Sénat, puis une ratification par référendum ou par le Congrès à la majorité des trois cinquièmes.",
+      "verified_via": "Fiche officielle « La Constitution de la Vème République » + vie-publique.fr (Constitution art. 89)"
+    },
+    {
+      "num": 15,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Quelle liberté permet à une personne de croire en la religion de son choix ?",
+      "answer": "La liberté de conscience (et la liberté de culte / liberté religieuse). Garantie par l'article 10 de la DDHC (1789) et la loi de 1905 sur la laïcité, elle permet de croire, de ne pas croire ou de changer de religion.",
+      "verified_via": "Fiches officielles « Les droits liés à la personne humaine » et « La laïcité » + DDHC art. 10"
+    },
+    {
+      "num": 16,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Qu'est-ce que le droit de grève ?",
+      "answer": "C'est le droit constitutionnel (Préambule de 1946) pour des travailleurs de cesser collectivement et de façon concertée leur travail afin de défendre des revendications professionnelles. Il suspend le salaire sans exposer à une sanction ni à un licenciement.",
+      "verified_via": "Fiche officielle « Les droits liés à la personne humaine » + service-public.fr"
+    },
+    {
+      "num": 17,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Qu'est-ce que la Constitution ?",
+      "answer": "C'est le texte fondateur et la norme suprême du droit français (actuellement la Constitution du 4 octobre 1958, Ve République). Elle définit l'organisation des pouvoirs publics, le régime politique et les droits fondamentaux ; toutes les lois doivent la respecter.",
+      "verified_via": "Fiche officielle « La Constitution de la Vème République »"
+    },
+    {
+      "num": 18,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Qui peut demander à avorter ?",
+      "answer": "Toute femme enceinte, majeure ou mineure, sans autorisation parentale ni accord du conjoint, jusqu'à 14 semaines de grossesse (16 SA). Une mineure sans accord parental doit simplement être accompagnée d'une personne majeure de son choix.",
+      "verified_via": "Fiches officielles « Le droit de disposer de son corps » et « Le droit à l'avortement » + vie-publique.fr"
+    },
+    {
+      "num": 19,
+      "subtheme": "Droits fondamentaux et Constitution",
+      "question": "Une femme majeure de nationalité française a-t-elle le droit de voter aux élections ?",
+      "answer": "Oui, exactement comme les hommes, en vertu du suffrage universel et de l'égalité femmes-hommes (ordonnance du 21 avril 1944). Il suffit d'avoir au moins 18 ans, de jouir de ses droits civiques et d'être inscrite sur les listes électorales.",
+      "verified_via": "Fiches officielles « Les droits liés à la personne humaine » et « Le droit de vote » + Wikipédia (ordonnance du 21 avril 1944)"
+    },
+    {
+      "num": 20,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Concernant l'utilisation des réseaux sociaux, quelle proposition est correcte ?",
+      "answer": "Les réseaux sociaux sont soumis aux mêmes lois que la vie réelle : la liberté d'expression y est encadrée. Injures, diffamation, cyberharcèlement, menaces et incitation à la haine y sont interdits et punis par la loi, même sous pseudonyme.",
+      "verified_via": "vie-publique.fr (application de la loi de 1881 et du Code pénal aux réseaux sociaux)"
+    },
+    {
+      "num": 21,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Jeter un mégot par terre est :",
+      "answer": "Interdit par la loi : c'est un abandon de déchet sur la voie publique (contravention de 4e classe, art. R. 634-2 du Code pénal), puni d'une amende forfaitaire de 135 € (375 € majorée, jusqu'à 750 € devant le tribunal).",
+      "verified_via": "service-public.fr + legifrance.gouv.fr (Code pénal art. R. 634-2)"
+    },
+    {
+      "num": 22,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "L'État peut-il limiter les droits et libertés ?",
+      "answer": "Oui, dans un cadre légal et proportionné, lorsque c'est nécessaire pour protéger l'intérêt général, maintenir l'ordre public (sécurité, tranquillité, salubrité), garantir les libertés d'autrui ou préserver la dignité humaine (ex. : lutte contre le terrorisme, urgence sanitaire).",
+      "verified_via": "Fiche officielle « La limite des libertés individuelles »"
+    },
+    {
+      "num": 23,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Parmi ces actions, laquelle permet d'adopter une attitude respectueuse de l’environnement ?",
+      "answer": "Gestes écoresponsables clés : trier et recycler ses déchets, réduire le plastique, économiser l'eau et l'énergie, éviter le gaspillage alimentaire, privilégier les transports en commun ou le vélo, et ne jamais jeter de déchets dans les espaces publics.",
+      "verified_via": "Fiche officielle « Adopter une attitude respectueuse vis-à-vis de l'environnement »"
+    },
+    {
+      "num": 24,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Quelle proposition constitue une obligation ?",
+      "answer": "Exemples d'obligations légales en France : respecter les lois, payer ses impôts, porter assistance à personne en danger, protéger l'environnement, assurer l'instruction des enfants (3–16 ans), détenir un titre de séjour valide (étrangers) ; pour les citoyens : JDC et fonction de juré d'assises.",
+      "verified_via": "Fiches officielles « Les obligations en tant que résident français » et « Les obligations en tant que citoyen français »"
+    },
+    {
+      "num": 25,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Pour quel motif peut-on limiter la liberté d'expression ?",
+      "answer": "Pour protéger l'ordre public, la dignité humaine et les droits d'autrui. La loi sanctionne notamment l'incitation à la haine, à la violence ou à la discrimination, la diffamation, l'injure publique, la négation de la Shoah et l'apologie du terrorisme.",
+      "verified_via": "Fiches officielles « Le blasphème » et « La limite des libertés individuelles » + vie-publique.fr (loi de 1881)"
+    },
+    {
+      "num": 26,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Pourquoi doit-on trier ses déchets ?",
+      "answer": "Pour permettre le recyclage des matériaux, réduire la pollution et la quantité d'ordures, économiser les ressources naturelles et préserver un environnement sain pour les générations futures (devoir inscrit à l'art. 2 de la Charte de l'environnement).",
+      "verified_via": "Fiches officielles « Adopter une attitude respectueuse vis-à-vis de l'environnement » et « La Charte de l'environnement »"
+    },
+    {
+      "num": 27,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Que doit faire une victime de violences ?",
+      "answer": "Ne pas rester seule : en parler à un proche ou un professionnel, contacter une association ou les numéros d'aide (17 en urgence, 114 par SMS, 3919 violences conjugales, 119 enfance) et porter plainte en commissariat/gendarmerie ou signaler en ligne.",
+      "verified_via": "Fiche officielle « La protection des victimes de violences »"
+    },
+    {
+      "num": 28,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Que doit-on faire face aux ordres des policiers ou gendarmes ?",
+      "answer": "Il faut obéir immédiatement, rester calme et coopérer (art. 7 de la DDHC). Le refus d'obtempérer, l'outrage ou la rébellion sont punis par la loi ; en cas d'abus supposé, on peut saisir ensuite le Défenseur des droits ou la justice.",
+      "verified_via": "Fiches officielles « DDHC » (art. 7), « Se conformer aux lois - les acteurs » et « Les acteurs institutionnels »"
+    },
+    {
+      "num": 29,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Quel est le rôle de la police ?",
+      "answer": "En zone urbaine, la police fait respecter les lois, prévient les infractions, maintient l'ordre public, protège les personnes et les biens, mène les enquêtes, recueille les plaintes, verbalise les contrevenants et lutte contre le terrorisme.",
+      "verified_via": "Fiche officielle « Se conformer aux lois - les acteurs (2/2) »"
+    },
+    {
+      "num": 30,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Quel est un exemple d’assistance à personne en danger ?",
+      "answer": "Appeler immédiatement les secours (15, 17, 18 ou 112) ou aider sans se mettre en danger face à un malaise, un accident ou une agression. S'abstenir volontairement est un délit (non-assistance à personne en danger, art. 223-6 du Code pénal).",
+      "verified_via": "Fiche officielle « Les obligations en tant que résident français » + legifrance.gouv.fr (Code pénal art. 223-6)"
+    },
+    {
+      "num": 31,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Quel exemple illustre une limitation de liberté pour protéger l'intérêt général ?",
+      "answer": "Exemples officiels : le confinement et l'état d'urgence sanitaire (Covid-19) limitant la liberté d'aller et venir et de réunion, les restrictions de circulation liées à la lutte antiterroriste, ou l'interdiction de dissimuler son visage dans l'espace public.",
+      "verified_via": "Fiche officielle « La limite des libertés individuelles »"
+    },
+    {
+      "num": 32,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Quelle est l’attitude à avoir lorsque qu'on est témoin de violences ?",
+      "answer": "Il faut agir sans se mettre ni mettre la victime en danger : appeler les secours ou la police (17), chercher de l'aide autour, écouter et orienter la victime vers des associations ou numéros d'aide, et signaler ou témoigner auprès des autorités.",
+      "verified_via": "Fiche officielle « Le rôle des témoins en cas de violences »"
+    },
+    {
+      "num": 33,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Quelle est l'infraction la plus grave ?",
+      "answer": "Le crime (au-dessus de la contravention et du délit). Jugé par la cour d'assises ou la cour criminelle départementale, il est puni de 15 ans de réclusion criminelle jusqu'à la perpétuité, et la tentative est toujours punissable.",
+      "verified_via": "Fiche officielle « Se conformer aux lois : les infractions (1/2) » + service-public.fr"
+    },
+    {
+      "num": 34,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Quelle obligation concerne toutes les personnes résidant en France quelle que soit leur nationalité ?",
+      "answer": "Respecter les lois françaises, payer ses impôts selon ses revenus, porter assistance à personne en danger, protéger l'environnement et assurer l'instruction des enfants (3–16 ans). Contrairement à la JDC ou au rôle de juré d'assises, ces obligations s'appliquent à tous les résidents.",
+      "verified_via": "Fiches officielles « Les obligations en tant que résident français » et « Les obligations en tant que citoyen français »"
+    },
+    {
+      "num": 35,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Quelle proposition représente un exemple de crime ?",
+      "answer": "Exemples de crimes (infractions les plus graves, jugées en cour d'assises ou cour criminelle) : meurtre, assassinat (prémédité), viol, braquage à main armée et acte de terrorisme.",
+      "verified_via": "Fiche officielle « Se conformer aux lois : les infractions (1/2) » + service-public.fr"
+    },
+    {
+      "num": 36,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Quelle proposition représente un exemple de délit ?",
+      "answer": "Exemples de délits (infractions intermédiaires, jugées au tribunal correctionnel, jusqu'à 10 ans de prison) : vol, escroquerie, fraude fiscale, harcèlement (dont harcèlement scolaire), agression sexuelle, homicide involontaire, non-scolarisation d'un enfant.",
+      "verified_via": "Fiche officielle « Se conformer aux lois : les infractions (1/2) » + service-public.fr"
+    },
+    {
+      "num": 37,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "Qui veille au maintien de l’ordre public ?",
+      "answer": "Les forces de l'ordre : la Police nationale (en zone urbaine) et la Gendarmerie nationale (en zone rurale/périurbaine, statut militaire), sous l'autorité de l'État (ministre de l'Intérieur et préfets), ainsi que la police municipale sous l'autorité du maire.",
+      "verified_via": "Fiche officielle « Se conformer aux lois - les acteurs (2/2) »"
+    },
+    {
+      "num": 38,
+      "subtheme": "Obligations, devoirs et ordre public",
+      "question": "S'agissant des déchets, quelle proposition est correcte ?",
+      "answer": "Chacun doit trier ses déchets selon les consignes locales (recyclage, verre, ordures ménagères), déposer les encombrants ou appareils électriques en déchetterie, et ne jamais jeter ni abandonner de déchets sur la voie publique (infraction punie d'une amende).",
+      "verified_via": "Fiche officielle « Adopter une attitude respectueuse vis-à-vis de l'environnement » + service-public.fr"
+    }
+  ]
+}

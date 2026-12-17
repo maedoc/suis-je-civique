@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#000091" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Suis-je civique ? — Examen civique (CR)</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="tricolor" aria-hidden="true">
+      <div class="b"></div>
+      <div class="w"></div>
+      <div class="r"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-title">Suis-je civique ?</span>
+        <span class="brand-sub">Examen CR · 209 questions</span>
+      </div>
+      <button id="countdown-pill" class="countdown-pill" title="Définir la date d'examen">Examen : J-30</button>
+    </header>
+
+    <main class="main">
+      <!-- VIEW 1: QUIZ / ANKI -->
+      <section id="view-quiz" class="view active">
+        <div class="stats-strip">
+          <div class="stat-chip due">
+            <span class="val" id="stat-due">0</span>
+            <span class="lbl">À revoir</span>
+          </div>
+          <div class="stat-chip new">
+            <span class="val" id="stat-new">209</span>
+            <span class="lbl">Nouvelles</span>
+          </div>
+          <div class="stat-chip mastered">
+            <span class="val" id="stat-mastered">0/209</span>
+            <span class="lbl">Maîtrisées</span>
+          </div>
+        </div>
+
+        <div id="filter-banner" class="filter-banner" style="display:none">
+          <span id="filter-label"></span>
+          <button id="btn-reset-filter">Tout afficher</button>
+        </div>
+
+        <div id="quiz-card-slot"></div>
+      </section>
+
+      <!-- VIEW 2: PROGRESS & BURN-DOWN -->
+      <section id="view-progress" class="view">
+        <div class="section-title">Objectif &amp; Burn-down</div>
+        <div class="card">
+          <div class="exam-row">
+            <label for="exam-date-input">Date de votre examen :</label>
+            <input type="date" id="exam-date-input" class="date-input" />
+          </div>
+          <div id="pace-banner" class="pace-banner info"></div>
+          <div id="burndown-slot" class="chart-wrap"></div>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="legend-swatch ideal"></span>Objectif idéal</span>
+            <span class="legend-item"><span class="legend-swatch actual"></span>Questions restantes</span>
+          </div>
+        </div>
+
+        <div class="section-title">Statistiques globales</div>
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="k-val" id="kpi-mastered">0 / 209</div>
+            <div class="k-lbl">Questions maîtrisées</div>
+          </div>
+          <div class="kpi-card">
+            <div class="k-val" id="kpi-accuracy">—</div>
+            <div class="k-lbl">Taux de réussite</div>
+          </div>
+          <div class="kpi-card">
+            <div class="k-val" id="kpi-reviews">0</div>
+            <div class="k-lbl">Réponses enregistrées</div>
+          </div>
+          <div class="kpi-card">
+            <div class="k-val" id="kpi-streak">0 j</div>
+            <div class="k-lbl">Série active</div>
+          </div>
+        </div>
+
+        <div class="section-title">Maîtrise par thème (toucher pour réviser)</div>
+        <div class="card" id="theme-bars"></div>
+      </section>
+
+      <!-- VIEW 3: THEMES, SEARCH & BACKUP -->
+      <section id="view-themes" class="view">
+        <div class="section-title">Choisir un thème à réviser</div>
+        <div id="theme-filter-list" class="theme-filter-list"></div>
+
+        <div class="section-title">Guide imprimable &amp; Sauvegarde</div>
+        <div class="card">
+          <a class="btn-secondary" href="Examen_Civique_France_CR_Questions_Reponses.pdf" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;text-decoration:none;margin-bottom:8px">
+            Télécharger le guide PDF (2 colonnes)
+          </a>
+          <div class="backup-row">
+            <button id="btn-export" class="btn-secondary">Exporter JSON</button>
+            <button id="btn-import" class="btn-secondary">Importer JSON</button>
+            <input type="file" id="import-file" accept="application/json" hidden />
+          </div>
+          <button id="btn-reset-all" class="btn-danger">Réinitialiser la progression</button>
+        </div>
+
+        <div class="section-title">Explorer les 209 questions</div>
+        <input type="search" id="browse-search" class="search-input" placeholder="Rechercher un mot-clé (laïcité, 1905, Sénat…)" />
+        <div id="browse-list" class="browse-list"></div>
+      </section>
+    </main>
+
+    <nav class="tabbar" aria-label="Navigation principale">
+      <button type="button" class="tab-btn active" data-tab="quiz" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 10h8M8 14h5"/></svg>
+        <span>Réviser</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="progress">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M5 15l4-5 4 3 6-8"/></svg>
+        <span>Progression</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="themes">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        <span>Thèmes</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="questions-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

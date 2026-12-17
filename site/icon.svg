@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#000091"/>
+  <rect x="18" y="22" width="30.6" height="12" rx="4" fill="#3b5bdb"/>
+  <rect x="48.6" y="22" width="30.8" height="12" fill="#ffffff"/>
+  <rect x="79.4" y="22" width="30.6" height="12" rx="4" fill="#e1000f"/>
+  <text x="64" y="88" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="900" fill="#ffffff">RF</text>
+</svg>

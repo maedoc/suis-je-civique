@@ -1,0 +1,452 @@
+[
+  {
+    "num": 1,
+    "correct": "Un système où la loi s'impose également à tous, y compris à l'État",
+    "distractors": [
+      "Un système où le Gouvernement peut modifier la loi sans le Parlement",
+      "Un régime où les juges rédigent et votent eux-mêmes les lois",
+      "Un régime où la loi s'applique uniquement aux citoyens, pas aux élus"
+    ]
+  },
+  {
+    "num": 2,
+    "correct": "Il est protégé pendant son mandat, sauf destitution par la Haute Cour",
+    "distractors": [
+      "Il est immédiatement jugé par le tribunal correctionnel comme tout citoyen",
+      "Il ne peut jamais être jugé, même après la fin de son mandat",
+      "Il est révoqué directement par le Premier ministre sur avis du Sénat"
+    ]
+  },
+  {
+    "num": 3,
+    "correct": "La volonté générale",
+    "distractors": [
+      "La volonté du Gouvernement",
+      "La décision du président",
+      "L'avis du Conseil d'État"
+    ]
+  },
+  {
+    "num": 4,
+    "correct": "6 ans",
+    "distractors": [
+      "4 ans",
+      "5 ans",
+      "7 ans"
+    ]
+  },
+  {
+    "num": 5,
+    "correct": "L'égalité devant la loi et le respect des libertés fondamentales",
+    "distractors": [
+      "L'immunité permanente des ministres et des élus devant la justice",
+      "La suppression de tout contrôle judiciaire sur les décisions de l'État",
+      "Le droit pour le Gouvernement de voter seul les lois d'urgence"
+    ]
+  },
+  {
+    "num": 6,
+    "correct": "Oui, uniquement avec une procuration de vote officielle",
+    "distractors": [
+      "Oui, sur simple présentation de la carte d'identité de l'absent",
+      "Non, le vote par procuration est interdit en France",
+      "Oui, mais uniquement entre parents et enfants majeurs"
+    ]
+  },
+  {
+    "num": 7,
+    "correct": "Non, le vote est un droit exercé librement sans sanction",
+    "distractors": [
+      "Oui, toute abstention entraîne automatiquement une amende",
+      "Oui, mais uniquement pour l'élection présidentielle",
+      "Non, sauf pour les citoyens âgés de moins de 25 ans"
+    ]
+  },
+  {
+    "num": 8,
+    "correct": "Non, il doit être réélu et ne peut faire que deux mandats consécutifs",
+    "distractors": [
+      "Oui, il peut prolonger son mandat de deux ans par simple décret",
+      "Non, car la Constitution interdit totalement de se représenter une seconde fois",
+      "Oui, s'il obtient l'accord écrit du Premier ministre et des préfets"
+    ]
+  },
+  {
+    "num": 9,
+    "correct": "Le Premier ministre",
+    "distractors": [
+      "Le président du Sénat",
+      "Le président de l'Assemblée nationale",
+      "Le président du Conseil constitutionnel"
+    ]
+  },
+  {
+    "num": 10,
+    "correct": "Le président de la République",
+    "distractors": [
+      "L'Assemblée nationale par un vote",
+      "Les citoyens au suffrage universel",
+      "Le Sénat sur proposition des ministres"
+    ]
+  },
+  {
+    "num": 11,
+    "correct": "Un État unitaire décentralisé avec communes, départements et régions",
+    "distractors": [
+      "Un État fédéral composé de treize États autonomes souverains",
+      "Une confédération de communes indépendantes sans administration centrale",
+      "Un État totalement centralisé sans collectivités territoriales élues"
+    ]
+  },
+  {
+    "num": 12,
+    "correct": "De discuter et voter les lois",
+    "distractors": [
+      "D'appliquer les lois et diriger l'administration",
+      "De juger les infractions et prononcer les peines",
+      "De nommer les préfets et les ambassadeurs"
+    ]
+  },
+  {
+    "num": 13,
+    "correct": "Pour éviter la concentration des pouvoirs et tout arbitraire",
+    "distractors": [
+      "Pour permettre au Gouvernement de contrôler les décisions des juges",
+      "Pour accélérer le vote des lois sans débat au Parlement",
+      "Pour supprimer les élections locales au profit de l'État central"
+    ]
+  },
+  {
+    "num": 14,
+    "correct": "La justice pénale (un juge)",
+    "distractors": [
+      "Le maire de la commune",
+      "Le préfet du département",
+      "Le commissaire de police"
+    ]
+  },
+  {
+    "num": 15,
+    "correct": "Déterminer et conduire la politique de la Nation et appliquer les lois",
+    "distractors": [
+      "Voter seul les lois et réviser la Constitution sans le Parlement",
+      "Juger les crimes et délits et prononcer les peines de prison",
+      "Contrôler la conformité des lois à la Constitution avant promulgation"
+    ]
+  },
+  {
+    "num": 16,
+    "correct": "Il peut être poursuivi et jugé, devant la justice ou la CJR",
+    "distractors": [
+      "Il bénéficie d'une immunité totale qui empêche toute poursuite judiciaire",
+      "Il ne peut être sanctionné que par un vote des citoyens",
+      "Il est jugé uniquement par le président de la République"
+    ]
+  },
+  {
+    "num": 17,
+    "correct": "577 députés",
+    "distractors": [
+      "348 députés",
+      "720 députés",
+      "450 députés"
+    ]
+  },
+  {
+    "num": 18,
+    "correct": "Les citoyens français majeurs inscrits jouissant de leurs droits civiques",
+    "distractors": [
+      "Toute personne résidant en France depuis plus d'un an sans condition",
+      "Uniquement les citoyens français âgés d'au moins 21 ans et imposables",
+      "Tout résident étranger titulaire d'un titre de séjour à toutes les élections"
+    ]
+  },
+  {
+    "num": 19,
+    "correct": "6 ans",
+    "distractors": [
+      "4 ans",
+      "5 ans",
+      "9 ans"
+    ]
+  },
+  {
+    "num": 20,
+    "correct": "Le pouvoir législatif, le pouvoir exécutif et l'autorité judiciaire",
+    "distractors": [
+      "Le pouvoir communal, le pouvoir départemental et le pouvoir régional",
+      "Le pouvoir présidentiel, le pouvoir ministériel et le pouvoir préfectoral",
+      "Le pouvoir militaire, le pouvoir économique et le pouvoir médiatique"
+    ]
+  },
+  {
+    "num": 21,
+    "correct": "Non, ses pouvoirs sont encadrés par la Constitution et séparés",
+    "distractors": [
+      "Oui, il peut voter les lois et rendre la justice seul",
+      "Oui, mais uniquement durant les deux premières années de son mandat",
+      "Non, il n'exerce aucun pouvoir exécutif ni rôle diplomatique"
+    ]
+  },
+  {
+    "num": 22,
+    "correct": "Le représentant de l'État dans le département ou la région",
+    "distractors": [
+      "Le président élu du conseil départemental",
+      "Le maire de la plus grande commune du département",
+      "Le magistrat chargé de juger les délits au tribunal"
+    ]
+  },
+  {
+    "num": 23,
+    "correct": "Être majeur (18 ans), inscrit sur les listes et jouir de ses droits",
+    "distractors": [
+      "Être propriétaire d'un logement dans la commune de vote",
+      "Être âgé d'au moins 21 ans et titulaire d'un diplôme d'État",
+      "Avoir déjà voté lors de l'élection présidentielle précédente"
+    ]
+  },
+  {
+    "num": 24,
+    "correct": "Le maire",
+    "distractors": [
+      "Le préfet",
+      "Le député",
+      "Le sénateur"
+    ]
+  },
+  {
+    "num": 25,
+    "correct": "Une République démocratique (la Ve République)",
+    "distractors": [
+      "Une monarchie constitutionnelle parlementaire",
+      "Un État fédéral à régime purement présidentiel",
+      "Une République populaire à parti unique"
+    ]
+  },
+  {
+    "num": 26,
+    "correct": "La résidence officielle et le bureau du Premier ministre",
+    "distractors": [
+      "La résidence officielle du président de la République",
+      "Le palais où siège l'Assemblée nationale à Paris",
+      "Le siège du Sénat au jardin du Luxembourg"
+    ]
+  },
+  {
+    "num": 27,
+    "correct": "De l'Assemblée nationale et du Sénat",
+    "distractors": [
+      "Du Gouvernement et du Conseil d'État",
+      "De l'Assemblée nationale et du Conseil constitutionnel",
+      "Du président de la République et des ministres"
+    ]
+  },
+  {
+    "num": 28,
+    "correct": "Veiller au respect de la Constitution, nommer le Premier ministre et promulguer les lois",
+    "distractors": [
+      "Voter seul le budget de l'État et les lois sans le Parlement",
+      "Diriger les tribunaux pénaux et prononcer les condamnations judiciaires",
+      "Écrire les règlements municipaux et nommer les maires des communes"
+    ]
+  },
+  {
+    "num": 29,
+    "correct": "Diriger l'action du Gouvernement et assurer l'exécution des lois",
+    "distractors": [
+      "Présider les séances de l'Assemblée nationale et voter les lois",
+      "Représenter l'État dans chaque département à la place des préfets",
+      "Contrôler la constitutionnalité des lois à la place du Conseil constitutionnel"
+    ]
+  },
+  {
+    "num": 30,
+    "correct": "Le Premier ministre",
+    "distractors": [
+      "Le président du Sénat",
+      "Le ministre de l'Intérieur",
+      "Le président de l'Assemblée nationale"
+    ]
+  },
+  {
+    "num": 31,
+    "correct": "18 régions (13 en métropole et 5 en outre-mer)",
+    "distractors": [
+      "27 régions (22 en métropole et 5 en outre-mer)",
+      "13 régions (10 en métropole et 3 en outre-mer)",
+      "101 régions (96 en métropole et 5 en outre-mer)"
+    ]
+  },
+  {
+    "num": 32,
+    "correct": "Défendre les droits des citoyens et lutter contre les discriminations",
+    "distractors": [
+      "Rédiger les projets de loi au nom du Premier ministre",
+      "Prononcer les peines de prison dans les affaires criminelles",
+      "Organiser les élections présidentielles et proclamer les résultats"
+    ]
+  },
+  {
+    "num": 33,
+    "correct": "1999 (monnaie comptable) et 2002 (pièces et billets)",
+    "distractors": [
+      "1992 (traité de Maastricht) et 1995 (pièces et billets)",
+      "1957 (traités de Rome) et 1960 (pièces et billets)",
+      "2007 (traité de Lisbonne) et 2010 (pièces et billets)"
+    ]
+  },
+  {
+    "num": 34,
+    "correct": "L'action sociale, les solidarités et la gestion des collèges",
+    "distractors": [
+      "La défense nationale, la diplomatie et la politique monétaire",
+      "La gestion des universités, des aéroports et de la justice pénale",
+      "L'état civil, les écoles maternelles et la police municipale"
+    ]
+  },
+  {
+    "num": 35,
+    "correct": "Les services de proximité, l'état civil et les écoles primaires",
+    "distractors": [
+      "La gestion des lycées, des trains régionaux et des universités",
+      "La politique étrangère, la défense nationale et l'émission monétaire",
+      "La gestion du RSA, des collèges et des autoroutes nationales"
+    ]
+  },
+  {
+    "num": 36,
+    "correct": "Environ 35 000 communes",
+    "distractors": [
+      "Environ 5 000 communes",
+      "Environ 12 000 communes",
+      "Environ 100 000 communes"
+    ]
+  },
+  {
+    "num": 37,
+    "correct": "Le traité de Maastricht (1992)",
+    "distractors": [
+      "Le traité de Versailles (1919)",
+      "Le traité de Westphalie (1648)",
+      "Le traité de Verdun (843)"
+    ]
+  },
+  {
+    "num": 38,
+    "correct": "Le Royaume-Uni",
+    "distractors": [
+      "La Suisse",
+      "L'Irlande",
+      "La Norvège"
+    ]
+  },
+  {
+    "num": 39,
+    "correct": "Unie dans la diversité",
+    "distractors": [
+      "Liberté, Égalité, Fraternité",
+      "Paix, Prospérité, Souveraineté",
+      "L'union fait la force"
+    ]
+  },
+  {
+    "num": 40,
+    "correct": "L'Ode à la joie (Beethoven)",
+    "distractors": [
+      "La Marseillaise (Rouget de Lisle)",
+      "Le Chant des partisans (Marly)",
+      "Le Boléro (Maurice Ravel)"
+    ]
+  },
+  {
+    "num": 41,
+    "correct": "D'un cercle de douze étoiles dorées sur fond bleu",
+    "distractors": [
+      "De vingt-sept étoiles blanches sur fond bleu",
+      "De trois bandes verticales bleue, blanche et rouge",
+      "D'une croix dorée entourée de six étoiles sur fond bleu"
+    ]
+  },
+  {
+    "num": 42,
+    "correct": "Bleu avec des étoiles jaunes (dorées)",
+    "distractors": [
+      "Bleu avec des étoiles blanches",
+      "Rouge avec des étoiles jaunes (dorées)",
+      "Vert avec des étoiles blanches"
+    ]
+  },
+  {
+    "num": 43,
+    "correct": "En 1992",
+    "distractors": [
+      "En 1957",
+      "En 1986",
+      "En 2002"
+    ]
+  },
+  {
+    "num": 44,
+    "correct": "À Strasbourg",
+    "distractors": [
+      "À Genève",
+      "À Paris",
+      "À Rome"
+    ]
+  },
+  {
+    "num": 45,
+    "correct": "À Bruxelles",
+    "distractors": [
+      "À Strasbourg",
+      "À Francfort",
+      "À Berlin"
+    ]
+  },
+  {
+    "num": 46,
+    "correct": "La Suisse",
+    "distractors": [
+      "L'Espagne",
+      "L'Irlande",
+      "La Pologne"
+    ]
+  },
+  {
+    "num": 47,
+    "correct": "Le 9 mai",
+    "distractors": [
+      "Le 8 mai",
+      "Le 14 juillet",
+      "Le 1er janvier"
+    ]
+  },
+  {
+    "num": 48,
+    "correct": "Tous les 5 ans",
+    "distractors": [
+      "Tous les 4 ans",
+      "Tous les 6 ans",
+      "Tous les 7 ans"
+    ]
+  },
+  {
+    "num": 49,
+    "correct": "Être citoyen français ou de l'UE, majeur et inscrit sur les listes",
+    "distractors": [
+      "Avoir obligatoirement la nationalité française depuis au moins cinq ans",
+      "Être âgé d'au moins 21 ans et résider à Bruxelles ou Strasbourg",
+      "Disposer d'un passeport européen délivré par la Commission européenne"
+    ]
+  },
+  {
+    "num": 50,
+    "correct": "L'Italie",
+    "distractors": [
+      "L'Espagne",
+      "La Pologne",
+      "La Suède"
+    ]
+  }
+]

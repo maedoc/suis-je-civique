@@ -1,0 +1,16 @@
+{
+  "name": "Suis-je civique ? — Examen civique (CR)",
+  "short_name": "Suis-je civique",
+  "description": "Révision espacée (style Anki) des 209 questions officielles de l'examen civique français (Carte de résident).",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#000091",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

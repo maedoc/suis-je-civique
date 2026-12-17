@@ -1,0 +1,229 @@
+{
+  "theme": "Vivre dans la société française",
+  "items": [
+    {
+      "num": 1,
+      "subtheme": "Démarches administratives et vie quotidienne",
+      "question": "Quel mariage est reconnu par l'État ?",
+      "answer": "Seul le mariage civil, célébré à la mairie par un officier d'état civil (maire ou adjoint), est reconnu par l'État. Un mariage religieux seul n'a aucune valeur légale et ne peut être célébré qu'après le mariage civil.",
+      "verified_via": "Fiche officielle (Ministère de l'Intérieur) + service-public.fr"
+    },
+    {
+      "num": 2,
+      "subtheme": "Démarches administratives et vie quotidienne",
+      "question": "Auprès de quelle institution les parents peuvent-ils inscrire leur enfant à l'école publique ?",
+      "answer": "Pour l'école maternelle et élémentaire publique, les parents inscrivent d'abord leur enfant à la mairie de leur commune, qui délivre un certificat d'inscription, puis finalisent l'admission auprès de la direction de l'école.",
+      "verified_via": "Fiche officielle + service-public.fr"
+    },
+    {
+      "num": 3,
+      "subtheme": "Démarches administratives et vie quotidienne",
+      "question": "En cas de divorce, qui exerce l'autorité parentale ?",
+      "answer": "En principe, les deux parents continuent d'exercer conjointement l'autorité parentale après un divorce, avec les mêmes droits et devoirs envers leur enfant. Seul un juge peut décider de la confier à un seul parent dans l'intérêt de l'enfant.",
+      "verified_via": "Fiche officielle + service-public.fr"
+    },
+    {
+      "num": 4,
+      "subtheme": "Démarches administratives et vie quotidienne",
+      "question": "Quelle aide permet aux personnes qui ont des difficultés financières d'avoir un avocat ?",
+      "answer": "L'aide juridictionnelle permet aux personnes disposant de faibles ressources de faire prendre en charge totalement ou partiellement par l'État leurs frais de justice, notamment les honoraires d'avocat (sur demande au bureau d'aide juridictionnelle).",
+      "verified_via": "service-public.fr"
+    },
+    {
+      "num": 5,
+      "subtheme": "Démarches administratives et vie quotidienne",
+      "question": "Où faut-il déclarer la naissance d'un enfant ?",
+      "answer": "La naissance doit être déclarée à la mairie du lieu de naissance (ou au service d'état civil de la maternité) dans les 5 jours qui suivent l'accouchement. Cette démarche est obligatoire et gratuite.",
+      "verified_via": "Fiche officielle + service-public.fr"
+    },
+    {
+      "num": 6,
+      "subtheme": "Démarches administratives et vie quotidienne",
+      "question": "Quelle est l'une des conditions pour passer l'examen du permis de conduire ?",
+      "answer": "Pour passer le permis B, il faut avoir au moins 17 ans (conduite accompagnée possible dès 15 ans), résider en France (avec un titre de séjour valide pour un étranger), réussir le code de la route et suivre une formation pratique (ASSR2/ASR exigée avant 21 ans).",
+      "verified_via": "Fiche officielle + service-public.fr"
+    },
+    {
+      "num": 7,
+      "subtheme": "Démarches administratives et vie quotidienne",
+      "question": "Un bail locatif est valide s'il est :",
+      "answer": "Établi par écrit et signé à la fois par le propriétaire (bailleur) et par le locataire. Ce contrat fixe notamment le loyer, les charges, la durée de location et les droits et obligations de chaque partie (loi du 6 juillet 1989).",
+      "verified_via": "Fiche officielle + loi du 6 juillet 1989 (service-public.fr)"
+    },
+    {
+      "num": 8,
+      "subtheme": "Démarches administratives et vie quotidienne",
+      "question": "Où peut-on déposer un lave-vaisselle cassé ?",
+      "answer": "Dans une déchèterie municipale (benne dédiée aux DEEE) ou en le faisant reprendre gratuitement par le magasin/distributeur lors de l'achat d'un appareil neuf (règle du « 1 pour 1 »). Il est interdit de le jeter sur la voie publique ou avec les ordures ménagères.",
+      "verified_via": "service-public.fr + ADEME"
+    },
+    {
+      "num": 9,
+      "subtheme": "Démarches administratives et vie quotidienne",
+      "question": "Quel numéro d'urgence permet d'appeler la police ?",
+      "answer": "Le 17 (Police secours et gendarmerie), joignable gratuitement 24h/24 pour signaler une infraction ou un danger. On peut aussi composer le 112 (numéro d'urgence européen) ou le 114 par SMS pour les personnes sourdes ou malentendantes.",
+      "verified_via": "Fiche officielle + service-public.fr"
+    },
+    {
+      "num": 10,
+      "subtheme": "Santé et Assurance maladie",
+      "question": "Concernant l'accès aux soins, quelle proposition est correcte ?",
+      "answer": "Toute personne en France a accès aux soins : via la PUMa en cas de résidence stable et régulière, l'AME (sous conditions) en situation irrégulière, et les urgences hospitalières ou PASS (Permanences d'accès aux soins de santé), accessibles à tous gratuitement.",
+      "verified_via": "Fiche officielle + service-public.fr"
+    },
+    {
+      "num": 11,
+      "subtheme": "Santé et Assurance maladie",
+      "question": "À qui est accessible la contraception ?",
+      "answer": "La contraception est accessible à toute personne (femmes et hommes, majeurs et mineurs). Elle est prise en charge à 100 % (gratuite) pour les moins de 26 ans, et les mineures peuvent y accéder gratuitement, de manière confidentielle et sans autorisation parentale.",
+      "verified_via": "Fiche officielle + service-public.fr"
+    },
+    {
+      "num": 12,
+      "subtheme": "Santé et Assurance maladie",
+      "question": "Qu’est-ce que le principe de confidentialité dans le domaine de la santé ?",
+      "answer": "C'est le secret médical : tout professionnel de santé est tenu de garder secrètes toutes les informations relatives à l'état de santé et à la vie privée du patient, même après son décès. Sa violation est punie par la loi.",
+      "verified_via": "Fiche officielle + art. L1110-4 Code de la santé publique"
+    },
+    {
+      "num": 13,
+      "subtheme": "Santé et Assurance maladie",
+      "question": "L'inscription à l'Assurance maladie est :",
+      "answer": "Obligatoire et gratuite pour toute personne qui travaille ou réside en France de manière stable et régulière (depuis plus de 3 mois). Elle s'effectue auprès de la CPAM (ou MSA) et donne droit à un numéro de Sécurité sociale et à la carte Vitale.",
+      "verified_via": "Fiche officielle + service-public.fr"
+    },
+    {
+      "num": 14,
+      "subtheme": "Emploi et droit du travail",
+      "question": "Qui peut demander un congé parental d'éducation ?",
+      "answer": "Tout salarié (mère ou père) à l'occasion de la naissance ou de l'adoption d'un enfant, à condition de justifier d'au moins 1 an d'ancienneté dans l'entreprise dans le secteur privé (sans condition d'ancienneté pour un fonctionnaire titulaire).",
+      "verified_via": "service-public.fr"
+    },
+    {
+      "num": 15,
+      "subtheme": "Emploi et droit du travail",
+      "question": "Quelles sont les affaires traitées par le conseil de prud'hommes ?",
+      "answer": "Le conseil de prud'hommes règle les litiges individuels entre un employeur du secteur privé et un salarié liés au contrat de travail ou d'apprentissage (licenciement, salaires impayés, heures supplémentaires, harcèlement, rupture du contrat).",
+      "verified_via": "Fiche officielle + service-public.fr"
+    },
+    {
+      "num": 16,
+      "subtheme": "Emploi et droit du travail",
+      "question": "Travailler sans être déclaré est :",
+      "answer": "Strictement interdit par la loi (travail dissimulé). L'employeur encourt jusqu'à 3 ans de prison et 45 000 € d'amende (5 ans et 75 000 € pour un mineur) ; le salarié perd ses droits sociaux (retraite, chômage, congés payés, couverture accident du travail).",
+      "verified_via": "Fiche officielle + Code du travail"
+    },
+    {
+      "num": 17,
+      "subtheme": "Emploi et droit du travail",
+      "question": "Lorsqu'un employeur veut qu'un salarié travaille plus longtemps que la durée prévue dans le contrat de travail :",
+      "answer": "Au-delà de 35 h par semaine (temps complet), il s'agit d'heures supplémentaires qui doivent être payées avec majoration ou compensées par du repos. Pour modifier durablement la durée inscrite au contrat, l'employeur doit obtenir l'accord écrit du salarié (avenant).",
+      "verified_via": "Fiche officielle + service-public.fr"
+    },
+    {
+      "num": 18,
+      "subtheme": "Emploi et droit du travail",
+      "question": "Quelle est la mission de France Travail ?",
+      "answer": "France Travail (ex-Pôle emploi) est le service public qui accompagne les demandeurs d'emploi vers le retour à l'emploi ou la formation, verse les allocations chômage aux personnes éligibles et aide les entreprises dans leurs recrutements.",
+      "verified_via": "Fiche officielle + service-public.fr"
+    },
+    {
+      "num": 19,
+      "subtheme": "Emploi et droit du travail",
+      "question": "Dans une entreprise, le droit syndical permet :",
+      "answer": "À chaque salarié de créer librement un syndicat, d'y adhérer ou d'y participer pour défendre les droits et intérêts des travailleurs (salaires, conditions de travail, sécurité). Nul ne peut être obligé de se syndiquer ni sanctionné pour son appartenance syndicale.",
+      "verified_via": "Fiche officielle + Code du travail"
+    },
+    {
+      "num": 20,
+      "subtheme": "Emploi et droit du travail",
+      "question": "Dans une entreprise, le droit de grève autorise :",
+      "answer": "Les salariés à cesser collectivement et de manière concertée leur travail pour défendre des revendications professionnelles (sans préavis obligatoire dans le secteur privé). Le contrat est suspendu (retenue sur salaire), mais aucun salarié ne peut être sanctionné ou licencié pour grève licite.",
+      "verified_via": "service-public.fr + Code du travail"
+    },
+    {
+      "num": 21,
+      "subtheme": "Emploi et droit du travail",
+      "question": "Quelles sont les conditions pour toucher les allocations chômage ?",
+      "answer": "Pour toucher l'ARE, il faut avoir perdu son emploi involontairement (licenciement, fin de CDD, rupture conventionnelle), avoir travaillé au moins 6 mois (130 jours ou 910 h) sur les 24 derniers mois (36 dès 55 ans), résider en France et être inscrit à France Travail en recherche active.",
+      "verified_via": "service-public.fr + France Travail"
+    },
+    {
+      "num": 22,
+      "subtheme": "Parentalité et système scolaire",
+      "question": "Qu'est-ce que l'école maternelle ?",
+      "answer": "C'est le premier niveau de l'école obligatoire en France, accueillant les enfants de 3 à 6 ans (petite, moyenne et grande sections). Gratuite dans le public, elle favorise l'apprentissage du français, la socialisation et les premiers savoirs (écrire, compter, dessiner).",
+      "verified_via": "Fiche officielle + education.gouv.fr"
+    },
+    {
+      "num": 23,
+      "subtheme": "Parentalité et système scolaire",
+      "question": "Comment s'appelle le diplôme passé par les élèves à la fin du collège ?",
+      "answer": "Le Diplôme national du brevet (DNB), couramment appelé « brevet des collèges ». Il est passé en fin de classe de 3e et évalue les connaissances et compétences acquises au collège (contrôle continu et épreuves finales).",
+      "verified_via": "Fiche officielle + education.gouv.fr"
+    },
+    {
+      "num": 24,
+      "subtheme": "Parentalité et système scolaire",
+      "question": "Les parents d'élève ont le droit de :",
+      "answer": "Choisir une école publique ou privée, être régulièrement informés des résultats et du comportement de leur enfant (livret/bulletin, réunions avec les enseignants), adhérer à une association de parents d'élèves et voter ou se présenter comme représentants au conseil d'école ou d'administration.",
+      "verified_via": "Fiche officielle + education.gouv.fr"
+    },
+    {
+      "num": 25,
+      "subtheme": "Parentalité et système scolaire",
+      "question": "Qui peut manger à la cantine scolaire ?",
+      "answer": "Tous les enfants scolarisés. Dès qu'une commune propose une cantine en école primaire, l'inscription est un droit pour chaque élève, sans aucune discrimination liée à la situation familiale, financière ou professionnelle des parents (art. L131-13 du Code de l'éducation).",
+      "verified_via": "Fiche officielle + art. L131-13 Code de l'éducation"
+    },
+    {
+      "num": 26,
+      "subtheme": "Parentalité et système scolaire",
+      "question": "À quel âge commence l'instruction obligatoire des enfants ?",
+      "answer": "L'instruction est obligatoire dès l'âge de 3 ans et jusqu'à 16 ans pour tous les enfants résidant en France, quelle que soit leur nationalité (elle est suivie d'une obligation de formation jusqu'à 18 ans).",
+      "verified_via": "Fiche officielle + Code de l'éducation"
+    },
+    {
+      "num": 27,
+      "subtheme": "Parentalité et système scolaire",
+      "question": "Quel est l'âge de la majorité ?",
+      "answer": "18 ans. À cet âge, le jeune devient juridiquement majeur, acquiert sa pleine capacité civile et civique (droit de vote pour les citoyens français) et l'autorité parentale prend fin.",
+      "verified_via": "Fiche officielle + Code civil"
+    },
+    {
+      "num": 28,
+      "subtheme": "Parentalité et système scolaire",
+      "question": "À l'école, il est interdit aux parents de :",
+      "answer": "Faire du prosélytisme religieux ou politique, contester les programmes ou refuser que leur enfant participe à un cours obligatoire (ex. sport mixte, sciences), perturber le fonctionnement de l'école, fumer dans l'enceinte ou se montrer violents envers le personnel.",
+      "verified_via": "education.gouv.fr (Charte de la laïcité et Vademecum)"
+    },
+    {
+      "num": 29,
+      "subtheme": "Parentalité et système scolaire",
+      "question": "Quel motif d'absence est accepté par l'école ?",
+      "answer": "Les motifs légitimes (art. L131-8 du Code de l'éducation) sont : la maladie de l'enfant ou la maladie contagieuse d'un proche, une réunion solennelle de famille, un empêchement lié aux transports/communications, ou l'absence temporaire exceptionnelle des parents lorsque l'enfant les suit.",
+      "verified_via": "art. L131-8 Code de l'éducation (legifrance.gouv.fr)"
+    },
+    {
+      "num": 30,
+      "subtheme": "Parentalité et système scolaire",
+      "question": "Des parents ne respectent pas l'obligation d'instruction pour leurs enfants. Quelle sanction maximale risquent-ils ?",
+      "answer": "Après une mise en demeure restée sans effet de l'autorité académique, les parents risquent jusqu'à 6 mois d'emprisonnement et 7 500 € d'amende (art. 227-17-1 du Code pénal).",
+      "verified_via": "Fiche officielle + art. 227-17-1 Code pénal (legifrance.gouv.fr)"
+    },
+    {
+      "num": 31,
+      "subtheme": "Parentalité et système scolaire",
+      "question": "Quand ont lieu les vacances scolaires de Noël ?",
+      "answer": "Elles durent deux semaines, de la fin décembre au début janvier (englobant Noël et le Jour de l'an), et ont lieu aux mêmes dates pour les trois zones scolaires (A, B et C).",
+      "verified_via": "education.gouv.fr"
+    },
+    {
+      "num": 32,
+      "subtheme": "Parentalité et système scolaire",
+      "question": "À l'école, un enfant en situation de handicap :",
+      "answer": "A le droit d'être scolarisé avec les autres élèves dans son école de secteur (école inclusive). Selon ses besoins évalués par la MDPH, il peut bénéficier d'un Projet personnalisé de scolarisation (PPS), d'aménagements, d'un accompagnant (AESH) ou d'un dispositif ULIS.",
+      "verified_via": "Fiche officielle + education.gouv.fr"
+    }
+  ]
+}

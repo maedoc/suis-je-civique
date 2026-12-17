@@ -1,0 +1,443 @@
+[
+  {
+    "num": 1,
+    "correct": "Le Roi-Soleil",
+    "distractors": [
+      "Le Roi-Chevalier",
+      "Le Bien-Aimé",
+      "Le Père du Peuple"
+    ]
+  },
+  {
+    "num": 2,
+    "correct": "Louis XVI",
+    "distractors": [
+      "Louis XIV",
+      "Henri IV",
+      "Charles X"
+    ]
+  },
+  {
+    "num": 3,
+    "correct": "En 1804",
+    "distractors": [
+      "En 1789",
+      "En 1799",
+      "En 1815"
+    ]
+  },
+  {
+    "num": 4,
+    "correct": "Charles de Gaulle",
+    "distractors": [
+      "Louis XIV",
+      "Charlemagne",
+      "François Ier"
+    ]
+  },
+  {
+    "num": 5,
+    "correct": "Du 18 juin 1940",
+    "distractors": [
+      "Du 6 juin 1944",
+      "Du 8 mai 1945",
+      "Du 11 novembre 1918"
+    ]
+  },
+  {
+    "num": 6,
+    "correct": "Pour entretenir le devoir de mémoire et combattre la haine",
+    "distractors": [
+      "Pour étudier uniquement les stratégies militaires des armées alliées",
+      "Pour remplacer l'enseignement de l'histoire des rois de France",
+      "Pour évaluer les connaissances religieuses des élèves au lycée"
+    ]
+  },
+  {
+    "num": 7,
+    "correct": "L'Algérie",
+    "distractors": [
+      "Le Brésil",
+      "L'Australie",
+      "Le Japon"
+    ]
+  },
+  {
+    "num": 8,
+    "correct": "Depuis 1962",
+    "distractors": [
+      "Depuis 1945",
+      "Depuis 1958",
+      "Depuis 1981"
+    ]
+  },
+  {
+    "num": 9,
+    "correct": "La création de la CECA par le traité de Paris",
+    "distractors": [
+      "La mise en circulation de l'euro dans les États membres",
+      "La signature du traité de Maastricht créant l'Union européenne",
+      "La création de l'espace Schengen pour la libre circulation"
+    ]
+  },
+  {
+    "num": 10,
+    "correct": "François Mitterrand",
+    "distractors": [
+      "Charles de Gaulle",
+      "Valéry Giscard d'Estaing",
+      "Jacques Chirac"
+    ]
+  },
+  {
+    "num": 11,
+    "correct": "La Ire République",
+    "distractors": [
+      "Le Premier Empire",
+      "La monarchie de Juillet",
+      "La Ve République"
+    ]
+  },
+  {
+    "num": 12,
+    "correct": "Jean Moulin",
+    "distractors": [
+      "Napoléon Bonaparte",
+      "Philippe Pétain",
+      "Louis XVI"
+    ]
+  },
+  {
+    "num": 13,
+    "correct": "Elles ont obtenu le droit de vote et d'éligibilité",
+    "distractors": [
+      "Elles ont obtenu le droit d'ouvrir un compte bancaire sans autorisation",
+      "Elles ont obtenu le droit à l'interruption volontaire de grossesse",
+      "Elles ont obtenu le droit de passer le baccalauréat pour la première fois"
+    ]
+  },
+  {
+    "num": 14,
+    "correct": "L'Organisation des Nations unies (ONU)",
+    "distractors": [
+      "La Société des Nations (SDN)",
+      "L'Union européenne (UE)",
+      "L'Organisation mondiale du commerce (OMC)"
+    ]
+  },
+  {
+    "num": 15,
+    "correct": "La peine de mort",
+    "distractors": [
+      "La peine de prison à perpétuité",
+      "La peine d'amende fiscale",
+      "La peine de travaux d'intérêt général"
+    ]
+  },
+  {
+    "num": 16,
+    "correct": "En 2002",
+    "distractors": [
+      "En 1992",
+      "En 1995",
+      "En 2008"
+    ]
+  },
+  {
+    "num": 17,
+    "correct": "En 1914",
+    "distractors": [
+      "En 1918",
+      "En 1939",
+      "En 1870"
+    ]
+  },
+  {
+    "num": 18,
+    "correct": "En Normandie",
+    "distractors": [
+      "En Bretagne",
+      "En Alsace",
+      "En Aquitaine"
+    ]
+  },
+  {
+    "num": 19,
+    "correct": "L'Afrique",
+    "distractors": [
+      "L'Amérique du Sud",
+      "L'Océanie",
+      "L'Europe"
+    ]
+  },
+  {
+    "num": 20,
+    "correct": "La fin de la Seconde Guerre mondiale en Europe",
+    "distractors": [
+      "L'armistice de la Première Guerre mondiale",
+      "La prise de la Bastille pendant la Révolution",
+      "La fête du Travail et des travailleurs"
+    ]
+  },
+  {
+    "num": 21,
+    "correct": "L'océan Atlantique",
+    "distractors": [
+      "L'océan Pacifique",
+      "L'océan Indien",
+      "La mer Noire"
+    ]
+  },
+  {
+    "num": 22,
+    "correct": "L'Espagne",
+    "distractors": [
+      "Le Portugal",
+      "Les Pays-Bas",
+      "L'Autriche"
+    ]
+  },
+  {
+    "num": 23,
+    "correct": "Marseille",
+    "distractors": [
+      "Lyon",
+      "Toulouse",
+      "Strasbourg"
+    ]
+  },
+  {
+    "num": 24,
+    "correct": "La Manche",
+    "distractors": [
+      "La mer Méditerranée",
+      "La mer Baltique",
+      "La mer Adriatique"
+    ]
+  },
+  {
+    "num": 25,
+    "correct": "Les territoires français situés hors du continent européen",
+    "distractors": [
+      "Les pays étrangers qui parlent la langue française",
+      "Les régions françaises situées le long de la Méditerranée",
+      "Les ambassades de France installées dans d'autres pays"
+    ]
+  },
+  {
+    "num": 26,
+    "correct": "Les Pyrénées",
+    "distractors": [
+      "Les Alpes",
+      "Les Vosges",
+      "Le Jura"
+    ]
+  },
+  {
+    "num": 27,
+    "correct": "La Réunion",
+    "distractors": [
+      "La Guadeloupe",
+      "La Martinique",
+      "La Corse"
+    ]
+  },
+  {
+    "num": 28,
+    "correct": "Environ 68,6 millions d'habitants",
+    "distractors": [
+      "Environ 45 millions d'habitants",
+      "Environ 85 millions d'habitants",
+      "Environ 110 millions d'habitants"
+    ]
+  },
+  {
+    "num": 29,
+    "correct": "La Seine",
+    "distractors": [
+      "La Loire",
+      "Le Rhône",
+      "La Garonne"
+    ]
+  },
+  {
+    "num": 30,
+    "correct": "L'Italie",
+    "distractors": [
+      "Le Portugal",
+      "La Grèce",
+      "La Pologne"
+    ]
+  },
+  {
+    "num": 31,
+    "correct": "L'Allemagne",
+    "distractors": [
+      "L'Espagne",
+      "L'Italie",
+      "Le Royaume-Uni"
+    ]
+  },
+  {
+    "num": 32,
+    "correct": "Dans les grandes métropoles et leurs aires urbaines",
+    "distractors": [
+      "Uniquement dans les zones rurales et agricoles",
+      "Exclusivement dans les départements d'outre-mer",
+      "Principalement dans les massifs de haute montagne"
+    ]
+  },
+  {
+    "num": 33,
+    "correct": "La France",
+    "distractors": [
+      "La Belgique",
+      "La Suisse",
+      "La Suède"
+    ]
+  },
+  {
+    "num": 34,
+    "correct": "En ville et dans les aires urbaines",
+    "distractors": [
+      "Dans les communes rurales isolées",
+      "Dans les territoires d'outre-mer",
+      "Dans les zones de haute montagne"
+    ]
+  },
+  {
+    "num": 35,
+    "correct": "L'Île-de-France",
+    "distractors": [
+      "La Bretagne",
+      "La Normandie",
+      "La Corse"
+    ]
+  },
+  {
+    "num": 36,
+    "correct": "Lyon",
+    "distractors": [
+      "Limoges",
+      "Poitiers",
+      "Perpignan"
+    ]
+  },
+  {
+    "num": 37,
+    "correct": "Paris (75)",
+    "distractors": [
+      "La Creuse (23)",
+      "La Lozère (48)",
+      "La Haute-Marne (52)"
+    ]
+  },
+  {
+    "num": 38,
+    "correct": "Lors des Journées européennes du patrimoine et le 1er dimanche du mois",
+    "distractors": [
+      "Uniquement le jour de la fête nationale du 14 juillet",
+      "Uniquement pendant la semaine de Noël au mois de décembre",
+      "Jamais, tous les musées nationaux sont toujours payants"
+    ]
+  },
+  {
+    "num": 39,
+    "correct": "Plus de 396 millions (321 millions selon OIF 2022)",
+    "distractors": [
+      "Environ 80 millions",
+      "Environ 150 millions",
+      "Plus d'un milliard"
+    ]
+  },
+  {
+    "num": 40,
+    "correct": "Une écrivaine française, première femme élue à l'Académie française",
+    "distractors": [
+      "Une peintre impressionniste française du XIXe siècle",
+      "Une femme politique française ayant légalisé l'IVG en 1975",
+      "Une scientifique française lauréate de deux prix Nobel"
+    ]
+  },
+  {
+    "num": 41,
+    "correct": "Claude Monet",
+    "distractors": [
+      "Léonard de Vinci",
+      "Rembrandt",
+      "Frida Kahlo"
+    ]
+  },
+  {
+    "num": 42,
+    "correct": "Le musée d'Orsay",
+    "distractors": [
+      "Le musée du Prado",
+      "Le British Museum",
+      "La galerie des Offices"
+    ]
+  },
+  {
+    "num": 43,
+    "correct": "Un célèbre sculpteur français, auteur du Penseur",
+    "distractors": [
+      "Un célèbre compositeur français, auteur du Boléro",
+      "Un célèbre architecte français, créateur de la tour Eiffel",
+      "Un célèbre écrivain français, auteur des Misérables"
+    ]
+  },
+  {
+    "num": 44,
+    "correct": "4e langue la plus parlée (5e selon OIF 2022)",
+    "distractors": [
+      "1re langue la plus parlée",
+      "10e langue la plus parlée",
+      "15e langue la plus parlée"
+    ]
+  },
+  {
+    "num": 45,
+    "correct": "La cathédrale Notre-Dame de Paris",
+    "distractors": [
+      "La cathédrale Notre-Dame de Strasbourg",
+      "La cathédrale Notre-Dame de Chartres",
+      "La cathédrale Notre-Dame de Reims"
+    ]
+  },
+  {
+    "num": 46,
+    "correct": "Simone de Beauvoir",
+    "distractors": [
+      "Jane Austen",
+      "Virginia Woolf",
+      "Agatha Christie"
+    ]
+  },
+  {
+    "num": 47,
+    "correct": "Claude Debussy",
+    "distractors": [
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven",
+      "Antonio Vivaldi"
+    ]
+  },
+  {
+    "num": 48,
+    "correct": "Un célèbre peintre impressionniste français",
+    "distractors": [
+      "Un célèbre sculpteur classique français",
+      "Un célèbre compositeur romantique français",
+      "Un célèbre romancier naturaliste français"
+    ]
+  },
+  {
+    "num": 49,
+    "correct": "La fête nationale du 14 juillet",
+    "distractors": [
+      "Thanksgiving (4e jeudi de novembre)",
+      "La fête de la Saint-Patrick (17 mars)",
+      "La fête de l'Indépendance du 4 juillet"
+    ]
+  }
+]
