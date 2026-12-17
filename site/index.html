@@ -3,12 +3,23 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#000091" />
+  <meta name="theme-color" content="#000091" id="meta-theme-color" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <title>Suis-je civique ? — Examen civique (CR)</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
   <link rel="manifest" href="manifest.json" />
+  <script>
+    (function () {
+      try {
+        var pref = localStorage.getItem("civic_cr_theme_v1") || "system";
+        var dark = pref === "dark" || (pref === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        var m = document.getElementById("meta-theme-color");
+        if (m) m.setAttribute("content", dark ? "#0d111a" : "#000091");
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="app.css" />
 </head>
 <body>
@@ -24,7 +35,10 @@
         <span class="brand-title">Suis-je civique ?</span>
         <span class="brand-sub">Examen CR · 209 questions</span>
       </div>
-      <button id="countdown-pill" class="countdown-pill" title="Définir la date d'examen">Examen : J-30</button>
+      <div class="topbar-actions">
+        <button type="button" id="theme-cycle-btn" class="icon-pill" title="Changer le thème (Système / Clair / Sombre)" aria-label="Thème d'affichage"></button>
+        <button type="button" id="countdown-pill" class="countdown-pill" title="Définir la date d'examen">Examen : J-30</button>
+      </div>
     </header>
 
     <main class="main">
@@ -97,6 +111,15 @@
       <section id="view-themes" class="view">
         <div class="section-title">Choisir un thème à réviser</div>
         <div id="theme-filter-list" class="theme-filter-list"></div>
+
+        <div class="section-title">Apparence</div>
+        <div class="card">
+          <div class="theme-segmented" role="group" aria-label="Choix du thème">
+            <button type="button" class="seg-btn" data-theme-pref="system">Système</button>
+            <button type="button" class="seg-btn" data-theme-pref="light">Clair</button>
+            <button type="button" class="seg-btn" data-theme-pref="dark">Sombre</button>
+          </div>
+        </div>
 
         <div class="section-title">Guide imprimable &amp; Sauvegarde</div>
         <div class="card">

@@ -3,6 +3,8 @@
   "use strict";
 
   const STORAGE_KEY = "civic_cr_anki_v1";
+  const THEME_STORAGE_KEY = "civic_cr_theme_v1";
+  const VALID_THEME_PREFS = ["system", "light", "dark"];
   const DAY_MS = 86400000;
   const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
   const VALID_STATUSES = new Set(["new", "learning", "review", "mastered"]);
@@ -417,6 +419,54 @@
     renderQuiz();
   }
 
+  // ===== Theme Management (System / Light / Dark) =====
+  const THEME_ICONS = {
+    system: `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>`,
+    light: `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>`,
+    dark: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>`,
+  };
+  const THEME_LABELS = { system: "Auto", light: "Clair", dark: "Sombre" };
+  const colorSchemeMedia = window.matchMedia
+    ? window.matchMedia("(prefers-color-scheme: dark)")
+    : null;
+
+  function loadThemePref() {
+    try {
+      const p = localStorage.getItem(THEME_STORAGE_KEY);
+      return VALID_THEME_PREFS.includes(p) ? p : "system";
+    } catch {
+      return "system";
+    }
+  }
+
+  let themePref = loadThemePref();
+
+  function applyTheme(pref) {
+    themePref = VALID_THEME_PREFS.includes(pref) ? pref : "system";
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, themePref);
+    } catch {}
+    const isDark =
+      themePref === "dark" || (themePref === "system" && Boolean(colorSchemeMedia?.matches));
+    document.documentElement.dataset.theme = isDark ? "dark" : "light";
+    const metaTheme = document.getElementById("meta-theme-color");
+    if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0d111a" : "#000091");
+
+    const cycleBtn = document.getElementById("theme-cycle-btn");
+    if (cycleBtn) {
+      cycleBtn.innerHTML = `${THEME_ICONS[themePref]}<span>${THEME_LABELS[themePref]}</span>`;
+      cycleBtn.setAttribute(
+        "aria-label",
+        `Thème : ${THEME_LABELS[themePref]} (toucher pour changer)`
+      );
+    }
+    document.querySelectorAll(".seg-btn").forEach((b) => {
+      const active = b.dataset.themePref === themePref;
+      b.classList.toggle("active", active);
+      b.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
   // ===== Header Countdown =====
   function renderHeader() {
     const pill = document.getElementById("countdown-pill");
@@ -653,8 +703,8 @@
       .map((val) => {
         const y = yOf(val).toFixed(1);
         return `
-          <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e6eaf2" stroke-width="1" />
-          <text x="${padL - 5}" y="${Number(y) + 3.5}" text-anchor="end" font-size="9.5" fill="#64748b" font-weight="600">${val}</text>
+          <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="var(--chart-grid)" stroke-width="1" />
+          <text x="${padL - 5}" y="${Number(y) + 3.5}" text-anchor="end" font-size="9.5" fill="var(--muted)" font-weight="600">${val}</text>
         `;
       })
       .join("");
@@ -669,33 +719,33 @@
 
     const midLabelHtml =
       spanDays >= 3
-        ? `<text x="${xOf(midDay).toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="9.5" fill="#64748b" font-weight="600">${escHtml(formatShortDate(midDate))}</text>`
+        ? `<text x="${xOf(midDay).toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="9.5" fill="var(--muted)" font-weight="600">${escHtml(formatShortDate(midDate))}</text>`
         : "";
 
     return `
       <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Graphique burn-down jusqu'à l'examen">
         <defs>
           <linearGradient id="bdFill" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#000091" stop-opacity="0.18" />
-            <stop offset="100%" stop-color="#000091" stop-opacity="0.01" />
+            <stop offset="0%" stop-color="var(--chart-line)" stop-opacity="0.22" />
+            <stop offset="100%" stop-color="var(--chart-line)" stop-opacity="0.01" />
           </linearGradient>
         </defs>
         ${gridLines}
         <line x1="${xOf(0).toFixed(1)}" y1="${yOf(total).toFixed(1)}" x2="${xOf(spanDays).toFixed(1)}" y2="${yOf(0).toFixed(1)}"
-              stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5,4" />
+              stroke="var(--chart-ideal)" stroke-width="1.8" stroke-dasharray="5,4" />
         <polygon points="${areaPoints}" fill="url(#bdFill)" />
         ${
           actualPts.length > 1
-            ? `<polyline points="${polyPoints}" fill="none" stroke="#000091" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />`
+            ? `<polyline points="${polyPoints}" fill="none" stroke="var(--chart-line)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />`
             : ""
         }
-        <circle cx="${txToday.toFixed(1)}" cy="${tyToday.toFixed(1)}" r="4.5" fill="#000091" stroke="#ffffff" stroke-width="2" />
+        <circle cx="${txToday.toFixed(1)}" cy="${tyToday.toFixed(1)}" r="4.5" fill="var(--chart-line)" stroke="var(--chart-dot-stroke)" stroke-width="2" />
         <text x="${lblX.toFixed(1)}" y="${lblY.toFixed(1)}"
-              text-anchor="middle" font-size="10" font-weight="800" fill="#000091">${currentRem} rest.</text>
-        <circle cx="${xOf(spanDays).toFixed(1)}" cy="${yOf(0).toFixed(1)}" r="4" fill="#e1000f" />
-        <text x="${padL}" y="${H - 8}" text-anchor="start" font-size="9.5" fill="#64748b" font-weight="600">${escHtml(formatShortDate(start))}</text>
+              text-anchor="middle" font-size="10" font-weight="800" fill="var(--chart-line)">${currentRem} rest.</text>
+        <circle cx="${xOf(spanDays).toFixed(1)}" cy="${yOf(0).toFixed(1)}" r="4" fill="var(--red)" />
+        <text x="${padL}" y="${H - 8}" text-anchor="start" font-size="9.5" fill="var(--muted)" font-weight="600">${escHtml(formatShortDate(start))}</text>
         ${midLabelHtml}
-        <text x="${W - padR}" y="${H - 8}" text-anchor="end" font-size="9.5" fill="#b4000c" font-weight="800">Exam ${escHtml(formatShortDate(exam))}</text>
+        <text x="${W - padR}" y="${H - 8}" text-anchor="end" font-size="9.5" fill="var(--red-text)" font-weight="800">Exam ${escHtml(formatShortDate(exam))}</text>
       </svg>
     `;
   }
@@ -756,7 +806,7 @@
         <button type="button" class="theme-prog-item" data-theme="${t.id}">
           <div class="theme-prog-top">
             <span>${escHtml(t.short)}</span>
-            <span style="color:${t.color}">${s.mastered}/${s.total} maîtrisées</span>
+            <span class="theme-prog-count">${s.mastered}/${s.total} maîtrisées</span>
           </div>
           <div class="bar-track">
             <div class="bar-mastered" style="width:${pM}%"></div>
@@ -899,8 +949,29 @@
 
   // ===== Init Events =====
   function init() {
+    applyTheme(themePref);
     renderHeader();
     loadNextCard();
+
+    if (colorSchemeMedia) {
+      const onSystemThemeChange = () => {
+        if (themePref === "system") applyTheme("system");
+      };
+      if (colorSchemeMedia.addEventListener) {
+        colorSchemeMedia.addEventListener("change", onSystemThemeChange);
+      } else if (colorSchemeMedia.addListener) {
+        colorSchemeMedia.addListener(onSystemThemeChange);
+      }
+    }
+
+    document.getElementById("theme-cycle-btn").addEventListener("click", () => {
+      const nextIdx = (VALID_THEME_PREFS.indexOf(themePref) + 1) % VALID_THEME_PREFS.length;
+      applyTheme(VALID_THEME_PREFS[nextIdx]);
+    });
+
+    document.querySelectorAll(".seg-btn").forEach((btn) => {
+      btn.addEventListener("click", () => applyTheme(btn.dataset.themePref));
+    });
 
     document.querySelectorAll(".tab-btn").forEach((btn) => {
       btn.addEventListener("click", () => switchTab(btn.dataset.tab));
