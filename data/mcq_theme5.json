@@ -1,74 +1,74 @@
 [
   {
     "num": 1,
-    "correct": "Seul le mariage civil célébré à la mairie",
+    "correct": "Seul le mariage civil, célébré à la mairie par un officier d'état civil",
     "distractors": [
-      "Le mariage religieux célébré dans un lieu de culte",
-      "Tout mariage célébré en présence de deux témoins",
-      "Le mariage civil ou religieux, au choix des époux"
+      "Le mariage religieux, dès lors qu'il est déclaré en mairie sous 15 jours",
+      "Le mariage civil ou le mariage religieux, au choix des deux époux",
+      "Tout mariage célébré devant un notaire en présence de deux témoins"
     ]
   },
   {
     "num": 2,
     "correct": "La mairie de leur commune de résidence",
     "distractors": [
-      "La préfecture de leur département",
-      "La Caisse d'allocations familiales (CAF)",
-      "Le commissariat de police du quartier"
+      "Le rectorat de l'académie",
+      "La préfecture du département",
+      "La Caisse d'allocations familiales (CAF)"
     ]
   },
   {
     "num": 3,
-    "correct": "En principe, les deux parents conjointement",
+    "correct": "En principe, les deux parents continuent de l'exercer conjointement",
     "distractors": [
-      "Uniquement le parent chez qui l'enfant réside",
-      "Automatiquement la mère, sauf décision contraire",
-      "Le juge aux affaires familiales jusqu'à la majorité"
+      "Uniquement le parent chez qui la résidence principale de l'enfant est fixée",
+      "Uniquement la mère par défaut, sauf décision contraire du tribunal",
+      "Le parent qui verse la pension alimentaire, sous contrôle du juge"
     ]
   },
   {
     "num": 4,
     "correct": "L'aide juridictionnelle",
     "distractors": [
-      "L'aide médicale d'État",
-      "L'aide personnalisée au logement",
-      "L'allocation de solidarité spécifique"
+      "L'assistance éducative judiciaire",
+      "L'allocation de solidarité spécifique",
+      "La commission d'indemnisation des victimes"
     ]
   },
   {
     "num": 5,
     "correct": "À la mairie du lieu de naissance, dans les 5 jours",
     "distractors": [
-      "À la préfecture du département, dans le mois qui suit",
-      "Au commissariat de police, dans les 48 heures",
-      "Au consulat de son pays, dans les 15 jours"
+      "À la préfecture du département, dans les 30 jours",
+      "À la Caisse d'allocations familiales (CAF), dans les 15 jours",
+      "Au tribunal judiciaire du domicile, dans le mois qui suit"
     ]
   },
   {
     "num": 6,
-    "correct": "Réussir l'épreuve théorique du code de la route",
+    "correct": "Réussir l'épreuve théorique générale du code de la route",
     "distractors": [
-      "Posséder la nationalité française depuis cinq ans",
-      "Être titulaire d'un diplôme du baccalauréat",
-      "Avoir un emploi en CDI depuis au moins un an"
+      "Posséder obligatoirement la nationalité française ou européenne",
+      "Être âgé d'au moins 21 ans révolus au jour de l'examen pratique",
+      "Justifier d'une résidence continue en France depuis au moins 5 ans"
     ]
   },
   {
     "num": 7,
     "correct": "Établi par écrit et signé par le bailleur et le locataire",
     "distractors": [
-      "Conclu uniquement par accord oral devant un témoin",
-      "Signé seulement par le propriétaire et validé par la mairie",
-      "Enregistré obligatoirement devant un notaire et un juge"
+      "Rédigé obligatoirement par un notaire et enregistré aux impôts",
+      "Signé uniquement par le propriétaire et visé par la mairie",
+      "Validé au préalable par la préfecture du département"
     ]
   },
   {
     "num": 8,
-    "correct": "En déchèterie ou repris par le magasin lors d'un achat neuf",
+    "correct": "Dans une déchèterie municipale ou repris par le magasin lors d'un achat neuf",
     "distractors": [
-      "Sur le trottoir, à côté des poubelles d'ordures ménagères",
-      "Dans le bac jaune réservé aux emballages recyclables",
-      "Dans la cour de la mairie ou d'un bâtiment public"
+      "Dans le bac jaune dédié aux emballages et aux métaux recyclables",
+      "Dans les bornes d'apport volontaire réservées au verre et aux papiers",
+      "Dans le bac gris des ordures ménagères après l'avoir démonté"
     ]
   },
   {
@@ -77,124 +77,124 @@
     "distractors": [
       "Le 15",
       "Le 18",
-      "Le 3919"
+      "Le 115"
     ]
   },
   {
     "num": 10,
-    "correct": "Toute personne en France a accès aux soins, y compris aux urgences",
+    "correct": "Toute personne en France a accès aux soins, notamment via les urgences ou la PUMa",
     "distractors": [
-      "Seuls les citoyens de nationalité française peuvent consulter un médecin",
-      "Les urgences hospitalières refusent les patients sans carte Vitale",
-      "Il faut travailler en CDI pour bénéficier de la Sécurité sociale"
+      "L'accès aux urgences hospitalières est réservé aux titulaires d'une carte Vitale",
+      "L'affiliation à l'Assurance maladie exige un contrat de travail en CDI",
+      "Seules les personnes de nationalité française bénéficient de la prise en charge des soins"
     ]
   },
   {
     "num": 11,
-    "correct": "À toute personne, majeure ou mineure, femmes comme hommes",
+    "correct": "À toute personne, majeure ou mineure, avec prise en charge gratuite jusqu'à 26 ans",
     "distractors": [
-      "Uniquement aux femmes mariées et âgées d'au moins 25 ans",
-      "Seulement aux personnes majeures disposant d'une mutuelle privée",
-      "Aux mineurs uniquement avec l'autorisation écrite des deux parents"
+      "Uniquement aux personnes majeures disposant d'une ordonnance médicale",
+      "Aux mineurs uniquement avec l'autorisation écrite des deux parents",
+      "Aux personnes affiliées à une mutuelle complémentaire, à partir de 26 ans"
     ]
   },
   {
     "num": 12,
-    "correct": "L'obligation pour les soignants de garder secrètes les informations du patient",
+    "correct": "L'obligation pour tout professionnel de santé de respecter le secret médical du patient",
     "distractors": [
-      "Le droit pour le médecin de transmettre le dossier à l'employeur",
-      "L'interdiction pour le patient de consulter son propre dossier médical",
-      "L'obligation de déclarer ses maladies chroniques à la mairie"
+      "L'interdiction faite au patient d'accéder directement à son propre dossier médical",
+      "L'obligation pour le médecin de transmettre les diagnostics à l'employeur du salarié",
+      "La règle imposant la destruction du dossier médical dès la fin de l'hospitalisation"
     ]
   },
   {
     "num": 13,
-    "correct": "Obligatoire et gratuite pour les résidents stables et réguliers",
+    "correct": "Obligatoire et gratuite pour toute personne résidant en France de manière stable et régulière",
     "distractors": [
-      "Facultative et réservée aux personnes de nationalité française",
-      "Payante et conditionnée à l'ouverture d'une assurance privée",
-      "Automatique uniquement après cinq ans de travail en France"
+      "Facultative et réservée aux personnes de nationalité française ou européenne",
+      "Payante et conditionnée à la souscription préalable d'une mutuelle complémentaire",
+      "Possible uniquement après cinq années de travail salarié continu en France"
     ]
   },
   {
     "num": 14,
-    "correct": "Tout salarié, mère ou père, remplissant les conditions d'ancienneté",
+    "correct": "Tout salarié, mère ou père, justifiant de l'ancienneté requise dans l'entreprise",
     "distractors": [
-      "Uniquement la mère de l'enfant, après son congé maternité",
-      "Seulement les salariés cadres travaillant dans le secteur public",
-      "Uniquement les parents ayant au moins trois enfants à charge"
+      "Uniquement la mère de l'enfant, immédiatement après son congé maternité",
+      "Uniquement les parents ayant au moins deux enfants à charge dans le foyer",
+      "Uniquement les salariés du secteur public ayant le statut de fonctionnaire titulaire"
     ]
   },
   {
     "num": 15,
     "correct": "Les litiges individuels liés au contrat de travail dans le secteur privé",
     "distractors": [
-      "Les divorces et les désaccords concernant la garde des enfants",
-      "Les infractions routières et les crimes punis de prison",
-      "Les conflits entre locataires et propriétaires sur le loyer"
+      "Les litiges entre les usagers ou fonctionnaires et l'administration publique",
+      "Les différends commerciaux entre entreprises ou sociétés commerciales",
+      "Les délits et infractions pénales commis dans le cadre professionnel"
     ]
   },
   {
     "num": 16,
-    "correct": "Strictement interdit et sanctionné par la loi",
+    "correct": "Strictement interdit par la loi et constitutif du délit de travail dissimulé",
     "distractors": [
-      "Autorisé pour les emplois de moins de dix heures par semaine",
-      "Toléré avec l'accord écrit de l'employeur et du salarié",
-      "Permis uniquement pendant les vacances scolaires ou l'été"
+      "Autorisé pour les emplois occasionnels de moins de dix heures par semaine",
+      "Toléré pendant la période d'essai lorsque l'employeur et le salarié sont d'accord",
+      "Permis uniquement pour les étudiants majeurs durant les vacances scolaires"
     ]
   },
   {
     "num": 17,
-    "correct": "Les heures supplémentaires doivent être payées avec majoration ou compensées par du repos",
+    "correct": "Les heures supplémentaires ouvrent droit à une majoration de salaire ou à un repos compensateur",
     "distractors": [
-      "Il peut imposer des heures supplémentaires non payées sans limite de durée",
-      "Il peut modifier définitivement la durée du contrat sans l'accord du salarié",
-      "Le salarié n'a droit à aucune compensation financière ni aucun repos"
+      "L'employeur peut modifier définitivement la durée du contrat sans l'accord écrit du salarié",
+      "Les heures effectuées au-delà de 35 heures sont rémunérées au tarif normal, sans majoration",
+      "Seuls les salariés disposant d'au moins un an d'ancienneté sont rémunérés pour ces heures"
     ]
   },
   {
     "num": 18,
-    "correct": "Accompagner les demandeurs d'emploi, verser les allocations et aider au recrutement",
+    "correct": "Accompagner les demandeurs d'emploi, verser les allocations chômage et aider au recrutement",
     "distractors": [
-      "Fixer le montant du SMIC et contrôler les contrats de location",
-      "Délivrer les titres de séjour et organiser les élections nationales",
-      "Rembourser les frais médicaux et attribuer la carte Vitale"
+      "Contrôler l'application du Code du travail en entreprise et sanctionner les employeurs",
+      "Trancher les litiges individuels entre salariés et employeurs du secteur privé",
+      "Collecter les cotisations sociales des entreprises et gérer les pensions de retraite"
     ]
   },
   {
     "num": 19,
-    "correct": "De créer ou d'adhérer librement à un syndicat pour défendre les salariés",
+    "correct": "À tout salarié de créer un syndicat ou d'y adhérer librement pour défendre ses droits",
     "distractors": [
-      "À l'employeur d'obliger tous ses salariés à adhérer au même syndicat",
-      "De sanctionner un salarié en raison de son appartenance syndicale",
-      "Aux syndicats de remplacer la direction pour fixer les prix de vente"
+      "À l'employeur d'imposer l'adhésion au syndicat majoritaire dans l'entreprise",
+      "Aux seuls salariés en CDI ayant plus de deux ans d'ancienneté de se syndiquer",
+      "À la direction de l'entreprise de désigner les représentants syndicaux du personnel"
     ]
   },
   {
     "num": 20,
-    "correct": "Les salariés à cesser collectivement le travail pour des revendications professionnelles",
+    "correct": "Les salariés à cesser collectivement le travail pour défendre des revendications professionnelles",
     "distractors": [
-      "Un salarié isolé à quitter son poste sans raison professionnelle",
-      "L'employeur à licencier automatiquement tout salarié participant à une grève",
-      "Les grévistes à percevoir l'intégralité de leur salaire pendant l'arrêt"
+      "Les salariés grévistes à percevoir l'intégralité de leur salaire pendant la durée de l'arrêt",
+      "Un salarié seul dans une grande entreprise à cesser le travail pour un motif personnel",
+      "Les salariés du secteur privé à faire grève uniquement après un préavis obligatoire de 15 jours"
     ]
   },
   {
     "num": 21,
-    "correct": "Avoir perdu son emploi involontairement, assez cotisé et chercher activement un emploi",
+    "correct": "Avoir perdu son emploi involontairement, justifier d'une durée minimale de travail et chercher activement un emploi",
     "distractors": [
-      "Avoir démissionné volontairement sans jamais avoir travaillé auparavant",
-      "Être uniquement inscrit à la mairie, sans condition de durée de travail",
-      "Posséder la nationalité française et avoir moins de vingt-cinq ans"
+      "Être inscrit à France Travail, quelle que soit la durée d'activité professionnelle antérieure",
+      "Avoir travaillé au moins trois mois consécutifs et avoir démissionné pour convenance personnelle",
+      "Justifier de la nationalité française et d'au moins deux années de cotisation continue"
     ]
   },
   {
     "num": 22,
-    "correct": "Le premier niveau d'école obligatoire, accueillant les enfants de 3 à 6 ans",
+    "correct": "Le premier niveau de l'école obligatoire, accueillant les enfants de 3 à 6 ans",
     "distractors": [
-      "Une crèche privée payante réservée aux nourrissons de moins de 2 ans",
-      "Un établissement facultatif destiné aux élèves âgés de 6 à 11 ans",
-      "Un centre de loisirs ouvert uniquement pendant les vacances scolaires"
+      "Une structure d'accueil facultative, ouverte aux enfants âgés de 2 à 5 ans",
+      "Le premier cycle de l'école obligatoire, destiné aux élèves âgés de 6 à 11 ans",
+      "Un établissement municipal payant, réservé aux enfants de moins de 3 ans"
     ]
   },
   {
@@ -203,34 +203,34 @@
     "distractors": [
       "Le Baccalauréat général ou technologique",
       "Le Certificat d'aptitude professionnelle (CAP)",
-      "La Licence universitaire nationale"
+      "Le Certificat d'études primaires (CEP)"
     ]
   },
   {
     "num": 24,
-    "correct": "Être informés des résultats de leur enfant et participer aux élections de représentants",
+    "correct": "Être informés des résultats de leur enfant et voter aux élections de représentants de parents",
     "distractors": [
-      "Modifier librement le programme scolaire national enseigné dans la classe",
-      "Dispenser leur enfant des cours obligatoires selon leurs convictions personnelles",
-      "Assister quotidiennement aux cours pour noter eux-mêmes les enseignants"
+      "Choisir librement les enseignants et la composition de la classe de leur enfant",
+      "Dispenser leur enfant de certains enseignements obligatoires selon leurs convictions",
+      "Modifier localement le programme scolaire national lors du conseil d'école"
     ]
   },
   {
     "num": 25,
-    "correct": "Tous les enfants scolarisés, sans discrimination liée à la situation des parents",
+    "correct": "Tous les enfants scolarisés dans l'école, sans condition liée à la situation des parents",
     "distractors": [
-      "Uniquement les enfants dont les deux parents exercent une activité salariée",
-      "Seulement les élèves dont les parents ont la nationalité française",
-      "Exclusivement les enfants bénéficiant d'une bourse scolaire de l'État"
+      "Uniquement les enfants dont les deux parents exercent une activité professionnelle",
+      "Uniquement les enfants issus de familles aux revenus modestes selon le quotient familial",
+      "Uniquement les enfants de nationalité française résidant dans la commune"
     ]
   },
   {
     "num": 26,
     "correct": "À 3 ans",
     "distractors": [
+      "À 4 ans",
       "À 5 ans",
-      "À 6 ans",
-      "À 7 ans"
+      "À 6 ans"
     ]
   },
   {
@@ -246,45 +246,45 @@
     "num": 28,
     "correct": "Faire du prosélytisme ou refuser qu'un enfant suive un cours obligatoire",
     "distractors": [
-      "Rencontrer les enseignants pour discuter des progrès de leur enfant",
-      "Voter aux élections des représentants de parents d'élèves",
-      "Consulter le livret scolaire et les bulletins de leur enfant"
+      "Se présenter aux élections du conseil d'école sans avoir la nationalité française",
+      "Demander un rendez-vous individuel avec le directeur ou l'enseignant de leur enfant",
+      "Choisir d'inscrire leur enfant dans un établissement privé sous contrat"
     ]
   },
   {
     "num": 29,
-    "correct": "La maladie de l'enfant ou un événement familial solennel",
+    "correct": "La maladie de l'enfant ou une réunion solennelle de famille",
     "distractors": [
-      "Un départ anticipé en vacances touristiques hors congés scolaires",
-      "Le refus d'un cours obligatoire comme le sport ou les sciences",
-      "La fatigue après une sortie tardive sans justification médicale"
+      "Un départ anticipé en vacances familiales hors période de congés scolaires",
+      "La participation à un stage sportif ou artistique privé sur le temps scolaire",
+      "Le souhait des parents de dispenser leur enfant d'un enseignement obligatoire"
     ]
   },
   {
     "num": 30,
     "correct": "6 mois de prison et 7 500 € d'amende",
     "distractors": [
-      "Un simple avertissement écrit sans aucune amende",
-      "Une amende forfaitaire de 135 € sans peine de prison",
-      "5 ans de prison et 75 000 € d'amende"
+      "135 € d'amende forfaitaire sans peine de prison",
+      "1 500 € d'amende sans peine de prison",
+      "3 ans de prison et 45 000 € d'amende"
     ]
   },
   {
     "num": 31,
     "correct": "Deux semaines de fin décembre à début janvier, communes aux trois zones",
     "distractors": [
-      "Quatre semaines en décembre, à des dates différentes selon les zones",
-      "Une seule semaine autour du 25 décembre, uniquement en zone A",
-      "Deux semaines en novembre, décalées selon les zones A, B et C"
+      "Deux semaines de fin décembre à début janvier, décalées selon les zones A, B et C",
+      "Une semaine entre le 24 décembre et le 1er janvier, commune aux trois zones",
+      "Trois semaines de mi-décembre à début janvier, décalées selon les académies"
     ]
   },
   {
     "num": 32,
     "correct": "A le droit d'être scolarisé dans son école de secteur (école inclusive)",
     "distractors": [
-      "Est automatiquement exclu de l'école publique ordinaire",
-      "Doit obligatoirement suivre ses cours uniquement à domicile",
-      "Ne peut être inscrit qu'à partir de l'entrée au collège"
+      "Est orienté d'office vers un établissement médico-social hors de l'école ordinaire",
+      "Doit obligatoirement suivre sa scolarité à domicile par l'intermédiaire du CNED",
+      "Ne peut intégrer une classe ordinaire qu'à partir de l'entrée au collège"
     ]
   }
 ]

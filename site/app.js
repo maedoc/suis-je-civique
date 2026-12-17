@@ -327,6 +327,10 @@
     return CARDS.filter((c) => c.themeId === tid);
   }
 
+  function pickRandom(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
   function pickNextCard() {
     const pool = getFilteredCards();
     if (!pool.length) return null;
@@ -342,17 +346,35 @@
     }
 
     const now = Date.now();
-    const dueCards = pool
-      .filter((c) => {
-        const cs = getCardState(c.id);
-        return cs.status !== "new" && cs.due <= now;
-      })
-      .sort((a, b) => getCardState(a.id).due - getCardState(b.id).due);
+    // Priority 1: Due review/learning cards, earliest due first with random tie-breaking
+    const dueCards = pool.filter((c) => {
+      const cs = getCardState(c.id);
+      return cs.status !== "new" && cs.due <= now;
+    });
+    if (dueCards.length > 0) {
+      const minDue = Math.min(...dueCards.map((c) => getCardState(c.id).due));
+      const earliestTier = dueCards.filter((c) => getCardState(c.id).due === minDue);
+      return pickRandom(earliestTier);
+    }
 
-    if (dueCards.length > 0) return dueCards[0];
-
+    // Priority 2: New cards in random order (balanced randomly across themes when on "all")
     const newCards = pool.filter((c) => getCardState(c.id).status === "new");
-    if (newCards.length > 0) return newCards[0];
+    if (newCards.length > 0) {
+      if (state.filterTheme === "all") {
+        const byTheme = new Map();
+        for (const c of newCards) {
+          if (!byTheme.has(c.themeId)) byTheme.set(c.themeId, []);
+          byTheme.get(c.themeId).push(c);
+        }
+        let themeIds = [...byTheme.keys()];
+        if (currentCard && themeIds.length > 1) {
+          themeIds = themeIds.filter((tid) => tid !== currentCard.themeId);
+        }
+        const chosenTheme = pickRandom(themeIds);
+        return pickRandom(byTheme.get(chosenTheme));
+      }
+      return pickRandom(newCards);
+    }
 
     const anyRequeue = sessionRequeue.find((x) => poolIds.has(x.id));
     if (anyRequeue) {
@@ -361,11 +383,11 @@
     }
 
     if (practiceAhead) {
-      const sorted = [...pool].sort((a, b) => getCardState(a.id).due - getCardState(b.id).due);
-      if (currentCard && sorted.length > 1 && sorted[0].id === currentCard.id) {
-        return sorted[1];
-      }
-      return sorted[0];
+      const candidates =
+        currentCard && pool.length > 1 ? pool.filter((c) => c.id !== currentCard.id) : pool;
+      const minDue = Math.min(...candidates.map((c) => getCardState(c.id).due));
+      const soonestTier = candidates.filter((c) => getCardState(c.id).due === minDue);
+      return pickRandom(soonestTier);
     }
 
     return null;

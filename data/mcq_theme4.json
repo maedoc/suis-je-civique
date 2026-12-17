@@ -13,8 +13,8 @@
     "correct": "Louis XVI",
     "distractors": [
       "Louis XIV",
-      "Henri IV",
-      "Charles X"
+      "Louis XV",
+      "Henri IV"
     ]
   },
   {
@@ -31,7 +31,7 @@
     "correct": "Charles de Gaulle",
     "distractors": [
       "Louis XIV",
-      "Charlemagne",
+      "Henri IV",
       "François Ier"
     ]
   },
@@ -40,44 +40,44 @@
     "correct": "Du 18 juin 1940",
     "distractors": [
       "Du 6 juin 1944",
-      "Du 8 mai 1945",
-      "Du 11 novembre 1918"
+      "Du 25 août 1944",
+      "Du 8 mai 1945"
     ]
   },
   {
     "num": 6,
-    "correct": "Pour entretenir le devoir de mémoire et combattre la haine",
+    "correct": "Pour entretenir le devoir de mémoire et prévenir le racisme et l'antisémitisme",
     "distractors": [
-      "Pour étudier uniquement les stratégies militaires des armées alliées",
-      "Pour remplacer l'enseignement de l'histoire des rois de France",
-      "Pour évaluer les connaissances religieuses des élèves au lycée"
+      "Pour analyser les doctrines religieuses européennes du XXe siècle",
+      "Pour retracer les alliances militaires et diplomatiques de la guerre froide",
+      "Pour préparer l'épreuve facultative de philosophie au baccalauréat"
     ]
   },
   {
     "num": 7,
     "correct": "L'Algérie",
     "distractors": [
-      "Le Brésil",
-      "L'Australie",
-      "Le Japon"
+      "Le Nigeria",
+      "Le Kenya",
+      "L'Angola"
     ]
   },
   {
     "num": 8,
     "correct": "Depuis 1962",
     "distractors": [
-      "Depuis 1945",
+      "Depuis 1946",
       "Depuis 1958",
-      "Depuis 1981"
+      "Depuis 1968"
     ]
   },
   {
     "num": 9,
     "correct": "La création de la CECA par le traité de Paris",
     "distractors": [
-      "La mise en circulation de l'euro dans les États membres",
+      "La signature des traités de Rome créant la CEE",
       "La signature du traité de Maastricht créant l'Union européenne",
-      "La création de l'espace Schengen pour la libre circulation"
+      "La signature des accords de Schengen sur la libre circulation"
     ]
   },
   {
@@ -93,18 +93,18 @@
     "num": 11,
     "correct": "La Ire République",
     "distractors": [
+      "Le Consulat",
       "Le Premier Empire",
-      "La monarchie de Juillet",
-      "La Ve République"
+      "La Restauration"
     ]
   },
   {
     "num": 12,
     "correct": "Jean Moulin",
     "distractors": [
-      "Napoléon Bonaparte",
       "Philippe Pétain",
-      "Louis XVI"
+      "Pierre Laval",
+      "Georges Clemenceau"
     ]
   },
   {
@@ -121,16 +121,16 @@
     "correct": "L'Organisation des Nations unies (ONU)",
     "distractors": [
       "La Société des Nations (SDN)",
-      "L'Union européenne (UE)",
-      "L'Organisation mondiale du commerce (OMC)"
+      "L'Organisation du traité de l'Atlantique Nord (OTAN)",
+      "Le Conseil de l'Europe"
     ]
   },
   {
     "num": 15,
     "correct": "La peine de mort",
     "distractors": [
-      "La peine de prison à perpétuité",
-      "La peine d'amende fiscale",
+      "La réclusion criminelle à perpétuité",
+      "La peine de prison avec sursis",
       "La peine de travaux d'intérêt général"
     ]
   },
@@ -140,7 +140,7 @@
     "distractors": [
       "En 1992",
       "En 1995",
-      "En 2008"
+      "En 2005"
     ]
   },
   {
@@ -157,17 +157,17 @@
     "correct": "En Normandie",
     "distractors": [
       "En Bretagne",
-      "En Alsace",
-      "En Aquitaine"
+      "En Aquitaine",
+      "En Vendée"
     ]
   },
   {
     "num": 19,
     "correct": "L'Afrique",
     "distractors": [
+      "L'Asie",
       "L'Amérique du Sud",
-      "L'Océanie",
-      "L'Europe"
+      "L'Océanie"
     ]
   },
   {
@@ -175,17 +175,17 @@
     "correct": "La fin de la Seconde Guerre mondiale en Europe",
     "distractors": [
       "L'armistice de la Première Guerre mondiale",
-      "La prise de la Bastille pendant la Révolution",
-      "La fête du Travail et des travailleurs"
+      "L'appel à la Résistance du général de Gaulle",
+      "La déclaration Schuman, acte fondateur de l'Europe"
     ]
   },
   {
     "num": 21,
     "correct": "L'océan Atlantique",
     "distractors": [
-      "L'océan Pacifique",
       "L'océan Indien",
-      "La mer Noire"
+      "L'océan Pacifique",
+      "La mer Baltique"
     ]
   },
   {
@@ -210,7 +210,7 @@
     "num": 24,
     "correct": "La Manche",
     "distractors": [
-      "La mer Méditerranée",
+      "La mer d'Irlande",
       "La mer Baltique",
       "La mer Adriatique"
     ]
@@ -219,9 +219,9 @@
     "num": 25,
     "correct": "Les territoires français situés hors du continent européen",
     "distractors": [
-      "Les pays étrangers qui parlent la langue française",
-      "Les régions françaises situées le long de la Méditerranée",
-      "Les ambassades de France installées dans d'autres pays"
+      "L'ensemble des pays étrangers membres de la Francophonie",
+      "Les collectivités insulaires françaises situées en Méditerranée",
+      "Les anciens territoires coloniaux devenus États indépendants"
     ]
   },
   {
@@ -229,7 +229,7 @@
     "correct": "Les Pyrénées",
     "distractors": [
       "Les Alpes",
-      "Les Vosges",
+      "Le Massif central",
       "Le Jura"
     ]
   },
@@ -237,18 +237,18 @@
     "num": 27,
     "correct": "La Réunion",
     "distractors": [
-      "La Guadeloupe",
       "La Martinique",
-      "La Corse"
+      "La Guadeloupe",
+      "La Nouvelle-Calédonie"
     ]
   },
   {
     "num": 28,
     "correct": "Environ 68,6 millions d'habitants",
     "distractors": [
-      "Environ 45 millions d'habitants",
-      "Environ 85 millions d'habitants",
-      "Environ 110 millions d'habitants"
+      "Environ 48 millions d'habitants",
+      "Environ 54 millions d'habitants",
+      "Environ 83 millions d'habitants"
     ]
   },
   {
@@ -265,89 +265,89 @@
     "correct": "L'Italie",
     "distractors": [
       "Le Portugal",
-      "La Grèce",
-      "La Pologne"
+      "L'Autriche",
+      "Le Danemark"
     ]
   },
   {
     "num": 31,
     "correct": "L'Allemagne",
     "distractors": [
-      "L'Espagne",
       "L'Italie",
-      "Le Royaume-Uni"
+      "L'Espagne",
+      "L'Autriche"
     ]
   },
   {
     "num": 32,
     "correct": "Dans les grandes métropoles et leurs aires urbaines",
     "distractors": [
-      "Uniquement dans les zones rurales et agricoles",
-      "Exclusivement dans les départements d'outre-mer",
-      "Principalement dans les massifs de haute montagne"
+      "Principalement dans les bassins agricoles du centre de la France",
+      "Essentiellement dans les zones frontalières de l'est du pays",
+      "Majoritairement dans les stations balnéaires du littoral atlantique"
     ]
   },
   {
     "num": 33,
     "correct": "La France",
     "distractors": [
-      "La Belgique",
-      "La Suisse",
-      "La Suède"
+      "L'Espagne",
+      "L'Italie",
+      "Les États-Unis"
     ]
   },
   {
     "num": 34,
     "correct": "En ville et dans les aires urbaines",
     "distractors": [
-      "Dans les communes rurales isolées",
-      "Dans les territoires d'outre-mer",
-      "Dans les zones de haute montagne"
+      "Dans les communes rurales et les bourgs agricoles",
+      "Dans les régions littorales de la façade atlantique",
+      "Dans les zones de moyenne montagne du centre du pays"
     ]
   },
   {
     "num": 35,
     "correct": "L'Île-de-France",
     "distractors": [
-      "La Bretagne",
-      "La Normandie",
-      "La Corse"
+      "L'Auvergne-Rhône-Alpes",
+      "Les Hauts-de-France",
+      "La Nouvelle-Aquitaine"
     ]
   },
   {
     "num": 36,
-    "correct": "Lyon",
+    "correct": "Strasbourg",
     "distractors": [
-      "Limoges",
-      "Poitiers",
-      "Perpignan"
+      "Reims",
+      "Dijon",
+      "Clermont-Ferrand"
     ]
   },
   {
     "num": 37,
     "correct": "Paris (75)",
     "distractors": [
-      "La Creuse (23)",
-      "La Lozère (48)",
-      "La Haute-Marne (52)"
+      "Le Rhône (69)",
+      "La Gironde (33)",
+      "Le Nord (59)"
     ]
   },
   {
     "num": 38,
     "correct": "Lors des Journées européennes du patrimoine et le 1er dimanche du mois",
     "distractors": [
-      "Uniquement le jour de la fête nationale du 14 juillet",
-      "Uniquement pendant la semaine de Noël au mois de décembre",
-      "Jamais, tous les musées nationaux sont toujours payants"
+      "Lors de la semaine de la Fête nationale et le dernier samedi du mois",
+      "Pendant les vacances scolaires d'hiver et chaque mercredi après-midi",
+      "Lors de la rentrée scolaire en septembre et les jours fériés nationaux"
     ]
   },
   {
     "num": 39,
     "correct": "Plus de 396 millions (321 millions selon OIF 2022)",
     "distractors": [
-      "Environ 80 millions",
-      "Environ 150 millions",
-      "Plus d'un milliard"
+      "Environ 120 millions",
+      "Environ 210 millions",
+      "Environ 600 millions"
     ]
   },
   {
@@ -355,26 +355,26 @@
     "correct": "Une écrivaine française, première femme élue à l'Académie française",
     "distractors": [
       "Une peintre impressionniste française du XIXe siècle",
-      "Une femme politique française ayant légalisé l'IVG en 1975",
-      "Une scientifique française lauréate de deux prix Nobel"
+      "Une femme politique française, auteure de la loi sur l'IVG",
+      "Une physicienne française lauréate de deux prix Nobel"
     ]
   },
   {
     "num": 41,
     "correct": "Claude Monet",
     "distractors": [
-      "Léonard de Vinci",
-      "Rembrandt",
-      "Frida Kahlo"
+      "Vincent van Gogh",
+      "Pablo Picasso",
+      "Francisco de Goya"
     ]
   },
   {
     "num": 42,
     "correct": "Le musée d'Orsay",
     "distractors": [
-      "Le musée du Prado",
-      "Le British Museum",
-      "La galerie des Offices"
+      "Le musée des Confluences",
+      "Le Mucem",
+      "Le musée Guggenheim"
     ]
   },
   {
@@ -390,9 +390,9 @@
     "num": 44,
     "correct": "4e langue la plus parlée (5e selon OIF 2022)",
     "distractors": [
-      "1re langue la plus parlée",
-      "10e langue la plus parlée",
-      "15e langue la plus parlée"
+      "2e langue la plus parlée",
+      "8e langue la plus parlée",
+      "12e langue la plus parlée"
     ]
   },
   {
@@ -408,9 +408,9 @@
     "num": 46,
     "correct": "Simone de Beauvoir",
     "distractors": [
-      "Jane Austen",
       "Virginia Woolf",
-      "Agatha Christie"
+      "Jane Austen",
+      "Mary Shelley"
     ]
   },
   {
@@ -435,9 +435,9 @@
     "num": 49,
     "correct": "La fête nationale du 14 juillet",
     "distractors": [
-      "Thanksgiving (4e jeudi de novembre)",
-      "La fête de la Saint-Patrick (17 mars)",
-      "La fête de l'Indépendance du 4 juillet"
+      "La fête de la République du 2 juin",
+      "La fête de l'Indépendance du 4 juillet",
+      "La fête de la Saint-Patrick du 17 mars"
     ]
   }
 ]

@@ -3,126 +3,126 @@
     "num": 1,
     "correct": "La liberté d'avoir des enfants et de fonder une famille",
     "distractors": [
-      "La liberté d'expression et de diffusion des opinions",
-      "La liberté de circulation et d'installation sur le territoire",
-      "La liberté syndicale et de négociation au travail"
+      "La liberté de disposer librement de son corps en fin de vie",
+      "La liberté de choisir son établissement de santé à l'étranger",
+      "La liberté d'adopter un enfant sans procédure judiciaire"
     ]
   },
   {
     "num": 2,
-    "correct": "L'intérêt général, l'ordre public et la protection d'autrui",
+    "correct": "L'intérêt général, le maintien de l'ordre public et la protection des droits d'autrui",
     "distractors": [
-      "Les convictions religieuses de la majorité des citoyens",
-      "Les décisions économiques des entreprises multinationales",
-      "La volonté personnelle du président de la République"
+      "L'équilibre budgétaire de l'État et la compétitivité économique nationale",
+      "L'avis consultatif de la majorité des citoyens recueilli par sondage",
+      "Les orientations politiques du parti majoritaire à l'Assemblée nationale"
     ]
   },
   {
     "num": 3,
-    "correct": "Toute personne majeure choisit librement son conjoint, quel que soit son sexe",
+    "correct": "Toute personne majeure est libre de se marier avec la personne de son choix, quel que soit son sexe",
     "distractors": [
-      "Le mariage civil nécessite obligatoirement l'accord préalable des parents",
-      "Le mariage n'est autorisé en France qu'entre un homme et une femme",
-      "Un mariage religieux suffit pour être reconnu par l'état civil français"
+      "Le mariage civil n'est ouvert qu'aux personnes de nationalité française ou européenne",
+      "Un mariage religieux célébré en France produit les mêmes effets juridiques que le mariage civil",
+      "Deux personnes majeures doivent justifier d'une vie commune préalable d'un an pour se marier"
     ]
   },
   {
     "num": 4,
-    "correct": "Oui, chaque époux peut demander le divorce, même sans accord du conjoint",
+    "correct": "Oui, chaque époux peut demander le divorce, même sans l'accord de son conjoint",
     "distractors": [
-      "Non, le divorce est interdit si le couple a des enfants mineurs",
-      "Non, il faut obligatoirement prouver une faute grave devant le juge",
-      "Oui, mais uniquement lorsque les deux époux sont entièrement d'accord"
+      "Oui, mais uniquement par consentement mutuel lorsque les deux époux sont d'accord",
+      "Oui, à condition de prouver devant le juge une faute grave commise par le conjoint",
+      "Non, le divorce est suspendu tant que le couple a des enfants mineurs à charge"
     ]
   },
   {
     "num": 5,
-    "correct": "Abolie depuis 1981 et interdite par la Constitution",
+    "correct": "Totalement abolie depuis 1981 et interdite par la Constitution depuis 2007",
     "distractors": [
-      "Maintenue uniquement pour les actes de terrorisme grave",
-      "Suspendue provisoirement en attente d'un vote du Parlement",
-      "Décidée au cas par cas par la cour d'assises"
+      "Abolie en temps de paix, mais maintenue en cas d'état de guerre ou de haute trahison",
+      "Suspendue par un moratoire législatif depuis 1981 sans être inscrite dans la Constitution",
+      "Réservée à titre exceptionnel aux crimes terroristes jugés par une cour d'assises spéciale"
     ]
   },
   {
     "num": 6,
     "correct": "Les hommes naissent et demeurent libres et égaux en droits",
     "distractors": [
-      "Le vote est obligatoire pour tous les citoyens majeurs",
       "La République ne reconnaît, ne salarie ni ne subventionne aucun culte",
-      "Le président de la République est élu pour cinq ans"
+      "Nul ne peut être condamné à la peine de mort",
+      "Chacun a le droit de vivre dans un environnement équilibré et respectueux de la santé"
     ]
   },
   {
     "num": 7,
-    "correct": "Oui, c'est une liberté garantie par la Constitution jusqu'à 14 semaines de grossesse",
+    "correct": "Oui, c'est une liberté garantie par la Constitution, possible jusqu'à 14 semaines de grossesse",
     "distractors": [
-      "Non, il est interdit sauf en cas de danger vital pour la mère",
-      "Oui, mais uniquement pour les femmes majeures et mariées",
-      "Non, il n'est toléré que sur décision préalable d'un juge"
+      "Oui, mais uniquement jusqu'à 10 semaines de grossesse et sur justification médicale",
+      "Oui, mais il reste une simple tolérance médicale qui n'est pas inscrite dans la Constitution",
+      "Oui, mais il est réservé aux femmes majeures après un délai légal de réflexion d'une semaine"
     ]
   },
   {
     "num": 8,
-    "correct": "L'organisation des pouvoirs publics et les droits fondamentaux des citoyens",
+    "correct": "L'organisation des pouvoirs publics, le régime politique et les droits fondamentaux",
     "distractors": [
-      "La liste détaillée de toutes les infractions et amendes pénales",
-      "Le montant annuel des impôts et des cotisations sociales",
-      "Le règlement intérieur des mairies et des conseils municipaux"
+      "L'ensemble des infractions pénales et le barème des peines applicables en France",
+      "Les règles relatives au mariage, à la filiation, aux contrats et à la propriété privée",
+      "Le détail annuel des recettes fiscales et des dépenses publiques de l'État"
     ]
   },
   {
     "num": 9,
-    "correct": "Le droit d'informer et de critiquer librement, sans censure préalable",
+    "correct": "Le droit d'informer, de publier et de critiquer librement sans censure préalable, dans le respect de la loi",
     "distractors": [
-      "Le droit de publier des injures et diffamations sans aucune sanction",
-      "L'obligation pour tous les journaux d'être financés par l'État",
-      "Le contrôle systématique des articles par le gouvernement avant publication"
+      "Le droit de publier toute information d'intérêt public sans jamais encourir de poursuites pour diffamation",
+      "L'obligation pour chaque média privé de consacrer un temps égal à tous les partis politiques toute l'année",
+      "Le droit pour l'État de vérifier l'exactitude des articles sensibles avant leur mise en vente"
     ]
   },
   {
     "num": 10,
-    "correct": "Le droit de vivre dans un environnement sain et le devoir de le préserver",
+    "correct": "Le droit de vivre dans un environnement équilibré et le devoir de participer à sa préservation",
     "distractors": [
-      "L'interdiction totale de circuler en voiture sur tout le territoire",
-      "La gratuité complète de l'eau et de l'électricité pour tous les foyers",
-      "La suppression des industries polluantes dans un délai de cinq ans"
+      "La compétence exclusive des communes pour fixer les normes environnementales sur leur territoire",
+      "La création d'un tribunal européen chargé de sanctionner les citoyens qui ne trient pas leurs déchets",
+      "L'obligation constitutionnelle pour la France de fermer toutes ses centrales nucléaires d'ici 2035"
     ]
   },
   {
     "num": 11,
-    "correct": "Chaque être humain a une valeur intrinsèque et mérite un respect inconditionnel",
+    "correct": "Chaque être humain possède une valeur intrinsèque et mérite un respect inconditionnel, sans distinction",
     "distractors": [
-      "Seuls les citoyens français bénéficient de la protection contre les violences",
-      "Le respect accordé à une personne dépend de son niveau de revenus",
-      "Une personne condamnée par la justice perd tous ses droits fondamentaux"
+      "Le principe selon lequel une personne condamnée pour un crime perd ses droits fondamentaux",
+      "La protection juridique réservée aux personnes disposant d'un titre de séjour régulier ou de la nationalité française",
+      "L'obligation morale pour tout citoyen d'exercer une activité professionnelle afin de contribuer à la société"
     ]
   },
   {
     "num": 12,
-    "correct": "Se rassembler pacifiquement sur la voie publique après déclaration préalable",
+    "correct": "La liberté de se rassembler pacifiquement sur la voie publique après déclaration préalable en mairie ou préfecture",
     "distractors": [
-      "Occuper librement des bâtiments publics sans en informer les autorités",
-      "Défiler dans la rue uniquement sur autorisation du président de la République",
-      "Bloquer la circulation routière par la force pour faire valoir ses idées"
+      "La liberté d'organiser un rassemblement sur la voie publique uniquement après autorisation préalable du préfet",
+      "La liberté de se réunir sur la voie publique sans aucune démarche administrative préalable auprès des autorités",
+      "Le droit réservé aux syndicats représentatifs et aux partis politiques d'organiser un cortège dans l'espace public"
     ]
   },
   {
     "num": 13,
     "correct": "Procréation Médicalement Assistée",
     "distractors": [
-      "Protection Médicale Automatique",
-      "Plan de Modernisation Administrative",
-      "Procédure de Mariage Accélérée"
+      "Protection Médicale d'Aide",
+      "Plan de Maintien de l'Autonomie",
+      "Prestation Médicale d'Accompagnement"
     ]
   },
   {
     "num": 14,
     "correct": "La Constitution",
     "distractors": [
-      "Un arrêté municipal",
-      "Un décret ministériel",
-      "Une loi ordinaire"
+      "Une loi organique",
+      "Une loi ordinaire",
+      "Un décret en Conseil d'État"
     ]
   },
   {
@@ -130,161 +130,161 @@
     "correct": "La liberté de conscience",
     "distractors": [
       "La liberté d'association",
-      "La liberté d'entreprendre",
-      "La liberté de circulation"
+      "La liberté de réunion",
+      "La liberté contractuelle"
     ]
   },
   {
     "num": 16,
-    "correct": "L'arrêt collectif et concerté du travail pour défendre des revendications professionnelles",
+    "correct": "La cessation collective et concertée du travail pour défendre des revendications professionnelles",
     "distractors": [
-      "Le droit de s'absenter individuellement de son travail pour convenance personnelle",
-      "L'interdiction pour un employeur de licencier un salarié en cas de faute",
-      "L'obligation de continuer à percevoir son salaire pendant une absence non justifiée"
+      "La cessation collective du travail avec maintien intégral du salaire par l'employeur",
+      "Le droit pour un salarié isolé de cesser son travail en cas de désaccord avec sa direction",
+      "L'arrêt du travail réservé exclusivement aux salariés adhérents d'un syndicat représentatif"
     ]
   },
   {
     "num": 17,
-    "correct": "Le texte fondateur et la norme suprême du droit français",
+    "correct": "Le texte fondateur et la norme suprême qui organise les pouvoirs publics et garantit les droits fondamentaux",
     "distractors": [
-      "Le recueil complet des lois votées chaque année par le Sénat",
-      "Un traité international signé uniquement entre pays de l'Union européenne",
-      "Une circulaire rédigée par le Premier ministre pour guider les préfets"
+      "Le recueil officiel qui rassemble l'ensemble des lois votées chaque année par le Parlement",
+      "Le traité fondateur qui définit les règles communes aux pays membres de l'Union européenne",
+      "La loi organique adoptée par le Conseil d'État pour encadrer l'action du gouvernement"
     ]
   },
   {
     "num": 18,
-    "correct": "Toute femme enceinte, majeure ou mineure, sans accord parental ni du conjoint",
+    "correct": "Toute femme enceinte, majeure ou mineure, sans autorisation parentale ni accord du conjoint",
     "distractors": [
-      "Uniquement les femmes majeures ayant obtenu l'accord écrit de leur conjoint",
-      "Seulement les femmes de nationalité française inscrites à la Sécurité sociale",
-      "Toute femme enceinte, à condition d'obtenir une autorisation du tribunal"
+      "Les femmes majeures, ou les mineures uniquement avec l'accord écrit de leurs parents",
+      "Uniquement les femmes majeures de nationalité française ou résidant en France depuis un an",
+      "Toute femme enceinte, sous réserve de l'accord du conjoint lorsqu'elle est mariée"
     ]
   },
   {
     "num": 19,
-    "correct": "Oui, à égalité avec les hommes, dès lors qu'elle est inscrite sur les listes",
+    "correct": "Oui, exactement comme les hommes, dès lors qu'elle jouit de ses droits civiques et est inscrite sur les listes électorales",
     "distractors": [
-      "Oui, mais uniquement aux élections municipales et départementales",
-      "Non, sauf si elle exerce une activité professionnelle rémunérée",
-      "Oui, mais seulement avec l'autorisation de son conjoint si elle est mariée"
+      "Oui, mais uniquement aux élections locales (municipales et départementales), et non aux élections nationales",
+      "Oui, à condition de justifier d'une activité professionnelle ou d'un domicile fiscal indépendant",
+      "Oui, mais elle doit effectuer une démarche spécifique en mairie distincte de l'inscription automatique à 18 ans"
     ]
   },
   {
     "num": 20,
-    "correct": "Les mêmes lois que dans la vie réelle s'appliquent, même sous pseudonyme",
+    "correct": "Les mêmes lois que dans la vie réelle s'appliquent, y compris lorsque l'auteur publie sous pseudonyme",
     "distractors": [
-      "La liberté d'expression y est totale et aucune sanction pénale n'existe",
-      "Seules les publications signées de son vrai nom peuvent être poursuivies",
-      "Les propos tenus en ligne relèvent uniquement des règles de la plateforme"
+      "Seules les publications diffusées sous l'identité réelle de leur auteur peuvent faire l'objet de poursuites pénales",
+      "Les propos tenus sur des plateformes étrangères relèvent uniquement des conditions d'utilisation du réseau social",
+      "La diffamation et l'injure n'y sont sanctionnées que si le compte possède un grand nombre d'abonnés"
     ]
   },
   {
     "num": 21,
-    "correct": "Une infraction passible d'une amende forfaitaire de 135 €",
+    "correct": "Une contravention de 4e classe punie d'une amende forfaitaire de 135 €",
     "distractors": [
-      "Autorisé en l'absence de cendrier public à proximité",
-      "Un crime jugé devant la cour d'assises",
-      "Toléré sur les trottoirs mais interdit dans les parcs"
+      "Une simple recommandation municipale sans sanction financière prévue par la loi",
+      "Une contravention de 1re classe punie d'une amende forfaitaire de 11 €",
+      "Un délit environnemental passible d'une peine de prison devant le tribunal correctionnel"
     ]
   },
   {
     "num": 22,
-    "correct": "Oui, de façon légale et proportionnée pour protéger l'ordre public",
+    "correct": "Oui, dans un cadre légal et proportionné, pour protéger l'ordre public, l'intérêt général ou les droits d'autrui",
     "distractors": [
-      "Non, les droits fondamentaux ne peuvent jamais connaître aucune limite",
-      "Oui, librement et sans aucun contrôle du Parlement ni des juges",
-      "Non, seule l'Union européenne a le pouvoir de restreindre une liberté"
+      "Non, les libertés garanties par la Constitution ne peuvent faire l'objet d'aucune restriction légale",
+      "Oui, par simple décision administrative du gouvernement sans contrôle possible du juge",
+      "Oui, mais uniquement lorsque l'état de siège ou la guerre a été déclaré par le Parlement"
     ]
   },
   {
     "num": 23,
-    "correct": "Trier ses déchets et privilégier les transports en commun ou le vélo",
+    "correct": "Trier ses déchets selon les consignes locales et privilégier les transports en commun ou le vélo",
     "distractors": [
-      "Brûler ses déchets verts et plastiques dans son jardin privé",
-      "Laisser couler l'eau du robinet en continu lors du lavage",
-      "Déposer ses vieux appareils électriques sur le trottoir la nuit"
+      "Brûler ses déchets verts à l'air libre dans son jardin afin d'éviter un trajet en déchetterie",
+      "Jeter ses emballages en plastique et ses piles usagées dans le même bac pour faciliter le tri mécanique",
+      "Laver régulièrement sa voiture sur la voie publique afin d'économiser l'eau des stations de lavage"
     ]
   },
   {
     "num": 24,
-    "correct": "Payer ses impôts et respecter les lois de la République",
+    "correct": "Payer ses impôts selon ses revenus et respecter les lois de la République",
     "distractors": [
-      "Adhérer à un parti politique ou à un syndicat professionnel",
-      "Voter obligatoirement à toutes les élections sous peine d'amende",
-      "Pratiquer une religion reconnue par l'État français"
+      "Voter à toutes les élections nationales sous peine d'une amende forfaitaire",
+      "Effectuer un service militaire obligatoire de douze mois à l'âge de 18 ans",
+      "Adhérer à un syndicat professionnel dès la signature d'un premier contrat de travail"
     ]
   },
   {
     "num": 25,
-    "correct": "Pour sanctionner la diffamation, l'injure ou l'incitation à la haine",
+    "correct": "Pour sanctionner la diffamation, l'injure publique, l'incitation à la haine ou l'apologie du terrorisme",
     "distractors": [
-      "Pour interdire toute critique envers le gouvernement ou le président",
-      "Pour empêcher les journalistes de commenter une décision de justice",
-      "Pour punir le blasphème ou la satire visant une religion"
+      "Pour sanctionner le blasphème ou la caricature visant une religion ou un dogme",
+      "Pour interdire à la presse de critiquer l'action du gouvernement ou du chef de l'État",
+      "Pour empêcher les citoyens de commenter publiquement une décision de justice rendue"
     ]
   },
   {
     "num": 26,
-    "correct": "Pour favoriser le recyclage, réduire la pollution et préserver les ressources",
+    "correct": "Pour permettre le recyclage des matériaux, réduire la pollution et préserver les ressources naturelles",
     "distractors": [
-      "Pour être exonéré du paiement de la taxe d'habitation locale",
-      "Pour permettre leur incinération immédiate sans aucun traitement",
-      "Uniquement lorsque la mairie organise une collecte exceptionnelle"
+      "Pour bénéficier automatiquement d'une réduction de la taxe d'enlèvement des ordures ménagères",
+      "Pour satisfaire une obligation applicable uniquement aux logements collectifs des grandes villes",
+      "Pour permettre aux communes d'exporter plus facilement les déchets non traités à l'étranger"
     ]
   },
   {
     "num": 27,
-    "correct": "Appeler les secours ou numéros d'aide (17, 3919) et porter plainte",
+    "correct": "Contacter les secours ou les numéros d'aide (17, 114, 3919) et porter plainte en commissariat ou gendarmerie",
     "distractors": [
-      "Régler le conflit seule en famille sans jamais alerter les autorités",
-      "Attendre plusieurs mois avant de consulter un médecin ou la police",
-      "Saisir directement le président de la République par courrier simple"
+      "Saisir obligatoirement un médiateur familial avant de pouvoir déposer plainte auprès de la police",
+      "Détenir un certificat médical préalable pour que le commissariat soit autorisé à enregistrer sa plainte",
+      "Porter plainte uniquement dans la commune où les faits de violence ont été commis"
     ]
   },
   {
     "num": 28,
-    "correct": "Obéir immédiatement, rester calme et coopérer avec les agents",
+    "correct": "Obéir immédiatement, rester calme et coopérer, puis saisir un recours (justice, Défenseur des droits) en cas d'abus supposé",
     "distractors": [
-      "Refuser d'obtempérer tant qu'un avocat n'est pas arrivé sur place",
-      "Contester physiquement l'interpellation si on s'estime innocent",
-      "Ignorer les consignes si l'on n'est pas de nationalité française"
+      "Refuser d'obtempérer tant qu'un avocat ou un témoin indépendant n'est pas présent sur les lieux",
+      "Exiger la présentation préalable d'une ordonnance écrite d'un juge avant tout contrôle d'identité",
+      "Répondre aux ordres uniquement si l'agent appartient à la police nationale et non à la gendarmerie"
     ]
   },
   {
     "num": 29,
-    "correct": "Faire respecter les lois, maintenir l'ordre public et protéger les personnes",
+    "correct": "Faire respecter les lois, maintenir l'ordre public, protéger les personnes et mener les enquêtes",
     "distractors": [
-      "Voter les lois pénales et fixer le montant des peines de prison",
-      "Juger les suspects et prononcer directement les condamnations",
-      "Collecter les impôts sur le revenu auprès des particuliers"
+      "Juger les auteurs présumés d'infractions et prononcer directement les peines de prison",
+      "Élaborer et voter les lois pénales afin de fixer le barème des amendes et des délits",
+      "Représenter l'État devant les tribunaux civils et recouvrer les impôts impayés"
     ]
   },
   {
     "num": 30,
-    "correct": "Appeler immédiatement les secours (15, 17, 18 ou 112) face à un accident",
+    "correct": "Appeler immédiatement les secours (15, 17, 18 ou 112) et aider la victime sans se mettre en danger",
     "distractors": [
-      "Filmer la scène avec son téléphone pour la publier sur les réseaux sociaux",
-      "Quitter rapidement les lieux afin de ne pas être interrogé comme témoin",
-      "Attendre qu'un autre passant intervienne avant d'alerter les secours"
+      "S'abstenir d'appeler les secours lorsqu'on n'a pas de formation aux premiers secours afin d'éviter une erreur",
+      "Attendre l'arrivée d'un agent public ou d'un professionnel de santé avant de déclencher l'alerte",
+      "S'interposer physiquement à tout prix face à un agresseur armé, même au péril de sa propre vie"
     ]
   },
   {
     "num": 31,
-    "correct": "Le confinement durant une urgence sanitaire pour freiner une épidémie",
+    "correct": "Les restrictions de circulation instaurées durant l'état d'urgence sanitaire pour freiner une épidémie",
     "distractors": [
-      "L'interdiction pour un citoyen de changer librement de religion",
-      "La suppression du droit de vote pour les opposants politiques",
-      "La censure préalable des journaux critiquant la politique gouvernementale"
+      "L'interdiction générale pour tout citoyen de manifester contre une réforme votée par le Parlement",
+      "La suspension du droit de grève dans l'ensemble des entreprises privées en période d'inflation",
+      "L'obligation pour les journaux d'obtenir l'accord du préfet avant de publier un article critique"
     ]
   },
   {
     "num": 32,
-    "correct": "Alerter les secours (17), aider sans se mettre en danger et témoigner",
+    "correct": "Alerter les secours (17), aider la victime sans se mettre en danger et signaler ou témoigner auprès des autorités",
     "distractors": [
-      "Ne pas intervenir du tout car cela relève uniquement de la vie privée",
-      "Diffuser une vidéo de la victime en ligne sans prévenir la police",
-      "Utiliser la violence physique contre l'auteur pour se faire justice soi-même"
+      "Respecter la confidentialité du foyer et ne pas intervenir lorsque les violences ont lieu au sein d'un couple",
+      "Attendre que la victime ait elle-même déposé plainte avant de pouvoir signaler les faits à la police",
+      "Intervenir seul par la force contre l'agresseur afin de l'immobiliser avant d'appeler les secours"
     ]
   },
   {
@@ -293,52 +293,52 @@
     "distractors": [
       "Le délit",
       "La contravention",
-      "L'avertissement"
+      "Le manquement administratif"
     ]
   },
   {
     "num": 34,
-    "correct": "Respecter les lois, payer ses impôts et scolariser ses enfants",
+    "correct": "Respecter les lois françaises, payer ses impôts selon ses revenus et assurer l'instruction de ses enfants",
     "distractors": [
-      "Participer à la Journée Défense et Citoyenneté (JDC)",
-      "Être tiré au sort pour siéger comme juré en cour d'assises",
-      "Se présenter comme candidat aux élections législatives"
+      "Participer à la Journée Défense et Citoyenneté (JDC) avant l'âge de 25 ans",
+      "Être tiré au sort pour siéger comme juré devant une cour d'assises",
+      "Effectuer le recensement citoyen obligatoire en mairie à l'âge de 16 ans"
     ]
   },
   {
     "num": 35,
-    "correct": "Un meurtre ou un assassinat",
+    "correct": "Un viol, un meurtre ou un assassinat",
     "distractors": [
-      "Un excès de vitesse",
-      "Un vol simple à l'étalage",
-      "Jeter un mégot sur la voie publique"
+      "Un vol simple sans violence",
+      "Une fraude fiscale ou une escroquerie",
+      "Un homicide involontaire routier"
     ]
   },
   {
     "num": 36,
-    "correct": "Un vol ou une escroquerie",
+    "correct": "Un vol, une fraude fiscale ou un harcèlement",
     "distractors": [
-      "Un assassinat",
-      "Un stationnement interdit",
-      "Un tapage nocturne"
+      "Un assassinat ou un braquage à main armée",
+      "Un tapage nocturne ou un abandon de déchet sur la voie publique",
+      "Un stationnement gênant sur la voie publique"
     ]
   },
   {
     "num": 37,
     "correct": "La police nationale, la gendarmerie nationale et la police municipale",
     "distractors": [
-      "Les députés de l'Assemblée nationale et les sénateurs",
-      "Les avocats du barreau et les notaires de la commune",
-      "Les associations de quartier et les syndicats professionnels"
+      "Les magistrats du siège, les procureurs et les greffiers des tribunaux",
+      "Les députés de l'Assemblée nationale et les sénateurs réunis en commission",
+      "Les conseillers municipaux, les notaires et les commissaires de justice"
     ]
   },
   {
     "num": 38,
-    "correct": "Il faut trier ses déchets et déposer les encombrants en déchetterie",
+    "correct": "Chacun doit trier ses déchets selon les consignes locales et déposer les encombrants et appareils électriques en déchetterie",
     "distractors": [
-      "On peut jeter ses piles et appareils électriques dans les ordures ménagères",
-      "Les encombrants peuvent être abandonnés librement sur n'importe quel trottoir",
-      "Le tri sélectif est facultatif et réservé uniquement aux entreprises"
+      "Les encombrants peuvent être déposés sur le trottoir à tout moment dès lors qu'ils ne gênent pas le passage",
+      "Les petits appareils électriques et les piles usagées peuvent être jetés dans le bac jaune destiné au recyclage",
+      "Le tri sélectif est obligatoire pour les entreprises mais reste facultatif pour les particuliers résidant en maison individuelle"
     ]
   }
 ]
